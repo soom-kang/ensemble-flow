@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="orca-title orca-desc" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" id="orca-root">
+<title id="orca-title">Orca가 작업을 전달하는 방식</title><desc id="orca-desc">C가 Run을 관리하고 Orca는 역할별 지시를 전달합니다. 작업자는 결과를 공유 폴더에 쓰고 완료 시 경로를 보고합니다.</desc>
+<defs><marker id="orca-arrow" markerWidth="12" markerHeight="12" refX="0" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12Z" fill="#201e19"/></marker></defs>
+<rect width="1280" height="720" fill="#f9f1dd"/>
+<text x="48" y="52" font-size="20" font-weight="700" fill="#ba371c" text-anchor="start">02    /    ORCHESTRATION</text>
+<text x="48" y="108" font-size="40" font-weight="800" fill="#201e19" text-anchor="start">Orca가 작업을 전달하는 방식</text>
+<path d="M376 226H464" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<path d="M804 226H892" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<path d="M1068 292V392" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<path d="M904 470H816" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<path d="M476 470H388" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<path d="M212 404V304" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#orca-arrow)"/>
+<g><rect x="48" y="160" width="328" height="132" rx="4" stroke="#ba371c" stroke-width="2" fill="#ba371c"/><text x="212" y="192" font-size="18" font-weight="700" fill="#f9f1dd" text-anchor="middle">C   /   기존 Codex 세션</text><text x="212" y="232" font-size="24" font-weight="700" fill="#f9f1dd" text-anchor="middle">Run 생성과 진행 관리</text><text x="212" y="268" font-size="19" font-weight="500" fill="#f9f1dd" text-anchor="middle">run-create · local</text></g>
+<g><rect x="476" y="160" width="328" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="640" y="192" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">scripts/dispatch.sh</text><text x="640" y="232" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">역할별 지시서 작성</text><text x="640" y="268" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">packet.md</text></g>
+<g><rect x="904" y="160" width="328" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="1068" y="192" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">Orca CLI</text><text x="1068" y="232" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Task 생성과 배정</text><text x="1068" y="268" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">worker-start</text></g>
+<g><rect x="48" y="404" width="328" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="212" y="436" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">C   /   결과 수신</text><text x="212" y="476" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">완료한 Task만 반영</text><text x="212" y="512" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">worker_done · 경로 보고</text></g>
+<g><rect x="476" y="404" width="328" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="640" y="436" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">공유 프로젝트 폴더</text><text x="640" y="476" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">분석 · 연출안 · 리뷰</text><text x="640" y="512" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">work/ensemble-flow/〈run-id〉</text></g>
+<g><rect x="904" y="404" width="328" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="1068" y="436" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">역할별 세션</text><text x="1068" y="476" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">H · A · B · D · E</text><text x="1068" y="512" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">--worktree current</text></g>
+<path d="M48 584H1232" stroke="#201e19" stroke-width="2"/>
+<text x="48" y="632" font-size="23" font-weight="600" fill="#201e19" text-anchor="start">receipt.json은 실행 요청을 기록합니다. 작업이 끝나면 C가 해당 Task의 완료 상태와 결과 경로를 확인합니다.</text>
+<text x="48" y="676" font-size="22" font-weight="500" fill="#201e19" text-anchor="start">추가 요청은 해당 Dispatch로 보냅니다. 새 Run을 만들지 않고 기존 작업을 이어 갑니다.</text>
+</svg>

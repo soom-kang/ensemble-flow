@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="workflow-title workflow-desc" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" id="workflow-root">
+<title id="workflow-title">한 번의 분석에서 두 개의 연출안으로</title><desc id="workflow-desc">A의 분석을 B와 C가 따로 해석합니다. C가 만든 같은 편집본을 D와 E가 각각 검토합니다.</desc>
+<defs><marker id="workflow-arrow" markerWidth="12" markerHeight="12" refX="0" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12Z" fill="#201e19"/></marker></defs>
+<rect width="1280" height="720" fill="#f9f1dd"/>
+<text x="48" y="52" font-size="20" font-weight="700" fill="#ba371c" text-anchor="start">01    /    WORKFLOW</text>
+<text x="48" y="108" font-size="40" font-weight="800" fill="#201e19" text-anchor="start">한 번의 분석에서 두 개의 연출안으로</text>
+<path d="M136 288V242H276" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M136 420V466H276" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M480 242H600V276" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M480 466H600V432" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M680 288V242H788" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M680 420V466H788" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M992 242H1144V276" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<path d="M992 466H1144V432" fill="none" stroke="#201e19" stroke-width="3" marker-end="url(#workflow-arrow)"/>
+<g><rect x="40" y="288" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="136" y="320" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">A   /   분석</text><text x="136" y="360" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Neon</text><text x="136" y="396" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">high</text></g>
+<g><rect x="288" y="176" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="384" y="208" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">B   /   서사</text><text x="384" y="248" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Opus</text><text x="384" y="284" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">xhigh</text></g>
+<g><rect x="288" y="400" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="384" y="432" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">C   /   화면</text><text x="384" y="472" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Astra</text><text x="384" y="508" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">xhigh</text></g>
+<g><rect x="544" y="288" width="192" height="132" rx="4" stroke="#ba371c" stroke-width="2" fill="#ba371c"/><text x="640" y="320" font-size="18" font-weight="700" fill="#f9f1dd" text-anchor="middle">C   /   통합</text><text x="640" y="360" font-size="24" font-weight="700" fill="#f9f1dd" text-anchor="middle">Astra</text><text x="640" y="396" font-size="19" font-weight="500" fill="#f9f1dd" text-anchor="middle">xhigh · 렌더링</text></g>
+<g><rect x="800" y="176" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="896" y="208" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">D   /   감상</text><text x="896" y="248" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Opus</text><text x="896" y="284" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">high</text></g>
+<g><rect x="800" y="400" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="896" y="432" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">E   /   편집</text><text x="896" y="472" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Astra</text><text x="896" y="508" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">high</text></g>
+<g><rect x="1048" y="288" width="192" height="132" rx="4" stroke="#201e19" stroke-width="2" fill="#fffbef"/><text x="1144" y="320" font-size="18" font-weight="700" fill="#ba371c" text-anchor="middle">C   /   납품</text><text x="1144" y="360" font-size="24" font-weight="700" fill="#201e19" text-anchor="middle">Astra</text><text x="1144" y="396" font-size="19" font-weight="500" fill="#201e19" text-anchor="middle">xhigh · 수정</text></g>
+<path d="M48 584H1232" stroke="#201e19" stroke-width="2"/>
+<text x="48" y="632" font-size="23" font-weight="600" fill="#201e19" text-anchor="start">대량 색인을 요청하면 H가 먼저 촬영 구간을 나눕니다.  Helium  /  medium</text>
+<text x="48" y="676" font-size="22" font-weight="500" fill="#201e19" text-anchor="start">C는 자신의 안을 저장한 뒤 B의 안을 읽습니다. D와 E는 같은 편집본을 보고 각자 의견을 남깁니다.</text>
+</svg>
