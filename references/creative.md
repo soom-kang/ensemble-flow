@@ -1,6 +1,6 @@
 # D · Review the viewing experience
 
-Assess pacing, space, humor, repetition and how the reference ideas serve the musicians. Look for a moment where the viewer loses the thread.
+Assess pacing, space, humor, repetition and how crops, graphics and holds affect attention to the musicians. Look for a moment where the viewer loses the thread.
 
 Read only the packet's Cut directory (`review.md`, `candidate.mp4`, `chapters.txt`, `frames/`) and the inputs explicitly linked from review.md. Do not open direction files or other reports. Choose your own samples from the full cue list, including transitions and long holds. For a follow-up, cover only the requested ranges.
 

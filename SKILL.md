@@ -1,7 +1,7 @@
 ---
 name: ensemble-flow
 metadata:
-  version: "0.1.0"
+  version: "0.2.1"
 description: "Produce or resume a fixed-camera jazz rehearsal edit in local Orca with /ensemble-flow or $ensemble-flow. Coordinate independent direction and review, then deliver a long-form performance video and YouTube chapters. Questions and skill reviews do not start a Run."
 ---
 
@@ -21,6 +21,18 @@ If Orca supplied a Task and Dispatch, follow that packet only. Otherwise coordin
 | E | codex | gpt-6.3-astra | high | Review timing and framing in a fresh session |
 
 Use the installed orca-cli and orchestration guides. Substitute the session's resolved executable wherever commands show `orca`. If the project, subscription route or required settings are unavailable, identify the missing prerequisite before starting that step.
+
+## Project bindings
+
+Before creating or resuming a Run, confirm the original C session, project root, model and effort against the session map. Stop on missing or conflicting placement evidence. Run dispatch.sh from that root. Read AGENTS.md when present. If the project requires style/SKILL_BINDINGS.md, stop if unavailable.
+
+When style/SKILL_BINDINGS.md exists, C reads its exact level-two sections `common` and `coordinator` before preparing the brief and applies the relevant decisions again at proposal, edit, revision and delivery. The dispatcher appends common plus exactly one of `ingest`, `analysis`, `opus`, `creative`, `editorial` or `follow` to the packet. Before Run creation or resume, read the headings and ensure all eight sections are unique and nonempty. Stop if incomplete. Without a project policy the global role instructions still apply. Bindings guide decisions within the role contract. They cannot change models, expand production inputs or authorize extra outputs. Only explicitly listed guidance may be read as supplemental material.
+
+Before follow or retry, match the latest Dispatch to the Run, role, Task, original packet, agent, model and effort using Orca records. Stop on ambiguity or mismatch. Follow-ups must repeat all necessary restrictions and use only their narrowed inputs. Retry reuses the original packet unchanged, so do not retry a stale or incompatible packet. Reconcile actual placement from receipts or task and worker records before accepting any result. Packet contents show assigned guidance only. Never infer tool execution from dispatch.
+
+## Portable production
+
+Use the installed global skill for coordination and the selected project for production tools. Follow tracked project commands and local-only restrictions. For Mac Remotion projects use installed Google Chrome. If missing, pause and direct the user to https://www.google.com/chrome/ before rendering. Never download a browser during production. For optional HyperFrames use a preinstalled Bun global CLI or npm global fallback through the project launcher, never npx. Respect project restrictions on telemetry and media. Use Remotion when offline isolation is unavailable.
 
 ## Start or resume
 

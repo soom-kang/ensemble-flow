@@ -2,7 +2,7 @@
 
 ![주홍색 선으로 네 연주자를 잇는 재즈 음반 스타일의 표지](assets/cover.png)
 
-**[v0.1.0](https://github.com/soom-kang/ensemble-flow/releases/tag/v0.1.0)** · 고정 카메라 한 대로 찍은 재즈 합주 영상을 긴 공연 영상으로 편집하는 Orca 스킬입니다. 원음과 연주 흐름을 유지하고, 완성본에 맞춰 곡별 시작 시간을 정리합니다.
+**v0.2.1** · 고정 카메라 한 대로 찍은 재즈 합주 영상을 긴 공연 영상으로 편집하는 Orca 스킬입니다. 원음과 연주 흐름을 유지하고, 완성본에 맞춰 곡별 시작 시간을 정리합니다.
 
 ## 역할별 모델과 effort
 
@@ -21,21 +21,21 @@
 
 ## 설치와 첫 편집
 
-비공개 저장소에 접근할 수 있는 계정으로 GitHub CLI에 로그인하세요. 아래 명령은 새로 설치할 때 사용합니다. 설치 경로가 이미 있으면 복사를 중단합니다.
+저장소에 접근할 수 있는 Mac에서 다음 명령으로 전역 스킬을 설치합니다. Ensemble Me에서는 해당 프로젝트의 `bash scripts/install-ensemble-flow.sh`를 사용하면 프로젝트가 지정한 커밋을 설치합니다.
 
 ```bash
-(
-  set -e
-  dest="$HOME/.agents/skills/ensemble-flow"
-  tmp="$(mktemp -d)"
-  gh release download v0.1.0 --repo soom-kang/ensemble-flow \
-    --pattern 'ensemble-flow-v0.1.0.zip' --dir "$tmp"
-  unzip -q "$tmp/ensemble-flow-v0.1.0.zip" -d "$tmp"
-  mkdir -p "$HOME/.agents/skills"
-  mkdir "$dest"
-  cp -R "$tmp/ensemble-flow/." "$dest/"
-)
+git clone https://github.com/soom-kang/ensemble-flow.git
+cd ensemble-flow
+bash scripts/install.sh
 ```
+
+이 저장소의 main을 따라가려면 제작 종료 후 저장소 루트에서 `git pull --ff-only && bash scripts/install.sh`를 실행합니다. 기존 설치본은 `~/.agents/backups/`에 보관합니다. 설치 위치는 `~/.agents/skills/ensemble-flow/`입니다. 새 세션에서 사용하세요.
+
+### 프로젝트와 전역 스킬의 역할
+
+C는 프로젝트의 `AGENTS.md`와 `style/SKILL_BINDINGS.md`를 읽습니다. 배정표가 있으면 공통 지침과 총괄 지침을 적용합니다. 배포 스크립트는 공통 지침에 각 역할의 지침을 더하고 후속 요청에는 `follow`만 더합니다. 배정표가 필수인 프로젝트에서는 누락 시 중단합니다.
+
+Mac에서 Remotion을 사용하려면 [Google Chrome](https://www.google.com/chrome/)을 먼저 설치하세요. 선택 사항인 HyperFrames는 Bun 전역 설치를 우선하고 npm 전역 설치도 지원합니다. 도구는 영상 프로젝트에서 관리합니다. Git 복제에는 기존 Run과 Orca 세션이 포함되지 않습니다.
 
 1. 로컬 Orca에서 **영상 프로젝트 폴더**를 엽니다. Orca CLI, `orca-cli`와 `orchestration` 스킬, FFmpeg, 프로젝트에 필요한 렌더링 도구를 준비합니다. 각 모델을 구독 계정으로 사용할 수 있어야 합니다.
 2. `input/01.mp4`, `input/02.mp4`처럼 촬영 순서대로 번호를 붙입니다. 참고 영상은 프로젝트의 `references/`에 둡니다. [기본 연출 기준](references/brief.md)에서 참고 영상과 가중치를 확인할 수 있습니다.
