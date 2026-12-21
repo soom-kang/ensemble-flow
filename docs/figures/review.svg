@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="review-title review-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<title id="review-title">Who checks the revision?</title>
+<desc id="review-desc">C routes changes by impact. Both reviewers return when the impact is uncertain.</desc>
+<defs>
+<marker id="review-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
+<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
+</marker>
+</defs>
+<rect width="960" height="600" fill="#f9f1dd"/>
+<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600" >ENSEMBLE FLOW   /   05</text>
+<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600" >Who checks the revision?</text>
+<path d="M372 216V240Q372 248 364 248H152Q144 248 144 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<path d="M144 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<rect x="44" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="144" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Framing or sync</text>
+<rect x="44" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="144" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >E</text>
+<path d="M444 216V272Q444 280 436 280H344Q336 280 336 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<path d="M368 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<rect x="268" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="368" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Pacing or reveal</text>
+<rect x="268" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="368" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >D</text>
+<path d="M516 216V272Q516 280 524 280H616Q624 280 624 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<path d="M592 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<rect x="492" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="592" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Both or unclear</text>
+<rect x="492" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="592" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >D + E</text>
+<path d="M588 216V240Q588 248 596 248H808Q816 248 816 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<path d="M816 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#review-arrow)"/>
+<rect x="716" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="816" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Typo only*</text>
+<rect x="716" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="816" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >C</text>
+<rect x="300" y="136" width="360" height="80" rx="6" fill="#b73519" stroke="#b73519" stroke-width="2"/>
+<text x="480" y="183" text-anchor="middle" fill="white" font-size="20" font-weight="600" >C · Check the change</text>
+<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600" >* Only when meaning, length and layout stay the same.</text>
+</svg>

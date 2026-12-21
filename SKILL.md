@@ -1,7 +1,7 @@
 ---
 name: ensemble-flow
 metadata:
-  version: "0.2.2"
+  version: "1.1.2"
 description: "Produce or resume a fixed-camera jazz rehearsal edit in local Orca with /ensemble-flow or $ensemble-flow. Coordinate independent direction and review, then deliver a long-form performance video and YouTube chapters. Questions and skill reviews do not start a Run."
 ---
 
