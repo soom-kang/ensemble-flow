@@ -1,7 +1,7 @@
 ---
 name: ensemble-flow
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 description: "Produce or resume a fixed-camera jazz rehearsal edit in local Orca with /ensemble-flow or $ensemble-flow. Coordinate independent direction and review, then deliver a long-form performance video and YouTube chapters. Questions and skill reviews do not start a Run."
 ---
 
@@ -59,3 +59,24 @@ A launch receipt records an attempt. Use results only after successful `worker_d
 - If IDs or outcomes are unclear, inspect `orca orchestration task-list --environment local --run "$run_id" --json` and `orca orchestration worker-list --environment local --run "$run_id" --json`. Match the Run, task title and attempt. A missing receipt or a nonzero command exit alone does not establish that a worker stopped.
 - On a failed command, follow the CLI's recovery instructions, including any request ID. For failedStage or uncertain outcomes read the orchestration recovery-and-cleanup reference. Never retry automatically. Only after Orca permits recovery and the cause is resolved, retry a confirmed failed Task once with `bash "$S/scripts/dispatch.sh" "$R" retry "$task_id" "$failed_dispatch_id"`. Use the newest failed Dispatch. Orca reuses the Task's instructions and placement. Find the new receipt in `dispatch/retry/<task-id>/receipt.json`. Never restart a successful sibling.
 - If recovery is unavailable, report the affected stage. Stop if essential analysis is missing. Proceed without B or one reviewer only with explicit user approval. Disclose any skipped work at delivery.
+
+## Recover one unissued request
+
+On resume reconcile the approved brief, original instructions and placement, outstanding work and last locked cut first. Use the starting contract for existing Runs. If it cannot be established, report the last completed step and required backup and pause. Include recovery-01 and retry records when finding the latest effective Dispatch. Never update the installation during a Run.
+
+Only C may decide whether a request was never issued. Reconcile the receipt, stderr, request ID, task-list and worker-list JSON for this Run and attempt under Orca recovery guidance. Check agent, model, effort, task, role, packet and latest target. Invalid or ambiguous records, an empty listing, missing receipt or nonzero exit alone cannot authorize a replay. Use retry for confirmed failed Tasks. Never repeat successful or pending work.
+
+After fixing the cause, record proof of local failure before invoking the CLI, or explicit Orca confirmation of non-creation/non-delivery with request ID. If Orca cannot provide that proof only local pre-call failure qualifies. Write recovery.md next to the original receipt location. Use one field per line, with actual values. Example for a missing initial packet after C confirmed identical original instructions:
+
+```text
+Run: run_example
+Role: editorial
+Cut: v01
+Evidence: local-before-call
+Reason: Local setup failed before CLI invocation
+Packet: confirmed-original
+```
+
+- Role is ingest, analysis, opus, creative, editorial or follow. Cut is v01 for the two initial reviewers and none otherwise. For Evidence orca-confirmed-absent include Request with the Orca request ID. For follow add Key and Target (the original Dispatch ID), using the same colon-space format. Keep the original packets/<key>.md, dispatch/follow/<key>/packet.md and target.txt intact.
+- With that evidence explicitly run one of `bash "$S/scripts/dispatch.sh" "$R" recover-start <role>` or `bash "$S/scripts/dispatch.sh" "$R" recover-follow <key>`, substituting the actual argument. Never rerun the pair. Only reconstruct a missing initial packet after confirming the starting instructions. Changed, partial or missing follow packets block recovery.
+- The dispatcher checks local fields and packet consistency. It cannot establish remote absence. It reserves recovery-01/ under the original attempt once, saving packet, target when applicable, receipt and stderr. Local contract rejection exits 2. CLI status propagates and zero indicates submission only. Stop on a failed recovery and reconcile before any further action. Accept only matching successful worker_done.

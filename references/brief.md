@@ -21,3 +21,5 @@ Use the user's selection first. Otherwise look for these IDs in `references/`. W
 | MGH41AsjUp8 | Give Me Something | 10 | Follow repeated riffs through the rhythm section |
 
 Default to the main source's resolution and frame rate. Keep picture and original audio together, preserve levels and let notes decay before fading between songs.
+
+Record instrument, originalCredit and displayCredit per player. Preserve the user's spelling and literal GUEST. Default displayCredit to originalCredit. Resolve any project-specific display restrictions with the user before analysis.

@@ -14,7 +14,7 @@ Write `<songId>.tsv` with this tab-separated header.
 cueId	sourceId	inMs	outMs	section	form	chorus	lead	response	framing	note	evidencePath
 ```
 
-- Assign stable IDs such as S001-C001. Use source-relative integer milliseconds in [inMs, outMs). Split events crossing files into distinct cues and link them in note.
+- Assign stable IDs such as S001-C001. Use the first displayed video PTS of each file as zero for new Runs. Keep the original clock on resume. Use source-relative integer milliseconds in [inMs, outMs). Split events crossing files into distinct cues and link them in note.
 - Use section values phrase, entry, response, rest, reaction, intro or exclude. Mark song boundaries, phrase endings, chorus changes, trades, glances and usable opening exchanges. Reactions can overlap playing.
 - Use form values intro, head, solo, trade, head-out, ending, tag or unknown. Count choruses from 1. Use unknown for missing facts. Link evidence by source and time or a short local excerpt. Omit full transcripts and beat arrays.
 
