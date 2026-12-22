@@ -1,5 +1,7 @@
 # Before sending anything again
 
+> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+
 [English](recovery.md) · [한국어](recovery.ko.md) · [Ensemble Flow](../README.md)
 
 A receipt records an attempt. Only a successful `worker_done` for the matching Task lets C use the result.
@@ -30,7 +32,7 @@ Run only the command that matches the evidence.
 
 A failed Task needs Orca permission, its cause resolved, an unchanged valid packet and the latest failed Dispatch ID. Retry once. Never restart a successful sibling. Missing receipts, empty listings or a nonzero exit alone do not justify recovery.
 
-For an unissued request, C needs direct proof of a local failure before the CLI call or explicit Orca confirmation of absence with the request ID. Record it in `recovery.md` under the original dispatch directory. Use the [required fields](../SKILL.md#recover-one-unissued-request). For a follow-up keep the original key, target and packet intact.
+For an unissued request, C needs direct proof of a local failure before the CLI call or explicit Orca confirmation of absence with the request ID. Record it in `recovery.md` under the original dispatch directory. Use the [required fields](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/SKILL.md#recover-one-unissued-request). For a follow-up keep the original key, target and packet intact.
 
 ```sh
 # Confirmed Task failure. Set both IDs from Orca first.

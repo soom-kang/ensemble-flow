@@ -1,5 +1,7 @@
 # 두 저장소가 만나는 지점
 
+> **이 안내는 v1.1.3 기준입니다.** 2.0에서 역할과 흐름이 바뀌었습니다. 지금의 구조는 [SKILL.md](../SKILL.md)에 있습니다. 안내와 도식은 따로 갱신합니다.
+
 [English](ensemble-me.md) · [한국어](ensemble-me.ko.md) · [Ensemble Flow](README.ko.md)
 
 Ensemble Flow가 작업을 배정하고 [Ensemble Me](https://github.com/soom-kang/ensemble-me)가 연출 기준과 원본, 렌더링 도구를 제공합니다. 영상을 편집할 때는 Orca에서 Ensemble Me를 엽니다.

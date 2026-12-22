@@ -1,5 +1,7 @@
 # Start in the video project
 
+> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+
 [English](setup.md) · [한국어](setup.ko.md) · [Ensemble Flow](../README.md)
 
 Install the global skill once per account. Keep recordings, dependencies and each edit in the video project.

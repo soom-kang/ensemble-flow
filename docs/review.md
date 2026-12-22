@@ -1,5 +1,7 @@
 # Who checks the revision?
 
+> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+
 [English](review.md) · [한국어](review.ko.md) · [Ensemble Flow](../README.md)
 
 Both reviewers see the same locked first cut. For later cuts, the effect of the change determines who returns.

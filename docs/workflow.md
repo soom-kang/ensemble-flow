@@ -1,5 +1,7 @@
 # Follow one musical cue
 
+> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+
 [English](workflow.md) · [한국어](workflow.ko.md) · [Ensemble Flow](../README.md)
 
 A cue is a span of music or a visible reaction. Its ID lets the editor trace a reviewer’s timestamp back to the recording.

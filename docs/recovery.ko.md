@@ -1,5 +1,7 @@
 # 다시 요청하기 전에
 
+> **이 안내는 v1.1.3 기준입니다.** 2.0에서 역할과 흐름이 바뀌었습니다. 지금의 구조는 [SKILL.md](../SKILL.md)에 있습니다. 안내와 도식은 따로 갱신합니다.
+
 [English](recovery.md) · [한국어](recovery.ko.md) · [Ensemble Flow](README.ko.md)
 
 요청 기록만으로 작업 완료를 알 수 없습니다. C는 해당 Task의 `worker_done`이 성공했을 때만 결과를 사용합니다.
@@ -30,7 +32,7 @@ orca orchestration worker-list --environment local --run "$run_id" --json
 
 이미 생성된 Task가 실패했다면 원인을 해결하고 Orca가 허용할 때만 재시도합니다. 원래 지시가 여전히 유효해야 하며 가장 최근에 실패한 Dispatch ID를 사용해 한 번만 요청합니다. 함께 실행해 성공한 작업은 그대로 둡니다. 요청 기록이 없거나 목록이 비었거나 명령이 오류로 끝났다는 이유만으로 복구하지 않습니다.
 
-미생성·미전송 복구에는 CLI 호출 전 로컬 실패를 입증할 근거나 Orca가 요청 ID와 함께 명시적으로 확인한 기록이 필요합니다. C가 원래 작업 배정 폴더에 [필수 항목](../SKILL.md#recover-one-unissued-request)을 갖춘 `recovery.md`를 남깁니다. 후속 요청이라면 키와 대상, 작업 지시를 그대로 보존합니다.
+미생성·미전송 복구에는 CLI 호출 전 로컬 실패를 입증할 근거나 Orca가 요청 ID와 함께 명시적으로 확인한 기록이 필요합니다. C가 원래 작업 배정 폴더에 [필수 항목](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/SKILL.md#recover-one-unissued-request)을 갖춘 `recovery.md`를 남깁니다. 후속 요청이라면 키와 대상, 작업 지시를 그대로 보존합니다.
 
 ```sh
 # Task 실패 확인 후 Orca 기록에서 두 ID를 먼저 지정합니다.

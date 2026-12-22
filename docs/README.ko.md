@@ -2,6 +2,8 @@
 
 # <img src="../assets/mark.svg" width="30" alt=""> Ensemble Flow
 
+> **이 안내는 v1.1.3 기준입니다.** 2.0에서 역할과 흐름이 바뀌었습니다. 지금의 구조는 [SKILL.md](../SKILL.md)에 있습니다. 안내와 도식은 따로 갱신합니다.
+
 **[English](../README.md) · [한국어](README.ko.md)** · [v1.1.3](https://github.com/soom-kang/ensemble-flow/releases/tag/v1.1.3) · [MIT](../LICENSE)
 
 Ensemble Flow는 고정 카메라로 찍은 재즈 합주를 연주 순서대로 한 편에 담고, 원음에 맞춰 곡별 시작 시각을 정리합니다. 베이스 솔로에 드럼이 화답하면 두 사람을 한 화면에 담을 수 있습니다. 두 연출자가 각자 주목한 순간을 제안하고 편집자가 구도를 정합니다.
@@ -56,17 +58,17 @@ Ensemble Flow의 메이저 버전은 Ensemble Me와 맞춥니다. 마이너와 �
 
 ## Orca가 읽는 작업 지침
 
-[SKILL.md](../SKILL.md) · [설치](../scripts/install.sh) · [작업 배정](../scripts/dispatch.sh) · [Ensemble Me](https://github.com/soom-kang/ensemble-me)
+[SKILL.md](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/SKILL.md) · [설치](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/scripts/install.sh) · [작업 배정](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/scripts/dispatch.sh) · [Ensemble Me](https://github.com/soom-kang/ensemble-me)
 
-- [C · Brief](../references/brief.md) — 이번 합주의 크레딧과 참고 영상 선택
-- [H · Ingest](../references/ingest.md) — 대량 촬영본 사전 분류
-- [A · Analysis](../references/analysis.md) — 연주 구간과 시각 기록
-- [B · Opus](../references/opus.md) — 이야기와 반응 제안
-- [C · Astra](../references/astra.md) — 구도와 화면 움직임 제안
-- [C · Edit](../references/edit.md) — 두 제안 통합과 편집본 확정
-- [D · Creative](../references/creative.md) — 몰입도와 호흡 검토
-- [E · Editorial](../references/editorial.md) — 손 가림, 싱크와 챕터 확인
-- [C · Finish](../references/finish.md) — 수정과 납품
+- [C · Brief](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/brief.md) — 이번 합주의 크레딧과 참고 영상 선택
+- [H · Ingest](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/ingest.md) — 대량 촬영본 사전 분류
+- [A · Analysis](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/analysis.md) — 연주 구간과 시각 기록
+- [B · Opus](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/opus.md) — 이야기와 반응 제안
+- [C · Astra](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/astra.md) — 구도와 화면 움직임 제안
+- [C · Edit](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/edit.md) — 두 제안 통합과 편집본 확정
+- [D · Creative](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/creative.md) — 몰입도와 호흡 검토
+- [E · Editorial](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/editorial.md) — 손 가림, 싱크와 챕터 확인
+- [C · Finish](https://github.com/soom-kang/ensemble-flow/blob/v1.1.3/references/finish.md) — 수정과 납품
 
 <details>
 <summary>설계와 검토 기록 · 작성 당시 기준</summary>

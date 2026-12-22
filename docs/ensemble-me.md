@@ -1,5 +1,7 @@
 # Where the two repositories meet
 
+> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+
 [English](ensemble-me.md) · [한국어](ensemble-me.ko.md) · [Ensemble Flow](../README.md)
 
 Ensemble Flow assigns the work. [Ensemble Me](https://github.com/soom-kang/ensemble-me) supplies the room’s visual style, media and rendering tools. Open Ensemble Me in Orca to cut a film.
