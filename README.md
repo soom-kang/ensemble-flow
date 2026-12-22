@@ -17,14 +17,16 @@ Ensemble Flow turns a fixed-camera jazz rehearsal into a film with the original 
 npx skills add soom-kang/ensemble-flow -g -a codex
 ```
 
-3. Prepare the [video project and its dependencies](docs/ensemble-me.md) separately. Put recordings in `input/` in shooting order.
-4. Open the **video project** in local Orca. Start a fresh Codex session with `gpt-6.3-astra` at `xhigh`. Substitute your players and instruments in this request.
+3. Prepare the [video project and its dependencies](docs/ensemble-me.md) separately. For a new film, the skill and the project must both [support Ensemble format 2](docs/ensemble-me.md#matching-the-two-copies). Put recordings in `input/` in shooting order.
+4. Open the **video project** in local Orca. Start a fresh Codex session with `gpt-6.3-astra` at `xhigh`. Substitute your players and what each one played or sang in this request.
 
 ```text
 $ensemble-flow
-Trumpet SOOM · Bass GUEST · Drums JIN
-Keep the drummer in frame when the bass solo gets a reply.
+PLAYER_A sang and played guitar. PLAYER_B played guitar. GUEST played alto sax.
+Keep both guitarists in frame when they answer each other.
 ```
+
+Write it in your own words. One person can have several instruments, and several people can play the same one.
 
 You review the first song, the whole film and the master. Approving the whole film starts the 1080p render immediately. Look in `output/ensemble-flow/<run-id>/` for `master.mp4` and `chapters.txt`. Nothing is published.
 

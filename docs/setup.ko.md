@@ -41,7 +41,7 @@ ls ~/.agents/skills/ensemble-flow/{SKILL.md,references/brief.md,scripts/dispatch
 
 ## 제작 요청
 
-**4. 영상 프로젝트를 준비하세요.** [Ensemble Me의 Mac 설정](ensemble-me.ko.md#mac에서-준비하기)을 따르거나 호환되는 제작실을 준비하세요. 프로젝트에 필요한 도구와 패키지는 제작 전에 설치합니다. 로컬 Orca와 Orca CLI, `orca-cli`와 `orchestration` 가이드, [제작에 필요한 모델](models.ko.md)을 구독 계정으로 사용할 권한도 필요합니다.
+**4. 영상 프로젝트를 준비하세요.** [Ensemble Me의 Mac 설정](ensemble-me.ko.md#mac에서-준비하기)을 따르거나 호환되는 제작실을 준비하세요. 스킬과 프로젝트가 [같은 형식을 지원하는지](ensemble-me.ko.md#두-사본의-지원-형식-맞추기)도 확인하세요. 프로젝트에 필요한 도구와 패키지는 제작 전에 설치합니다. 로컬 Orca와 Orca CLI, `orca-cli`와 `orchestration` 가이드, [제작에 필요한 모델](models.ko.md)을 구독 계정으로 사용할 권한도 필요합니다.
 
 Mac에서 로컬 Orca를 연 뒤 터미널에서 CLI 경로와 두 가이드를 확인하세요. 아래 명령은 제작을 시작하지 않습니다.
 
@@ -57,12 +57,15 @@ orca skills get orchestration
 
 **5. 로컬 Orca에서 영상 프로젝트의 루트 폴더를 여세요.** 새 Codex 세션에서 `gpt-6.3-astra`와 `xhigh`를 선택합니다. 이 세션이 진행을 맡습니다. Task와 Dispatch를 받은 별도 세션은 배정된 작업만 합니다. 의견을 남기거나 제작을 재개할 때는 처음 요청한 세션으로 돌아오세요.
 
-**6. 제작을 요청하세요.** 화면에 나올 이름을 악기와 짝지어 정확히 적으세요. 사진을 쓴다면 파일과 용도를 함께 알려 주세요.
+**6. 제작을 요청하세요.** 연주자별 이름과 담당 악기를 알려 주세요. 이름은 화면에 나올 표기대로 정확히 적습니다. 사진을 쓴다면 파일과 용도를 함께 알려 주세요.
 
 ```text
 $ensemble-flow
-Trumpet SOOM · Bass GUEST · Drums JIN
+PLAYER_A가 보컬과 기타, PLAYER_B가 기타, GUEST가 알토 색소폰을 맡았어요.
+두 번째 곡에서는 PLAYER_B가 쉬었어요.
 ```
+
+둘째 줄은 알고 있을 때만 적으면 됩니다. `Trumpet PLAYER_A · Bass GUEST · Drums PLAYER_B`처럼 짧게 나열해도 됩니다. ID나 위치, 솔로 시각은 필요 없습니다. 이름이나 악기가 분명하지 않거나, 어떤 곡에 누가 참여했는지 원본으로 확인되지 않을 때만 다시 묻습니다.
 
 같은 이름의 스킬이 여러 개라면 요청에 전체 경로를 적으세요. 예를 들어 `$ensemble-flow ~/.agents/skills/ensemble-flow/SKILL.md를 사용해 이번 합주를 편집해 주세요. Trumpet SOOM · Bass GUEST · Drums JIN`처럼 입력합니다.
 

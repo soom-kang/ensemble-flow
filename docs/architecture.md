@@ -12,6 +12,8 @@ Open the video project in local Orca. The Codex session where you request the fi
 
 Suppose you ask to see the drummer answer a bass solo. The coordinator copies your words into [the brief](../references/brief.md). The listener marks the reply in song time. The director might open a panel on the drummer or hold a wider shot. You judge the result in the preview.
 
+The lineup comes from you. The coordinator records each name and instrument as you wrote it and confirms from the recording who took part in each song. It does not add people from an earlier film or guess them from a face or a tone. The listener names a player for a sound only with evidence, and the director can settle an open case from the picture.
+
 | Component | Responsibility | Where to look |
 |---|---|---|
 | Installed skill | Tells the coordinator which sessions to start and when to wait for you | [SKILL.md](../SKILL.md) and [role instructions](../references/) |
@@ -23,6 +25,6 @@ Suppose you ask to see the drummer answer a bass solo. The coordinator copies yo
 
 [dispatch.sh](../scripts/dispatch.sh) builds a packet of instructions and paths. It checks the Run path and reserves a folder for each attempt. Orca starts workers in the current worktree. A packet limits what a worker should read or write by instruction. Workers share the project filesystem.
 
-The coordinator must wait for successful completion, protect the blind comparison and ask for your answer at each review. The script cannot tell whether you have answered. The project’s Workshop checks the recorded approval against the film before rendering the master. Only you can decide whether the film is finished.
+The coordinator must wait for successful completion, protect the blind comparison and ask for your answer at each review. The script cannot tell whether you have answered. The project’s Workshop checks the recorded approval against the film before rendering the master. In a film that uses Ensemble format 2, it also stops at a song with an unconfirmed lineup or a player ID that does not belong there. It cannot tell whether the right person was named for a sound. Only you can decide whether the film is finished.
 
 [Home](../README.md) · [Next · Start in the video project](setup.md)

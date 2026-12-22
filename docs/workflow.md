@@ -6,12 +6,18 @@ Follow one moment, a drum reply to a bass solo, to see which file holds what. Al
 
 ## From the reply to the screen
 
-1. **The coordinator divides the songs.** The second song, S002, starts ten minutes into `input/01.MP4`. `songs.json` records the source file with a zero-based start frame and an exclusive end frame.
-2. **The ears note the moment.** The drums answer the bass 42 seconds into the song. `moments` in `music/S002.json` holds the time, the player and what is heard, and says whether it was heard or inferred.
-3. **The director decides the picture.** At 42 seconds in `film/S002/plan.json`, a panel opens on the drummer. The map and the plan both count **seconds from the start of the song**, so the time carries over unchanged.
+1. **The coordinator divides the songs.** The second song, S002, starts ten minutes into `input/01.MP4`. `songs.json` records the source file with a zero-based start frame and an exclusive end frame, and lists everyone who took part in the song. If someone's part is still unclear, this song waits while the others go on.
+2. **The ears note the moment.** The drums answer the bass 42 seconds into the song. `moments` in `music/S002.json` gives the moment its own ID and holds the time, the player and what is heard, and says whether it was heard or inferred.
+3. **The director decides the picture.** At 42 seconds in `film/S002/plan.json`, a panel opens on the drummer. The shot can follow only the drummer's confirmed sounds or the whole band. The map and the plan both count **seconds from the start of the song**, so the time carries over unchanged.
 4. **The coordinator joins the film.** The first song lasts 6 minutes 19 seconds, so the moment lands at 07:01 in the film. `previews/p01/chapters.txt` lists when each song starts.
 
 When you comment, use the time in the film. Say “the drummer appears too late at 07:01” and the director finds 42 seconds in S002.
+
+## When two people play the same instrument
+
+Now suppose PLAYER_A sings and plays guitar, and PLAYER_B also plays guitar. At 42 seconds the voice holds a note and one guitar answers. The ears write two moments, one for the voice and one for the guitar. If they cannot tell whose guitar it was, both players stay as candidates.
+
+The director then looks at the hands. If PLAYER_B is clearly playing the reply, `cues` in `plan.json` points to that one moment and names PLAYER_B. The voice is untouched and the music map stays as the ears wrote it. If the picture does not settle it either, the film names nobody and can show both guitarists together. You are not asked to identify single notes.
 
 ## Commands and results
 
@@ -20,7 +26,7 @@ One production is called a Run. Its files are in `work/ensemble-flow/<run-id>/` 
 | Command | What it starts | Files |
 |---|---|---|
 | `ingest` | Indexes the recordings first, only when you ask for it on a large shoot | `ingest.tsv` |
-| `ears` | The ears listen to every song | `music/S001.json` |
+| `ears` | The ears listen only to songs whose lineup is settled, and to the rest later | `music/S001.json` |
 | `trial first`, `trial second` | Two directors make the same song, one after the other | Two folders in `first-song/` |
 | `trial publish` | Numbers the results so that the makers stay hidden | `first-song/1.mp4`, `2.mp4` |
 | `trial choose 1` | Makes your choice the director and copies its work to the film folder | `director.txt`, `film/` |
@@ -36,7 +42,7 @@ The video project's Workshop (`workshop/workshop.py`) renders previews and the m
 
 [Open diagram](figures/workflow.html) · [SVG](figures/workflow.svg)
 
-Pick a song with a head (the main melody), several solos and a return to the head. With a director already chosen, use `director opus S001` or `director astra S001` with the actual ID. Show just that song. If the user hasn’t approved it, ask for feedback and wait. Request the remaining songs with [follow](dispatch.md) only after approval.
+After every song has been heard, pick the one that best shows this lineup and how its music changes. A song with a head (the main melody), several solos and a return to the head is one example. With a director already chosen, use `director opus S001` or `director astra S001` with the actual ID. Show just that song. If the user hasn’t approved it, ask for feedback and wait. Request the remaining songs with [follow](dispatch.md) only after approval.
 
 If no director has been chosen, Opus and Astra each make a cut. The coordinator hides their identities until the user chooses.
 

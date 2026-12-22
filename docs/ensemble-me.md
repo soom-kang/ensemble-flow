@@ -35,6 +35,12 @@ The coordinator checks for these files at the start. If one is missing, it says 
 
 `workshop.py` must provide the commands `still`, `render`, `map`, `assemble` and `approve`. Their use is described in [Ensemble Me's workshop guide](https://github.com/soom-kang/ensemble-me/blob/main/workshop/README.md) (Korean).
 
+### Matching the two copies
+
+The installed skill and the video project are separate copies on your Mac, and updating one does not update the other. Before a new film, look for `Ensemble format 2` in the skill's `SKILL.md` and in the project's `workshop/README.md`. If either is missing, the two do not match and a new film should not start.
+
+The format applies to new Runs, where every song in `songs.json` has `"format": 2`. A Run without it keeps its old files, with instruments as player names, and is finished with the tool version it started with. The two are never mixed in one Run.
+
 ## Inside a Run
 
 The coordinator saves the local Orca Run response in `work/ensemble-flow/<run-id>/run.json`. All paths below start in that Run folder.
@@ -43,9 +49,9 @@ In the [drum reply example](workflow.md), the drums answer the bass 42 seconds i
 
 | Stage | Files and commands |
 |---|---|
-| Prepare | The [brief instructions](../references/brief.md) explain how `brief.md` preserves your words and exact credits, including GUEST. Resolve ambiguous names first. In `songs.json`, use one entry per take and one part per source span. `players.json` holds horizontal ranges and cutout boxes in 1920×1080 coordinates. |
-| Listen | `map prepare` creates MP3 clips and `music/listen/index.json`. `map measure` supplies beats, hits and energy. The listener retains them and adds form and moments to `music/S002.json`. |
-| Direct | `film/concept.md` describes the film. Each song has its own `film/S002/plan.json`, optional `gfx/` and `look.h`. Check motion with `still --strip`, then render to `renders/720.mp4`. |
+| Prepare | The [brief instructions](../references/brief.md) explain how `brief.md` preserves your words and exact credits, including GUEST. Resolve ambiguous names first. `players.json` gives each person an ID such as `P01`, with the name and instruments as you wrote them, a horizontal range and cutout boxes in 1920×1080 coordinates. In `songs.json`, use one entry per take and one part per source span. `players` lists the IDs of everyone who took part and `lineupStatus` is `confirmed` or `pending`. |
+| Listen | `map prepare` creates MP3 clips and `music/listen/index.json`. `map measure` supplies beats, hits and energy for the whole band, without naming players. The listener retains them and adds form, roles, moments and how far the measured beats can be trusted to `music/S002.json`. Songs still `pending` wait. |
+| Direct | `film/concept.md` describes the film. Each song has its own `film/S002/plan.json`, optional `gfx/` and `look.h`. In the plan, `who` protects people in the picture, `follow` chooses the sound to react to and `cues` settles or adds moments for this song. Check motion with `still --strip`, then render to `renders/720.mp4`. |
 | Assemble | `assemble` reuses unchanged songs and creates `previews/pNN/` with `film.mp4`, `chapters.txt` and `inputs.json`. See [approval](review.md) before any final assembly. |
 
 ## What each session receives

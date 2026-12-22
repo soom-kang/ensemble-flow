@@ -17,14 +17,16 @@ Ensemble Flow는 고정 카메라로 찍은 재즈 합주를 원음 그대로 �
 npx skills add soom-kang/ensemble-flow -g -a codex
 ```
 
-3. [영상 프로젝트와 제작 도구](ensemble-me.ko.md)를 따로 준비하고 원본을 촬영 순서대로 `input/`에 넣으세요.
-4. 로컬 Orca에서 **영상 프로젝트**를 열고 새 Codex 세션에서 `gpt-6.3-astra`와 `xhigh`를 선택하세요. 아래 예시의 악기와 이름을 실제 연주자에 맞게 바꿔 입력하세요.
+3. [영상 프로젝트와 제작 도구](ensemble-me.ko.md)를 따로 준비하고 원본을 촬영 순서대로 `input/`에 넣으세요. 새 영화를 만들려면 스킬과 프로젝트가 모두 [Ensemble format 2를 지원](ensemble-me.ko.md#두-사본의-지원-형식-맞추기)해야 합니다.
+4. 로컬 Orca에서 **영상 프로젝트**를 열고 새 Codex 세션에서 `gpt-6.3-astra`와 `xhigh`를 선택하세요. 아래 예시의 이름과 담당 악기를 실제 연주자에 맞게 바꿔 입력하세요.
 
 ```text
 $ensemble-flow
-Trumpet SOOM · Bass GUEST · Drums JIN
-베이스 솔로에 드럼이 화답하면 드러머도 화면에 남겨 주세요.
+PLAYER_A가 보컬과 기타, PLAYER_B가 기타, GUEST가 알토 색소폰을 맡았어요.
+두 기타가 주고받을 때는 두 사람을 함께 보여 주세요.
 ```
+
+평소 말하듯 적으면 됩니다. 한 사람이 여러 악기를 맡아도 되고, 여러 사람이 같은 악기를 맡아도 됩니다.
 
 첫 곡, 전편, 최종본을 차례로 확인합니다. 전편을 승인하면 바로 1080p 렌더링이 시작됩니다. 완성본 `master.mp4`와 곡별 시작 시각 `chapters.txt`는 `output/ensemble-flow/<run-id>/`에 저장됩니다. 온라인에 게시하지 않습니다.
 

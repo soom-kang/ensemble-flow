@@ -41,7 +41,7 @@ This CLI version also copies the guides and scripts. The list may say `not linke
 
 ## Ask for a film
 
-**4. Prepare the video project.** Follow [Ensemble Me’s Mac setup](ensemble-me.md#set-up-a-mac) or prepare a compatible workshop. Install project dependencies before production. You also need local Orca, its CLI, the `orca-cli` and `orchestration` guides and subscription access to the [required models](models.md).
+**4. Prepare the video project.** Follow [Ensemble Me’s Mac setup](ensemble-me.md#set-up-a-mac) or prepare a compatible workshop. Check that the skill and the project [support the same format](ensemble-me.md#matching-the-two-copies). Install project dependencies before production. You also need local Orca, its CLI, the `orca-cli` and `orchestration` guides and subscription access to the [required models](models.md).
 
 Open local Orca on your Mac. Check the CLI path and both guides in a terminal. These commands do not start a Run.
 
@@ -57,12 +57,15 @@ Put recordings in shooting order in the project (`input/01.MP4`, `input/02.MP4`,
 
 **5. Open the video project root in local Orca.** Start a fresh Codex session with `gpt-6.3-astra` at `xhigh`. This original session coordinates your Run. A worker with a Task and Dispatch handles only its assignment. Return to the original session to give feedback or resume.
 
-**6. Request the film.** Pair instruments with players exactly as the credits should appear. If you supply photos, say what each is for.
+**6. Request the film.** Say who played and what each person played or sang, with names spelled as the credits should appear. If you supply photos, say what each is for.
 
 ```text
 $ensemble-flow
-Trumpet SOOM · Bass GUEST · Drums JIN
+PLAYER_A sang and played guitar. PLAYER_B played guitar. GUEST played alto sax.
+PLAYER_B sat out the second song.
 ```
+
+The second line is optional. Any clear wording works, including a short list such as `Trumpet PLAYER_A · Bass GUEST · Drums PLAYER_B`. You do not need IDs, positions or solo times. The coordinator asks only when a name or instrument is unclear, or when the recording does not show who took part in a song.
 
 If several skills share the name, specify the full path in your request, for example `$ensemble-flow Use ~/.agents/skills/ensemble-flow/SKILL.md to edit this rehearsal. Trumpet SOOM · Bass GUEST · Drums JIN`.
 

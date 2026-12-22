@@ -35,6 +35,12 @@ mkdir -p input references
 
 `workshop.py`는 `still`, `render`, `map`, `assemble`, `approve` 명령을 제공해야 합니다. 사용법은 [Ensemble Me의 제작실 안내](https://github.com/soom-kang/ensemble-me/blob/main/workshop/README.md)에 있습니다.
 
+### 두 사본의 지원 형식 맞추기
+
+설치한 스킬과 영상 프로젝트는 Mac에 따로 저장되며, 한쪽을 업데이트해도 다른 쪽은 바뀌지 않습니다. 새 영화를 시작하기 전에 스킬의 `SKILL.md`와 프로젝트의 `workshop/README.md`에 모두 `Ensemble format 2`가 적혀 있는지 확인하세요. 한쪽이라도 없으면 두 사본이 맞지 않으므로 새 영화를 시작하지 않습니다.
+
+이 형식은 새 Run에 쓰며 `songs.json`의 모든 곡에 `"format": 2`가 있습니다. 이 값이 없는 Run은 악기 이름을 연주자 이름으로 쓰던 옛 파일을 그대로 두고, 시작한 도구 버전으로 마칩니다. 한 Run에 두 형식을 섞지 않습니다.
+
 ## Run 폴더 안에 남는 파일
 
 진행은 로컬 Orca가 Run을 만들 때 보낸 응답을 `work/ensemble-flow/<run-id>/run.json`에 저장합니다. 아래 경로는 이 Run 폴더를 기준으로 합니다.
@@ -43,9 +49,9 @@ mkdir -p input references
 
 | 단계 | 파일과 명령 |
 |---|---|
-| 준비 | [작성 지침](../references/brief.md)에 따라 `brief.md`에 사용자 요청과 GUEST를 포함한 연주자 표기를 그대로 적습니다. 이름이 모호하면 먼저 묻습니다. `songs.json`에는 테이크마다 항목을 하나씩 만들고 원본 파일이 갈리면 구간을 나눕니다. `players.json`에는 1920×1080 기준으로 연주자의 가로 범위와 오려 낼 영역을 적습니다. |
-| 청취 | `map prepare`가 MP3 클립과 `music/listen/index.json`을 만듭니다. `map measure`가 측정한 박자, 타격, 세기를 그대로 두고 귀가 `music/S002.json`에 곡 구조와 주요 순간을 더합니다. |
-| 연출 | `film/concept.md`에 작품 구상을 적습니다. 곡마다 `film/S002/plan.json`을 만들고 필요하면 `gfx/`와 `look.h`를 추가합니다. `still --strip`으로 움직임을 확인하고 `renders/720.mp4`로 렌더링합니다. |
+| 준비 | [작성 지침](../references/brief.md)에 따라 `brief.md`에 사용자 요청과 GUEST를 포함한 연주자 표기를 그대로 적습니다. 이름이 모호하면 먼저 묻습니다. `players.json`에는 사람마다 `P01` 같은 ID를 주고, 사용자가 적은 이름과 악기, 1920×1080 기준의 가로 범위와 오려 낼 영역을 적습니다. `songs.json`에는 테이크마다 항목을 하나씩 만들고 원본 파일이 갈리면 구간을 나눕니다. `players`에 참여한 사람의 ID를 모두 적고 `lineupStatus`를 `confirmed`나 `pending`으로 둡니다. |
+| 청취 | `map prepare`가 MP3 클립과 `music/listen/index.json`을 만듭니다. `map measure`는 합주 전체의 박자, 타격, 세기를 재며 연주자는 가리지 않습니다. 귀는 측정값을 그대로 두고 `music/S002.json`에 곡 구조와 역할, 주요 순간, 측정한 박자를 어디까지 믿을 수 있는지를 더합니다. `pending`인 곡은 기다립니다. |
+| 연출 | `film/concept.md`에 작품 구상을 적습니다. 곡마다 `film/S002/plan.json`을 만들고 필요하면 `gfx/`와 `look.h`를 추가합니다. 계획의 `who`는 화면에서 보호할 사람, `follow`는 반응할 소리를 정하고, `cues`는 이 곡의 순간을 확정하거나 더합니다. `still --strip`으로 움직임을 확인하고 `renders/720.mp4`로 렌더링합니다. |
 | 조립 | `assemble`은 바뀌지 않은 곡을 재사용하고 `previews/pNN/`에 `film.mp4`, `chapters.txt`, `inputs.json`을 만듭니다. 최종본을 만들기 전에 [승인 절차](review.ko.md)를 따릅니다. |
 
 ## 각 세션이 받는 지침
