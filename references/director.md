@@ -16,6 +16,8 @@ The workshop is your instrument. It is fast enough to try something, watch it an
 4. **Look at your own pictures.** Use `still --strip` across fast moves and hits, and contact sheets across the whole song. Render short passages at 360p. Ask what is timid, what repeats, what the music did that the picture missed. Replace the weakest passages, not only the broken ones.
 5. **Be specific to the sound.** A title that lands on the actual kick, a panel that opens on the actual reply, a word stretched for as long as the note is held.
 
+If your session's sandbox blocks a workshop command, ask for that exact command through the session's normal approval. If it is declined, choose another technique and never work around the block.
+
 Work alone in your own folder. Render with the workshop commands. Preview output is 720p. The final 1080p render happens only after the user approves the film.
 
 ## Fixed rules
