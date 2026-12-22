@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="architecture.ko-title architecture.ko-desc" id="architecture-ko-root">
-<title id="architecture.ko-title">세션은 누가 열고, 영상은 어디서 만들까요?</title>
-<desc id="architecture.ko-desc">진행은 스킬을 따르고, Orca는 작업 세션을 열고, 영상 프로젝트는 계획을 영상으로 만듭니다.</desc>
+<title id="architecture.ko-title">진행과 세션 실행, 영상 제작은 누가 맡을까요?</title>
+<desc id="architecture.ko-desc">진행은 Ensemble Flow 지침을 따르고, Orca는 세션을 실행하고, Ensemble Me는 영상을 만듭니다.</desc>
 <defs>
-      <style>#architecture-ko-root figure { margin:0;overflow-x:auto }
-      #architecture-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #architecture-ko-root a { color:#fff8e9 }</style><marker id="architecture-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="architecture-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -13,40 +11,61 @@
 <rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<rect x="56" y="168" width="692" height="220" rx="8" fill="#e4eff5" stroke="none" stroke-width="2"/>
-<rect x="56" y="400" width="692" height="200" rx="8" fill="#f5e6cf" stroke="none" stroke-width="2"/>
-<rect x="84" y="264" width="292" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="424" y="264" width="292" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
-<rect x="816" y="264" width="408" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="816" y="452" width="408" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="84" y="452" width="292" height="100" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
-<rect x="424" y="452" width="292" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="192" width="208" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="384" y="192" width="240" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="744" y="192" width="200" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="1040" y="192" width="184" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="1040" y="444" width="184" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="744" y="444" width="200" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="384" y="444" width="240" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="444" width="208" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
 <rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<path d="M376 314 L424 314" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
-<path d="M716 314 L816 314" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
-<path d="M1020 364 L1020 452" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
-<path d="M816 502 L716 502" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
-<path d="M424 502 L376 502" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M264 242 L384 242" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M624 242 L744 242" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M944 242 L1040 242" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M1132 292 L1132 444" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M1040 494 L944 494" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M744 494 L624 494" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M384 494 L264 494" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#architecture-ko-tip)"/>
+<path d="M160 444 L160 292" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#architecture-ko-tip)"/>
 <text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    01     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">세션은 누가 열고, 영상은 어디서 만들까요?</text>
-<circle cx="1056" cy="84" r="7" fill="#155488"/>
-<circle cx="1092" cy="68" r="7" fill="#155488"/>
-<circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
-<circle cx="1200" cy="68" r="7" fill="#155488"/>
-<text x="84" y="212" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW</text>
-<text x="230" y="309" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">제작 지침</text>
-<text x="230" y="340" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">SKILL.md + references/</text>
-<text x="570" y="309" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">작업 배정</text>
-<text x="570" y="340" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">dispatch.sh</text>
-<text x="1020" y="309" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Orca</text>
-<text x="1020" y="340" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker-start</text>
-<text x="1020" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">작업 세션</text>
-<text x="1020" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Ears · Director · Audience</text>
-<text x="230" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">제작 엔진</text>
-<text x="230" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">workshop.py</text>
-<text x="570" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">작품 파일</text>
-<text x="570" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">music/ · film/</text>
-<text x="84" y="434" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE ME</text>
-<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">진행은 스킬을 따르고, Orca는 작업 세션을 열고, 영상 프로젝트는 계획을 영상으로 만듭니다.</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">진행과 세션 실행, 영상 제작은 누가 맡을까요?</text>
+<circle cx="1056" cy="84" r="7" fill="#466379"/>
+<circle cx="1092" cy="68" r="7" fill="#466379"/>
+<circle cx="1128" cy="76" r="7" fill="#466379"/>
+<circle cx="1164" cy="60" r="7" fill="#466379"/>
+<circle cx="1200" cy="68" r="7" fill="#466379"/>
+<text x="160" y="237" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">사용자</text>
+<text x="160" y="268" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">요청과 승인</text>
+<text x="504" y="237" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">진행</text>
+<text x="504" y="268" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">Codex</text>
+<text x="844" y="237" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Ensemble Flow</text>
+<text x="844" y="268" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">dispatch.sh</text>
+<text x="1132" y="237" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Orca</text>
+<text x="1132" y="268" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker-start</text>
+<text x="1132" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">작업 세션</text>
+<text x="1132" y="520" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">감독</text>
+<text x="844" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">편집 계획</text>
+<text x="844" y="520" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">plan.json</text>
+<text x="504" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Ensemble Me</text>
+<text x="504" y="520" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">workshop.py</text>
+<text x="160" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">미리보기</text>
+<text x="160" y="520" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">720p</text>
+<rect x="272" y="212" width="104" height="22" fill="#fff8e9"/>
+<text x="324" y="230" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">요청</text>
+<rect x="632" y="212" width="104" height="22" fill="#fff8e9"/>
+<text x="684" y="230" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">호출</text>
+<rect x="954" y="212" width="76" height="22" fill="#fff8e9"/>
+<text x="992" y="230" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">실행</text>
+<rect x="1028" y="356" width="88" height="22" fill="#fff8e9"/>
+<text x="1072" y="374" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">배정</text>
+<rect x="954" y="464" width="76" height="22" fill="#fff8e9"/>
+<text x="992" y="482" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">작성</text>
+<rect x="632" y="464" width="104" height="22" fill="#fff8e9"/>
+<text x="684" y="482" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">입력</text>
+<rect x="272" y="464" width="104" height="22" fill="#fff8e9"/>
+<text x="324" y="482" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">렌더</text>
+<rect x="176" y="356" width="96" height="22" fill="#fff8e9"/>
+<text x="224" y="374" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">확인</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">진행은 Ensemble Flow 지침을 따르고, Orca는 세션을 실행하고, Ensemble Me는 영상을 만듭니다.</text>
 </svg>

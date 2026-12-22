@@ -28,7 +28,7 @@ One production is called a Run. Its files are in `work/ensemble-flow/<run-id>/` 
 | `follow` | Sends your words or the audience report to the director | `packets/<key>.md` |
 | `audience p01` | The audience watches the first whole-film preview | `review.md` |
 
-Previews and the master are made with the video project's `workshop.py`. [From preview to approval](review.md) covers what follows.
+The video project's Workshop (`workshop/workshop.py`) renders previews and the master. [From preview to approval](review.md) covers what follows.
 
 ## Choosing a director
 
@@ -36,12 +36,12 @@ Previews and the master are made with the video project's `workshop.py`. [From p
 
 [Open diagram](figures/workflow.html) · [SVG](figures/workflow.svg)
 
-Pick a song with a head (the main melody), several solos and a return to the head. With a director already chosen, use `director opus S001` or `director astra S001` with the actual ID. Show only that song and wait for the user before requesting the rest with [follow](dispatch.md).
+Pick a song with a head (the main melody), several solos and a return to the head. With a director already chosen, use `director opus S001` or `director astra S001` with the actual ID. Show just that song. If the user hasn’t approved it, ask for feedback and wait. Request the remaining songs with [follow](dispatch.md) only after approval.
 
-Without a chosen director, the coordinator runs a blind comparison.
+If no director has been chosen, Opus and Astra each make a cut. The coordinator hides their identities until the user chooses.
 
-1. Write the song ID to `first-song/song.txt`. Start `trial first`. Only after a successful completion start `trial second`. Each director has one hour including rendering and works in a separate folder. The script draws the order once.
-2. After both succeed, `trial publish` uses FFmpeg to copy the complete 720p renders with automatic metadata mapping disabled. Show only the randomly numbered `1.mp4` and `2.mp4` without hints. Nothing goes online.
+1. Write the song ID to `first-song/song.txt`. Start `trial first`. Only after a successful completion start `trial second`. The script draws the order once. Each director works separately for up to one hour including rendering. `trial first` is a command. `dispatch/trial-first/` holds its request records. The cuts go in `first-song/a/` and `first-song/b/`.
+2. After both succeed, `trial publish` uses FFmpeg to copy the complete 720p renders with automatic metadata mapping disabled. The script draws the numbers independently of the work order. Show only `1.mp4` and `2.mp4` without hints. Nothing goes online.
 3. If neither works, stop and discuss why. Otherwise run `trial choose 1` or `trial choose 2` according to the user's answer. Reveal the directors and [identify the chosen session](dispatch.md) before sending `follow`.
 
 Record the user's exact words with the date in `style/DIRECTION.md`. Later directors can read what worked for this film without treating it as a rule.

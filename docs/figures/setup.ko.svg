@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="setup.ko-title setup.ko-desc" id="setup-ko-root">
-<title id="setup.ko-title">설치 파일과 백업의 위치</title>
-<desc id="setup.ko-desc">소스 저장소에서 install.sh를 실행합니다. 설치 후 Orca에서 영상 프로젝트를 엽니다.</desc>
+<title id="setup.ko-title">Ensemble Flow를 설치하는 두 가지 방법</title>
+<desc id="setup.ko-desc">CLI와 수동 설치 스크립트는 같은 전역 폴더에 설치하며, 수동 스크립트는 기존 설치본을 백업합니다.</desc>
 <defs>
-      <style>#setup-ko-root figure { margin:0;overflow-x:auto }
-      #setup-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #setup-ko-root a { color:#fff8e9 }</style><marker id="setup-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="setup-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -13,38 +11,39 @@
 <rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<rect x="56" y="160" width="344" height="432" rx="8" fill="#e5eff5" stroke="none" stroke-width="2"/>
-<rect x="80" y="248" width="296" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
-<rect x="80" y="420" width="296" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="448" y="160" width="776" height="432" rx="8" fill="#f5e9d4" stroke="none" stroke-width="2"/>
-<rect x="480" y="248" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="864" y="420" width="328" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
-<rect x="864" y="248" width="328" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<path d="M376 298 L480 298" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
-<path d="M780 298 L864 298" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
-<path d="M1028 348 L1028 420" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
-<path d="M228 420 L228 348" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
-<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    06     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">설치 파일과 백업의 위치</text>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    02     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">Ensemble Flow를 설치하는 두 가지 방법</text>
 <circle cx="1056" cy="84" r="7" fill="#155488"/>
 <circle cx="1092" cy="68" r="7" fill="#155488"/>
 <circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1164" cy="60" r="7" fill="#155488"/>
 <circle cx="1200" cy="68" r="7" fill="#155488"/>
-<text x="84" y="208" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW</text>
-<text x="228" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">설치기</text>
-<text x="228" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">scripts/install.sh</text>
-<text x="228" y="465" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">SKILL.md</text>
-<text x="228" y="496" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">references/</text>
-<text x="228" y="556" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">scripts/dispatch.sh</text>
-<text x="480" y="208" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">~/.agents/</text>
-<text x="630" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">1   임시 복사</text>
-<text x="630" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">.ensemble-install.*</text>
-<text x="1028" y="465" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">3   설치본 교체</text>
-<text x="1028" y="496" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">skills/ensemble-flow/</text>
-<text x="1028" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">2   기존 설치본이 있으면 백업</text>
-<text x="1028" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">backups/ensemble-flow.*</text>
-
-<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">소스 저장소에서 install.sh를 실행합니다. 설치 후 Orca에서 영상 프로젝트를 엽니다.</text>
+<rect x="56" y="160" width="696" height="164" rx="8" fill="#e5eff5" stroke="none" stroke-width="2"/>
+<rect x="56" y="352" width="696" height="240" rx="8" fill="#f5e9d4" stroke="none" stroke-width="2"/>
+<rect x="824" y="160" width="400" height="432" rx="8" fill="#e5eff5" stroke="none" stroke-width="2"/>
+<path d="M724 252 H844" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
+<path d="M348 520 H408" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
+<path d="M724 520 H844" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-ko-tip)"/>
+<text x="84" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">권장 설치   /   SKILLS CLI</text>
+<rect x="84" y="216" width="640" height="72" rx="8" fill="#112e49" stroke="none" stroke-width="2"/>
+<text x="404" y="259" font-family="Geist Mono,Menlo,monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#fff8e9">npx skills add soom-kang/ensemble-flow -g -a codex</text>
+<text x="84" y="391" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">수동 설치   /   저장소 루트에서 실행</text>
+<text x="84" y="429" font-family="Geist Mono,Menlo,monospace" font-size="21" font-weight="600" text-anchor="start" fill="#112e49">bash scripts/install.sh</text>
+<rect x="84" y="472" width="264" height="96" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<text x="216" y="512" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#112e49">파일 준비</text>
+<text x="216" y="543" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">.ensemble-install.*</text>
+<rect x="408" y="472" width="316" height="96" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<text x="566" y="512" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#112e49">기존 설치본이 있으면 백업</text>
+<text x="566" y="543" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">backups/ensemble-flow.*</text>
+<text x="844" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">전역 스킬   /   CODEX</text>
+<rect x="844" y="216" width="360" height="352" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<text x="1024" y="262" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">설치 폴더</text>
+<text x="1024" y="306" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="500" text-anchor="middle" fill="#112e49">~/.agents/skills/ensemble-flow</text>
+<rect x="880" y="336" width="288" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<text x="1024" y="380" font-family="Geist Mono,Menlo,monospace" font-size="19" font-weight="400" text-anchor="middle" fill="#112e49">SKILL.md</text>
+<text x="1024" y="416" font-family="Geist Mono,Menlo,monospace" font-size="19" font-weight="400" text-anchor="middle" fill="#112e49">references/</text>
+<text x="1024" y="452" font-family="Geist Mono,Menlo,monospace" font-size="19" font-weight="400" text-anchor="middle" fill="#112e49">scripts/dispatch.sh</text>
+<text x="1024" y="526" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#466379">스크립트가 준비한 파일로 교체</text>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">기존 설치본을 백업하려면 수동 설치를 선택하세요. 설치 후 영상 프로젝트에서 새 Orca 세션을 여세요.</text>
 </svg>

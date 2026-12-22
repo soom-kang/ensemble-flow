@@ -34,7 +34,11 @@ orca orchestration worker-list --environment local --run "$run_id" --json
 
 ## 확인된 상황에 맞는 명령 하나만 쓰기
 
-**작업이 실패했다면** Orca에서 실패를 확인하고 원인을 해결한 뒤 한 번만 다시 요청합니다. 가장 최근에 실패한 Dispatch ID를 씁니다.
+**Orca에서 Task 실패를 확인했다면** 다음 순서로 진행합니다.
+
+1. 실패한 시도의 `receipt.json`에 ID가 있으면 `result.taskId`를 `task_id`에, `result.dispatchId`를 `failed_dispatch_id`에 넣습니다.
+2. 이 Run의 `task-list`와 `worker-list`에서 두 ID를 대조합니다. 해당 Task에서 가장 최근에 실패한 Dispatch인지, 이후에 시작해 진행 중이거나 성공한 시도가 없는지 확인합니다. 요청 기록이 없다면 Orca에서 확인한 ID만 씁니다. 기록이 어긋나거나 결과가 불분명하면 멈춥니다.
+3. 원인을 해결한 뒤 한 번만 다시 요청합니다.
 
 ```sh
 bash "$S/scripts/dispatch.sh" "$R" retry "$task_id" "$failed_dispatch_id"
@@ -52,9 +56,9 @@ Evidence: local-before-call
 `Evidence`에는 두 값 중 하나를 씁니다.
 
 - `local-before-call`: Orca를 호출하기 전에 이 Mac에서 실패했습니다.
-- `orca-confirmed-absent`: Orca가 요청이 없다고 확인했습니다. 이때는 `Request`에 Orca 요청 ID를 적습니다.
+- `orca-confirmed-absent`: Orca가 요청이 없다고 확인했습니다. 원래 호출의 Orca 응답이나 오류 출력(`receipt.json`, `stderr.log`)에서 해당 요청 ID를 확인해 `Request`에 적습니다. Task ID나 Dispatch ID로 대신할 수 없습니다. 요청 ID나 미발행 사실을 확인할 수 없으면 중단하세요.
 
-후속 요청이라면 `Role`에 `follow`를 쓰고 `Key`와 `Target`을 더합니다. 처음 역할을 배정할 때 쓴 `packet.md`가 없으면 처음 지시를 확인한 뒤 `Packet: confirmed-original`을 적습니다. 후속 요청은 원래 지시문이 있어야만 복구할 수 있습니다. 그다음 알맞은 명령을 한 번 실행합니다.
+후속 요청이라면 `Role`에 `follow`를 쓰고 `Key`와 `Target`을 더합니다. 처음 역할을 배정할 때 쓴 `packet.md`가 없으면 처음 지시를 확인한 뒤 `Packet: confirmed-original`을 적습니다. 후속 요청은 원래 `packet.md`와 `target.txt`가 모두 있어야만 복구할 수 있습니다. 그다음 알맞은 명령을 한 번 실행합니다.
 
 ```sh
 # 역할이 시작되지 않았을 때
@@ -84,7 +88,7 @@ bash "$S/scripts/dispatch.sh" "$R" recover-follow "$key"
 
 ## 멈춰야 할 때
 
-- 세션을 시작할 때 종료 코드 0은 CLI가 정상 종료됐다는 뜻입니다. Task 결과는 따로 기다립니다. 2는 로컬 조건에 맞지 않아 보내지 않았다는 뜻일 수 있습니다. 그 밖에는 Orca의 종료 코드가 그대로 나옵니다.
+- 세션을 시작할 때 종료 코드 0은 CLI가 정상 종료됐다는 뜻입니다. Task 결과는 따로 기다립니다. 종료 코드 2는 로컬 검사와 Orca CLI 양쪽에서 나올 수 있습니다. 오류 출력을 읽고 `stderr.log`가 있으면 함께 살핀 뒤 Orca 기록과 대조합니다. 종료 코드나 요청 기록 누락만으로 재시도하지 않습니다.
 - 복구는 요청마다 한 번만 합니다. 복구에 실패하면 멈추고 사용자에게 알립니다.
 - 맡을 수 없는 역할이 있으면 어떤 역할이고 무엇이 없는지 알립니다. 허락 없이 다른 모델로 바꾸거나 유료 API를 쓰지 않습니다.
 - 귀가 소리를 듣지 못하면 진행이 같은 지침으로 듣습니다. 둘 다 듣지 못하면 제작을 멈춥니다.

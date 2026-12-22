@@ -34,7 +34,11 @@ Silence, a missing receipt or a failed command does not prove that a worker stop
 
 ## Use the one command that fits
 
-**If a task failed,** confirm the failure in Orca and fix its cause, then retry once. Use the latest failed Dispatch ID.
+**If Orca confirms a failed Task**, match the attempt to this Run before retrying.
+
+1. When available, read `result.taskId` into `task_id` and `result.dispatchId` into `failed_dispatch_id` from the failed attempt's `receipt.json`.
+2. Cross-check both IDs against `task-list` and `worker-list`. Confirm that the Dispatch is the latest failed attempt for that Task and no newer attempt is active or successful. If the receipt is missing, use only IDs verified in Orca. Stop if any record conflicts or the outcome remains unclear.
+3. Fix the cause and retry once.
 
 ```sh
 bash "$S/scripts/dispatch.sh" "$R" retry "$task_id" "$failed_dispatch_id"
@@ -52,9 +56,9 @@ Evidence: local-before-call
 `Evidence` takes one of two values.
 
 - `local-before-call`: it failed on this Mac before Orca was called.
-- `orca-confirmed-absent`: Orca confirmed that there is no such request. Add `Request` with the Orca request ID.
+- `orca-confirmed-absent`: Orca confirmed that there is no such request. Use the request ID from the original Orca response or error output (`receipt.json` or `stderr.log`) for `Request`. Never substitute a Task or Dispatch ID. Stop if the request ID or the absence of the request cannot be confirmed.
 
-For a follow-up, use `follow` as the `Role` and add `Key` and `Target`. For an initial role only, if the original instructions in `packet.md` are missing, confirm what they were and add `Packet: confirmed-original`. A follow-up can be recovered only when its original packet exists. Then run the matching command once.
+For a follow-up, use `follow` as the `Role` and add `Key` and `Target`. For an initial role only, if the original instructions in `packet.md` are missing, confirm what they were and add `Packet: confirmed-original`. A follow-up can be recovered only when both its original `packet.md` and `target.txt` exist. Then run the matching command once.
 
 ```sh
 # A role never started
@@ -84,7 +88,7 @@ Role names match the folders in `dispatch/`: `ingest`, `ears`, `trial-first`, `t
 
 ## When to stop
 
-- For a worker launch, exit code 0 indicates that the CLI returned successfully. Wait for the Task result. Code 2 can mean that a local check refused it and nothing was sent. Otherwise you see Orca's own exit code.
+- For a worker launch, exit code 0 indicates that the CLI returned successfully. Wait for the Task result. Exit code 2 can come from a local check or from the Orca CLI. Inspect the error output and `stderr.log` if present, then reconcile the Orca records. Never retry based on the exit code or a missing receipt.
 - Each request can be recovered once. If recovery fails, stop and tell the user.
 - If a role cannot run, say which one and what is missing. Never switch models or use a paid API without permission.
 - If the ears cannot hear, the coordinator listens with the same instructions. If neither can hear, production stops.

@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="workflow-title workflow-desc" id="workflow-root">
-<title id="workflow-title">Choosing a director by watching one song</title>
-<desc id="workflow-desc">The trials run in sequence. If neither cut works, stop and discuss why.</desc>
+<title id="workflow-title">Choosing a director for the film</title>
+<desc id="workflow-desc">Approve one director’s cut or choose between two anonymous cuts made in sequence, pausing for discussion if none works.</desc>
 <defs>
-      <style>#workflow-root figure { margin:0;overflow-x:auto }
-      #workflow-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #workflow-root a { color:#fff8e9 }</style><marker id="workflow-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="workflow-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -13,43 +11,53 @@
 <rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
 <rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<rect x="56" y="164" width="316" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
-<rect x="464" y="164" width="312" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="864" y="164" width="360" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="56" y="360" width="316" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="864" y="360" width="360" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
-<rect x="464" y="360" width="312" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
-<rect x="464" y="512" width="312" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
-<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
-<path d="M372 214 L464 214" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M776 214 L864 214" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M214 264 L214 360" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M1044 264 L1044 360" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M372 410 L464 410" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M864 410 L776 410" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<path d="M620 460 L620 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
-<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    03     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">Choosing a director by watching one song</text>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    04     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">Choosing a director for the film</text>
 <circle cx="1056" cy="84" r="7" fill="#155488"/>
 <circle cx="1092" cy="68" r="7" fill="#155488"/>
 <circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1164" cy="60" r="7" fill="#155488"/>
 <circle cx="1200" cy="68" r="7" fill="#155488"/>
-<text x="214" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Director chosen?</text>
-<text x="214" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">Before the first song</text>
-<text x="620" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">First trial</text>
-<text x="620" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Random order</text>
-<text x="1044" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Second trial</text>
-<text x="1044" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Same song · separate folder</text>
-<text x="418" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">NO</text>
-<text x="214" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">One cut</text>
-<text x="214" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Chosen director</text>
-<text x="250" y="316" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">YES</text>
-<text x="1044" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">Blind choice</text>
-<text x="1044" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">1.mp4 / 2.mp4</text>
-<text x="620" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Your decision</text>
-<text x="620" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Approve or choose</text>
-<text x="620" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">One director</text>
-<text x="620" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">film/</text>
-<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">The trials run in sequence. If neither cut works, stop and discuss why.</text>
+<path d="M372 248 H420" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M212 336 V396" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M372 476 H420" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M692 248 H728 Q736 248 736 256 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M692 476 H728 Q736 476 736 468 V368" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<circle cx="736" cy="362" r="5" fill="#112e49"/>
+<path d="M740 362 H768" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M1032 362 H1108 Q1116 362 1116 354 V284" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<path d="M900 458 V520" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-tip)"/>
+<rect x="374" y="220" width="44" height="24" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<text x="396" y="238" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#155488">YES</text>
+<rect x="222" y="354" width="60" height="24" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<text x="252" y="372" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#155488">NO</text>
+<rect x="1040" y="334" width="72" height="24" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<text x="1076" y="352" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#155488">YES</text>
+<rect x="910" y="478" width="64" height="24" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<text x="942" y="496" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#155488">NO</text>
+<polygon points="52,248 212,160 372,248 212,336" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<text x="212" y="242" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#112e49">Director</text>
+<text x="212" y="269" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#112e49">chosen?</text>
+<rect x="420" y="196" width="272" height="104" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<text x="556" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#fff8e9">One director</text>
+<text x="556" y="271" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">Watch one cut</text>
+<rect x="52" y="396" width="320" height="160" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<text x="212" y="438" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#112e49">Opus + Astra</text>
+<text x="212" y="469" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Independent cuts</text>
+<text x="212" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">One at a time</text>
+<text x="212" y="525" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Random order</text>
+<rect x="420" y="424" width="272" height="104" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<text x="556" y="468" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#112e49">Blind comparison</text>
+<text x="556" y="499" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">1.mp4   /   2.mp4</text>
+<polygon points="768,362 900,266 1032,362 900,458" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<text x="900" y="356" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#ad3b10">Approve</text>
+<text x="900" y="383" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#ad3b10">or pick one?</text>
+<rect x="1008" y="180" width="216" height="104" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<text x="1116" y="224" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#fff8e9">Continue</text>
+<text x="1116" y="255" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">Edit the rest</text>
+<rect x="740" y="520" width="320" height="88" rx="8" fill="#e5eff5" stroke="#c7d5db" stroke-width="2"/>
+<text x="900" y="556" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#112e49">Pause and discuss</text>
+<text x="900" y="587" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">What needs to change?</text>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">We wait for your approval or choice before editing the rest. If unclear, we ask again.</text>
 </svg>

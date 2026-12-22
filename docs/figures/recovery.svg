@@ -3,9 +3,7 @@
 <title id="recovery-title">Should you send the request again?</title>
 <desc id="recovery-desc">Never retry automatically. If the evidence is unclear, stop and reconcile the Orca records.</desc>
 <defs>
-      <style>#recovery-root figure { margin:0;overflow-x:auto }
-      #recovery-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #recovery-root a { color:#fff8e9 }</style><marker id="recovery-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="recovery-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -32,16 +30,16 @@
 <path d="M1084 456 L1084 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
 <path d="M784 252 V276 q0 8 8 8 H1076 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
 <text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    08     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">Should you send the request again?</text>
-<circle cx="1056" cy="84" r="7" fill="#155488"/>
-<circle cx="1092" cy="68" r="7" fill="#155488"/>
-<circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
-<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">Should you send the request again?</text>
+<circle cx="1056" cy="84" r="7" fill="#466379"/>
+<circle cx="1092" cy="68" r="7" fill="#466379"/>
+<circle cx="1128" cy="76" r="7" fill="#466379"/>
+<circle cx="1164" cy="60" r="7" fill="#466379"/>
+<circle cx="1200" cy="68" r="7" fill="#466379"/>
 <text x="640" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Check the same Run</text>
-<text x="640" y="228" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
+<text x="640" y="228" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
 <text x="196" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Success</text>
-<text x="196" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
+<text x="196" y="432" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
 <text x="196" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Use the result</text>
 <text x="196" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Matching Task</text>
 <text x="492" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Active or unclear</text>
@@ -53,7 +51,7 @@
 <text x="788" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Retry once</text>
 <text x="788" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">retry</text>
 <text x="1084" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Never issued</text>
-<text x="1084" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
+<text x="1084" y="432" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
 <text x="1084" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Recover once</text>
 <text x="1084" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Start or follow-up</text>
 <text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">Never retry automatically. If the evidence is unclear, stop and reconcile the Orca records.</text>

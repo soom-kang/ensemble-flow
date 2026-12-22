@@ -2,7 +2,7 @@
 
 **English** · [한국어](architecture.ko.md) · [Ensemble Flow](../README.md)
 
-Open the video project in local Orca. The original Codex session coordinates one film. A production request with `$ensemble-flow` or `/ensemble-flow` starts a Run. Asking how the skill works or reviewing its files leaves the project idle.
+Open the video project in local Orca. The Codex session where you request the film is the coordinator. Each worker is a separate session that receives a Task and a Dispatch from Orca and follows only that assignment. A production request with `$ensemble-flow` or `/ensemble-flow` starts a Run. Asking how the skill works or reviewing its files leaves the project idle.
 
 ![Who decides, what Orca tracks and what code checks](figures/architecture.svg)
 
@@ -23,6 +23,6 @@ Suppose you ask to see the drummer answer a bass solo. The coordinator copies yo
 
 [dispatch.sh](../scripts/dispatch.sh) builds a packet of instructions and paths. It checks the Run path and reserves a folder for each attempt. Orca starts workers in the current worktree. A packet limits what a worker should read or write by instruction. Workers share the project filesystem.
 
-The coordinator must wait for successful completion, protect the blind comparison and ask for your answer at each review. The script cannot tell whether you have answered. The workshop checks the recorded approval against the film before rendering the master. Only you can decide whether the film is finished.
+The coordinator must wait for successful completion, protect the blind comparison and ask for your answer at each review. The script cannot tell whether you have answered. The project’s Workshop checks the recorded approval against the film before rendering the master. Only you can decide whether the film is finished.
 
-[Home](../README.md) · [Next · AI roles and model settings](models.md)
+[Home](../README.md) · [Next · Start in the video project](setup.md)

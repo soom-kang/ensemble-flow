@@ -1,8 +1,8 @@
-# Assign work in Orca
+# Orca assignments and follow-ups
 
 **English** · [한국어](dispatch.ko.md) · [Ensemble Flow](../README.md)
 
-These commands are for the coordinator. A worker that receives a Task and Dispatch follows only that packet. It never starts another Run.
+The coordinator runs these commands in the original Codex session where you requested the film. A worker that receives a Task and Dispatch follows only that packet. It never starts another Run.
 
 ![Packets, receipts and continuing a session](figures/dispatch.svg)
 
@@ -50,4 +50,4 @@ bash "$S/scripts/dispatch.sh" "$R" follow "$dispatch_id" "$R/packets/$key.md"
 
 Orca receives a `send` addressed to `dispatch:<id>`. The copy of the packet, `target.txt`, receipt and log stay under `dispatch/follow/revise-S002/`. Keep them for recovery.
 
-[Previous · Where the two repositories meet](ensemble-me.md) · [Home](../README.md) · [Next · Start in the video project](setup.md)
+[Previous · Where the two repositories meet](ensemble-me.md) · [Home](../README.md) · [Next · From preview to approval](review.md)

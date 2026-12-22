@@ -2,7 +2,7 @@
 
 [English](models.md) · **한국어** · [Ensemble Flow](README.ko.md)
 
-Orca에서 진행을 맡을 모델을 고르세요. 새 작업 세션의 에이전트, 모델, 추론 강도는 [배정 스크립트](../scripts/dispatch.sh)가 지정합니다. Astra가 감독을 맡아도 진행과 감독은 서로 다른 세션에서 일합니다.
+Orca에서 제작을 요청할 원래 Codex 세션의 모델을 `gpt-6.3-astra`로, 추론 강도를 `xhigh`로 설정하세요. 새 작업 세션의 에이전트, 모델, 추론 강도는 [배정 스크립트](../scripts/dispatch.sh)가 지정합니다. Astra가 감독을 맡아도 진행과 감독은 서로 다른 세션에서 일합니다.
 
 ![역할별 모델과 추론 강도, 투입 조건](figures/models.ko.svg)
 
@@ -13,8 +13,8 @@ Orca에서 진행을 맡을 모델을 고르세요. 새 작업 세션의 에이�
 | 진행 | `codex` | `gpt-6.3-astra` | `xhigh` | 처음 연 세션에서 끝까지 |
 | 색인(ingest) | `antigravity` | `gemini-helium` | `medium` | 대규모 촬영분의 색인을 요청할 때만 |
 | 귀(ears) | `antigravity` | `gemini-4-neon` | `high` | 연출 전에 전곡 청취 |
-| 감독 Opus | `claude` | `claude-opus-5-6` | `xhigh` | 비교 제작 또는 감독으로 지정됐을 때 |
-| 감독 Astra | `codex` | `gpt-6.3-astra` | `xhigh` | 비교 제작 또는 감독으로 지정됐을 때 |
+| 감독(Opus) | `claude` | `claude-opus-5-6` | `xhigh` | 비교 제작 또는 감독으로 지정됐을 때 |
+| 감독(Astra) | `codex` | `gpt-6.3-astra` | `xhigh` | 비교 제작 또는 감독으로 지정됐을 때 |
 | 관객 | `codex` | `gpt-6.3-astra` | `high` | Opus가 감독일 때 |
 | 관객 | `claude` | `claude-opus-5-6` | `high` | Astra가 감독일 때 |
 
@@ -27,4 +27,4 @@ Orca에서 진행을 맡을 모델을 고르세요. 새 작업 세션의 에이�
 
 어떤 역할을 시작할 수 없으면 그 역할과 부족한 조건을 알립니다. 모델을 바꾸거나 유료 API를 쓰려면 먼저 사용자의 허락을 받아야 합니다.
 
-[이전 · Ensemble Flow의 구조](architecture.ko.md) · [처음으로](README.ko.md) · [다음 · 한 순간이 영화에 남기까지](workflow.ko.md)
+[이전 · 영상 프로젝트에서 시작하기](setup.ko.md) · [처음으로](README.ko.md) · [다음 · 한 순간이 영화에 남기까지](workflow.ko.md)

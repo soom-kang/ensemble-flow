@@ -2,7 +2,7 @@
 
 **English** · [한국어](models.ko.md) · [Ensemble Flow](../README.md)
 
-Select the coordinator in Orca. The [dispatcher](../scripts/dispatch.sh) supplies the agent, model and effort for each new worker. Even when Astra directs, the coordinator and director have separate sessions.
+In the original Codex session where you request the film, select `gpt-6.3-astra` with `xhigh` for coordination. The [dispatcher](../scripts/dispatch.sh) supplies the agent, model and effort for each new worker. Even when Astra directs, the coordinator and director have separate sessions.
 
 ![Model, agent and effort for each assignment](figures/models.svg)
 
@@ -13,8 +13,8 @@ Select the coordinator in Orca. The [dispatcher](../scripts/dispatch.sh) supplie
 | Coordinator | `codex` | `gpt-6.3-astra` | `xhigh` | Original session throughout |
 | ingest | `antigravity` | `gemini-helium` | `medium` | Only on request for a large shoot |
 | ears | `antigravity` | `gemini-4-neon` | `high` | Every song before directing |
-| Opus | `claude` | `claude-opus-5-6` | `xhigh` | Trial or chosen director |
-| Astra | `codex` | `gpt-6.3-astra` | `xhigh` | Trial or chosen director |
+| Director (Opus) | `claude` | `claude-opus-5-6` | `xhigh` | Trial or chosen director |
+| Director (Astra) | `codex` | `gpt-6.3-astra` | `xhigh` | Trial or chosen director |
 | Audience | `codex` | `gpt-6.3-astra` | `high` | Opus directed |
 | Audience | `claude` | `claude-opus-5-6` | `high` | Astra directed |
 
@@ -27,4 +27,4 @@ Select the coordinator in Orca. The [dispatcher](../scripts/dispatch.sh) supplie
 
 If a role is unavailable, report the role and what is missing. Ask permission before changing a model or using a paid API.
 
-[Previous · How Ensemble Flow works](architecture.md) · [Home](../README.md) · [Next · Follow one musical moment](workflow.md)
+[Previous · Start in the video project](setup.md) · [Home](../README.md) · [Next · Follow one musical moment](workflow.md)

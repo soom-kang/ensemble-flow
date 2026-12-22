@@ -3,9 +3,7 @@
 <title id="recovery.ko-title">작업을 다시 요청해도 될까요?</title>
 <desc id="recovery.ko-desc">자동 재시도는 하지 않습니다. 결과가 불분명하면 멈추고 Orca 기록을 대조합니다.</desc>
 <defs>
-      <style>#recovery-ko-root figure { margin:0;overflow-x:auto }
-      #recovery-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #recovery-ko-root a { color:#fff8e9 }</style><marker id="recovery-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="recovery-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -32,16 +30,16 @@
 <path d="M1084 456 L1084 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-ko-tip)"/>
 <path d="M784 252 V276 q0 8 8 8 H1076 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-ko-tip)"/>
 <text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    08     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">작업을 다시 요청해도 될까요?</text>
-<circle cx="1056" cy="84" r="7" fill="#155488"/>
-<circle cx="1092" cy="68" r="7" fill="#155488"/>
-<circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
-<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">작업을 다시 요청해도 될까요?</text>
+<circle cx="1056" cy="84" r="7" fill="#466379"/>
+<circle cx="1092" cy="68" r="7" fill="#466379"/>
+<circle cx="1128" cy="76" r="7" fill="#466379"/>
+<circle cx="1164" cy="60" r="7" fill="#466379"/>
+<circle cx="1200" cy="68" r="7" fill="#466379"/>
 <text x="640" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">같은 Run의 상태 확인</text>
-<text x="640" y="228" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
+<text x="640" y="228" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
 <text x="196" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">성공</text>
-<text x="196" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
+<text x="196" y="432" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
 <text x="196" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">결과 사용</text>
 <text x="196" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">해당 Task</text>
 <text x="492" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">진행 중 또는 불명</text>
@@ -53,7 +51,7 @@
 <text x="788" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">한 번 재시도</text>
 <text x="788" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">retry</text>
 <text x="1084" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">미발행 확인</text>
-<text x="1084" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
+<text x="1084" y="432" font-family="Geist Mono,Menlo,monospace" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
 <text x="1084" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">한 번 복구</text>
 <text x="1084" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">시작 또는 후속 요청</text>
 <text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">자동 재시도는 하지 않습니다. 결과가 불분명하면 멈추고 Orca 기록을 대조합니다.</text>

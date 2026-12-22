@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="overview.ko-title overview.ko-desc" id="overview-ko-root">
 <title id="overview.ko-title">합주에서 최종본까지</title>
-<desc id="overview.ko-desc">첫 곡을 고르고 전편을 승인한 뒤, 최종본을 보고 완성 여부를 결정합니다.</desc>
+<desc id="overview.ko-desc">첫 곡을 선택하거나 승인하고 전편을 승인한 뒤, 최종본을 보고 완성 여부를 결정합니다.</desc>
 <defs>
-      <style>#overview-ko-root figure { margin:0;overflow-x:auto }
-      #overview-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
-      #overview-ko-root a { color:#fff8e9 }</style><marker id="overview-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+      <marker id="overview-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
 <rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
 <rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
@@ -31,12 +29,12 @@
 <path d="M948 502 H964 Q972 502 972 494 V274 Q972 266 980 266 H996" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-ko-tip)"/>
 <path d="M1098 316 L1098 452" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-ko-tip)"/>
 <text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    00     •     V2.0</text>
-<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">합주에서 최종본까지</text>
-<circle cx="1056" cy="84" r="7" fill="#155488"/>
-<circle cx="1092" cy="68" r="7" fill="#155488"/>
-<circle cx="1128" cy="76" r="7" fill="#155488"/>
-<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
-<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="400" text-anchor="start" fill="#112e49">합주에서 최종본까지</text>
+<circle cx="1056" cy="84" r="7" fill="#466379"/>
+<circle cx="1092" cy="68" r="7" fill="#466379"/>
+<circle cx="1128" cy="76" r="7" fill="#466379"/>
+<circle cx="1164" cy="60" r="7" fill="#466379"/>
+<circle cx="1200" cy="68" r="7" fill="#466379"/>
 <text x="136" y="274" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#155488">제작팀</text>
 <text x="136" y="510" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#155488">사용자</text>
 <text x="314" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">전곡 청취</text>
@@ -47,12 +45,13 @@
 <text x="828" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">720p · 검수 1회</text>
 <text x="1098" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">최종 렌더</text>
 <text x="1098" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">1080p</text>
-<text x="560" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">1   선택</text>
-<text x="560" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">첫 곡</text>
+<text x="560" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">1   첫 곡</text>
+<text x="560" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">선택 또는 승인</text>
 <text x="828" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">2   승인</text>
 <text x="828" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">전편 미리보기</text>
 <text x="1098" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">3   완성 판단</text>
 <text x="1098" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">최종본</text>
-<text x="926" y="392" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">수정</text>
-<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">첫 곡을 고르고 전편을 승인한 뒤, 최종본을 보고 완성 여부를 결정합니다.</text>
+<rect x="880" y="374" width="80" height="22" fill="#fff8e9"/>
+<text x="920" y="392" font-family="Geist Mono,Menlo,Apple SD Gothic Neo,monospace" font-size="16" font-weight="600" text-anchor="middle" fill="#155488">수정</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">첫 곡을 선택하거나 승인하고 전편을 승인한 뒤, 최종본을 보고 완성 여부를 결정합니다.</text>
 </svg>

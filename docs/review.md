@@ -34,7 +34,7 @@ After rendering, three or more moments in every song are compared with the appro
 | Result | What happens |
 |---|---|
 | They look the same | The master is delivered |
-| A defect shows only at 1080p | That song is repaired and rendered again at 720p. The repaired moment and at least two others are compared with the approved preview. The reason and the times are recorded, and you are told at delivery |
+| A defect shows only at 1080p | Follow the repair steps below before delivery |
 | They look different, or it is hard to tell | You see a new preview and answer again |
 
 ## How the coordinator records approval
@@ -46,7 +46,22 @@ Only after your explicit approval, the coordinator sets `R` to the Run folder, `
 .venv/bin/python workshop/workshop.py assemble "$R" --final
 ```
 
-The workshop records the preview inputs in `approval.json`. It checks for a nonempty quote. The coordinator must verify consent. Only for the resolution defect described above, [record the repair](../references/deliver.md) with `approve "$R" --fix S002 --reason "$reason" --compared 12.4,42,80.1`, substituting the actual song, reason and comparison times. Reassemble the master and compare again.
+The Workshop records the preview inputs in `approval.json`. It checks for a nonempty quote. The coordinator must verify consent.
+
+## Repair a defect visible only at 1080p
+
+1. Have the director fix only the affected song and render it again at 720p.
+2. Compare the new 720p render with the approved preview at the repaired moment and at least two other points in the song.
+3. If the picture looks different or you are unsure, stop. Show a new whole-film preview and get fresh approval before rendering at 1080p again.
+4. Only if the pictures match, [record the repair](../references/deliver.md) and reassemble the master. Substitute the actual song ID, reason and comparison times in seconds from the song's start.
+
+   ```sh
+   .venv/bin/python workshop/workshop.py approve "$R" --fix S002 --reason "$reason" --compared 12.4,42,80.1 &&
+   .venv/bin/python workshop/workshop.py assemble "$R" --final
+   ```
+
+5. Check the repair in the new master and compare at least three moments per song with the approved preview again. Apply the same decision table before delivery.
+6. At delivery, tell the user what changed, why and which moments you compared.
 
 ## Delivery
 
@@ -60,4 +75,4 @@ The workshop records the preview inputs in `approval.json`. It checks for a none
 
 You also hear how long each stage took and what was not verified. You decide whether the film is finished. Nothing is published.
 
-[Previous · Start in the video project](setup.md) · [Home](../README.md) · [Next · Before sending anything again](recovery.md)
+[Previous · Orca assignments and follow-ups](dispatch.md) · [Home](../README.md) · [Next · Before sending anything again](recovery.md)

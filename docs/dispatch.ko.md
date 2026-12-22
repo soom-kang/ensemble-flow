@@ -1,8 +1,8 @@
-# Orca에서 작업 배정하기
+# Orca 작업 배정과 후속 요청
 
 [English](dispatch.md) · **한국어** · [Ensemble Flow](README.ko.md)
 
-진행이 사용하는 명령입니다. Task와 Dispatch를 받은 세션은 전달받은 지시문만 따릅니다. 새 Run을 시작하지 않습니다.
+진행은 사용자가 제작을 요청한 원래 Codex 세션에서 이 명령을 실행합니다. Task와 Dispatch를 받은 세션은 전달받은 지시문만 따릅니다. 새 Run을 시작하지 않습니다.
 
 ![지시문과 요청 기록, 같은 세션에 이어서 요청하는 법](figures/dispatch.ko.svg)
 
@@ -10,7 +10,7 @@
 
 ## 귀에게 보낼 지시문 확인하기
 
-**`trial publish`, `trial choose`, `retry`는 `--print`를 붙여도 실제로 실행됩니다.** 지시문 미리보기는 내용만 보여 줍니다. 관객이 볼 영상의 존재 여부처럼 실제 배정 때만 확인하는 조건도 있습니다.
+**`trial publish`, `trial choose`, `retry`에는 `--print`를 쓰지 마세요. 이 옵션을 붙여도 명령이 실제로 실행됩니다.** 지시문 미리보기는 내용만 보여 줍니다. 관객이 볼 영상의 존재 여부처럼 실제 배정 때만 확인하는 조건도 있습니다.
 
 영상 프로젝트 루트에서 `run_example`을 기존 Run ID로 바꿔 실행합니다. [dispatch.sh](../scripts/dispatch.sh)는 현재 프로젝트의 `work/ensemble-flow/` 아래에 있는 Run 폴더의 절대 경로를 받습니다. 검사 대상 경로에 심볼릭 링크가 있으면 멈춥니다.
 
@@ -50,4 +50,4 @@ bash "$S/scripts/dispatch.sh" "$R" follow "$dispatch_id" "$R/packets/$key.md"
 
 스크립트가 Orca의 `send`로 `dispatch:<id>`에 요청을 보냅니다. `dispatch/follow/revise-S002/`에 지시문 사본, `target.txt`, 요청 기록과 로그가 남습니다. 복구에 필요하므로 보관합니다.
 
-[이전 · 두 저장소가 만나는 지점](ensemble-me.ko.md) · [처음으로](README.ko.md) · [다음 · 영상 프로젝트에서 시작하기](setup.ko.md)
+[이전 · 두 저장소가 만나는 지점](ensemble-me.ko.md) · [처음으로](README.ko.md) · [다음 · 미리보기부터 승인까지](review.ko.md)

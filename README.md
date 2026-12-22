@@ -6,11 +6,19 @@
 
 Ensemble Flow turns a fixed-camera jazz rehearsal into a film with the original sound and a chapter list. **One director makes the whole film.** You watch 720p previews and say what you think, and your approval starts the 1080p master.
 
-Ensemble Flow is a skill for local Orca. It coordinates sessions and reviews. Your video project supplies the tools and creative direction. [Ensemble Me](https://github.com/soom-kang/ensemble-me) is the reference project, with a render engine that previews a song in about 1–2 minutes.
+**First time here? Follow [setup and your first request](docs/setup.md).** Ensemble Flow assigns work in local Orca. A separate video project such as [Ensemble Me](https://github.com/soom-kang/ensemble-me) holds your recordings, creative direction and production tools.
 
-## Make a film
+## Quick start
 
-Open your video project in local Orca. In the original Codex session, select `gpt-6.3-astra` with `xhigh`. If this is your first time, [prepare the project](docs/setup.md) first.
+1. Have Git and Node.js with npm and npx ready. If you already have the skill, finish active Runs and back up your copy first.
+2. In a terminal, install the skill for Codex across your account. This public repository needs no GitHub login.
+
+```sh
+npx skills add soom-kang/ensemble-flow -g -a codex
+```
+
+3. Prepare the [video project and its dependencies](docs/ensemble-me.md) separately. Put recordings in `input/` in shooting order.
+4. Open the **video project** in local Orca. Start a fresh Codex session with `gpt-6.3-astra` at `xhigh`. Substitute your players and instruments in this request.
 
 ```text
 $ensemble-flow
@@ -30,26 +38,30 @@ You review the first song, the whole film and the master. Approving the whole fi
 | Director | `claude-opus-5-6` or `gpt-6.3-astra` `xhigh` | Concept, camera, graphics, code, renders and revisions |
 | Audience | The other model, `high` | Watches the first whole-film preview once |
 
-![The coordinator prepares the material and the ears listen to every song. The director makes the first song and the rest, the coordinator assembles the film and the audience watches once. You watch and answer after the first song, the whole film and the master.](docs/figures/overview.svg)
+![Listening produces a music map. You approve one 720p song or choose between two cuts. The audience reviews the full film once. You approve the 720p film and decide whether the 1080p master is finished.](docs/figures/overview.svg)
 
 [HTML](docs/figures/overview.html) · [SVG](docs/figures/overview.svg) · [PNG](docs/figures/overview.png)
 
-If you have yet to choose a director, two directors make the same song in turn. You see only the numbered cuts. If you already have a director, you see one cut. Either way, the other songs wait for your answer.
+Your original Codex session coordinates the production. Each worker session handles only its assigned task.
+
+If you already have a director, approve the first song or give feedback. Otherwise two directors make the same song **one after the other**, with up to one hour each including rendering. Choose a numbered cut to select its director for the remaining songs. If neither works, production pauses to discuss why.
+
+In Ensemble Me, rendering a song at 720p takes about 1–2 minutes. Planning and editing take additional time.
 
 To resume, use the original session with `$ensemble-flow Resume Run <run-id>`. Finish active Runs before updating. Runs made with version 1 are finished and are not resumed here.
 
 ## Guides
 
-| Guide | Covers | Diagram |
-|---|---|---|
-| [How Ensemble Flow works](docs/architecture.md) | Who decides, what Orca tracks and what code checks | [SVG](docs/figures/architecture.svg) · [HTML](docs/figures/architecture.html) |
-| [AI roles and model settings](docs/models.md) | Model, agent and effort for each assignment | [SVG](docs/figures/models.svg) · [HTML](docs/figures/models.html) |
-| [Follow one musical moment](docs/workflow.md) | A drum reply, two trial cuts and the chosen director | [SVG](docs/figures/workflow.svg) · [HTML](docs/figures/workflow.html) |
-| [Where the two repositories meet](docs/ensemble-me.md) | Project files, music maps and rendering tools | [SVG](docs/figures/ensemble-me.svg) · [HTML](docs/figures/ensemble-me.html) |
-| [Assign work in Orca](docs/dispatch.md) | Packets, receipts and continuing a session | [SVG](docs/figures/dispatch.svg) · [HTML](docs/figures/dispatch.html) |
-| [Start in the video project](docs/setup.md) | Installation, first request, updates and backups | [SVG](docs/figures/setup.svg) · [HTML](docs/figures/setup.html) |
-| [From preview to approval](docs/review.md) | Audience feedback, your approval and the master | [SVG](docs/figures/review.svg) · [HTML](docs/figures/review.html) |
-| [Before sending anything again](docs/recovery.md) | Resume, distinguish failure from absence and recover once | [SVG](docs/figures/recovery.svg) · [HTML](docs/figures/recovery.html) |
+| Guide | Reader | Covers | Diagram |
+|---|---|---|---|
+| 01 [How Ensemble Flow works](docs/architecture.md) | New readers | Who decides, what Orca tracks and what code checks | [SVG](docs/figures/architecture.svg) · [HTML](docs/figures/architecture.html) |
+| 02 [Start in the video project](docs/setup.md) | Anyone installing or updating | Installation, first request, updates and backups | [SVG](docs/figures/setup.svg) · [HTML](docs/figures/setup.html) |
+| 03 [AI roles and model settings](docs/models.md) | Model operators | Model, agent and effort for each assignment | [SVG](docs/figures/models.svg) · [HTML](docs/figures/models.html) |
+| 04 [Follow one musical moment](docs/workflow.md) | Editors | A drum reply, two trial cuts and the chosen director | [SVG](docs/figures/workflow.svg) · [HTML](docs/figures/workflow.html) |
+| 05 [Where the two repositories meet](docs/ensemble-me.md) | Project maintainers | Project files, music maps and rendering tools | [SVG](docs/figures/ensemble-me.svg) · [HTML](docs/figures/ensemble-me.html) |
+| 06 [Orca assignments and follow-ups](docs/dispatch.md) | Coordinators | Packets, receipts and continuing a session | [SVG](docs/figures/dispatch.svg) · [HTML](docs/figures/dispatch.html) |
+| 07 [From preview to approval](docs/review.md) | Reviewers | Audience feedback, your approval and the master | [SVG](docs/figures/review.svg) · [HTML](docs/figures/review.html) |
+| 08 [Before sending anything again](docs/recovery.md) | Anyone resuming a Run | Resume, distinguish failure from absence and recover once | [SVG](docs/figures/recovery.svg) · [HTML](docs/figures/recovery.html) |
 
 ## Files
 

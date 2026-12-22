@@ -4,7 +4,7 @@
 
 Ensemble Flow는 역할과 순서, 사용자에게 묻는 시점을 정합니다. [Ensemble Me](https://github.com/soom-kang/ensemble-me)는 연출 방향과 제작 도구, 원본을 가지고 있습니다. 영화를 만들 때는 Orca에서 Ensemble Me를 엽니다.
 
-![음악 지도에는 곡 시작부터 잰 시각을 기록합니다. 그 순간을 어떻게 보여 줄지는 감독이 정합니다.](figures/ensemble-me.ko.svg)
+![제작실에서 청취용 클립과 측정값을 만들면 귀가 음악 지도를 씁니다. 감독은 S002의 42초에 들리는 드럼의 화답을 참고해 편집 계획을 세우고 720p로 렌더링합니다.](figures/ensemble-me.ko.svg)
 
 [도식 열기](figures/ensemble-me.ko.html) · [SVG](figures/ensemble-me.ko.svg)
 
@@ -20,7 +20,7 @@ npm --prefix remotion ci
 mkdir -p input references
 ```
 
-전역 스킬은 [이 저장소의 설치기](setup.ko.md#스킬-설치)로 설치합니다.
+여기까지 하면 제작실이 준비됩니다. 전역 스킬을 아직 설치하지 않았다면 [스킬 설치](setup.ko.md#스킬-설치)를 따라 하세요.
 
 ## 프로젝트가 갖춰야 할 것
 
@@ -39,11 +39,13 @@ mkdir -p input references
 
 진행은 로컬 Orca가 Run을 만들 때 보낸 응답을 `work/ensemble-flow/<run-id>/run.json`에 저장합니다. 아래 경로는 이 Run 폴더를 기준으로 합니다.
 
+[드럼이 베이스에 화답하는 예시](workflow.ko.md)에서 두 번째 곡 `S002`의 42초 지점은 음악 지도와 편집 계획에 모두 42초로 기록됩니다. 두 파일 모두 곡이 시작한 순간부터 시간을 잽니다.
+
 | 단계 | 파일과 명령 |
 |---|---|
 | 준비 | [작성 지침](../references/brief.md)에 따라 `brief.md`에 사용자 요청과 GUEST를 포함한 연주자 표기를 그대로 적습니다. 이름이 모호하면 먼저 묻습니다. `songs.json`에는 테이크마다 항목을 하나씩 만들고 원본 파일이 갈리면 구간을 나눕니다. `players.json`에는 1920×1080 기준으로 연주자의 가로 범위와 오려 낼 영역을 적습니다. |
-| 청취 | `map prepare`가 MP3 클립과 `music/listen/index.json`을 만듭니다. `map measure`가 측정한 박자, 타격, 세기를 그대로 두고 귀가 `music/S001.json`에 곡 구조와 주요 순간을 더합니다. |
-| 연출 | `film/concept.md`에 작품 구상을 적습니다. 곡마다 `film/S001/plan.json`을 만들고 필요하면 `gfx/`와 `look.h`를 추가합니다. `still --strip`으로 움직임을 확인하고 `renders/720.mp4`로 렌더링합니다. |
+| 청취 | `map prepare`가 MP3 클립과 `music/listen/index.json`을 만듭니다. `map measure`가 측정한 박자, 타격, 세기를 그대로 두고 귀가 `music/S002.json`에 곡 구조와 주요 순간을 더합니다. |
+| 연출 | `film/concept.md`에 작품 구상을 적습니다. 곡마다 `film/S002/plan.json`을 만들고 필요하면 `gfx/`와 `look.h`를 추가합니다. `still --strip`으로 움직임을 확인하고 `renders/720.mp4`로 렌더링합니다. |
 | 조립 | `assemble`은 바뀌지 않은 곡을 재사용하고 `previews/pNN/`에 `film.mp4`, `chapters.txt`, `inputs.json`을 만듭니다. 최종본을 만들기 전에 [승인 절차](review.ko.md)를 따릅니다. |
 
 ## 각 세션이 받는 지침
@@ -54,4 +56,4 @@ mkdir -p input references
 - **관객**은 전편과 챕터, 연주자 표기만 받습니다. 감독의 콘셉트와 계획, 코드는 열지 않습니다.
 - **진행**은 연출을 고치지 않습니다. 사용자의 말을 그대로 감독에게 전합니다.
 
-[이전 · 한 순간이 영화에 남기까지](workflow.ko.md) · [처음으로](README.ko.md) · [다음 · Orca에서 작업 배정하기](dispatch.ko.md)
+[이전 · 한 순간이 영화에 남기까지](workflow.ko.md) · [처음으로](README.ko.md) · [다음 · Orca 작업 배정과 후속 요청](dispatch.ko.md)
