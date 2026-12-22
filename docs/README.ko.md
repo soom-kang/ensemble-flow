@@ -2,11 +2,13 @@
 
 # <img src="../assets/mark.svg" width="30" alt=""> Ensemble Flow
 
-**[English](../README.md) · [한국어](README.ko.md)** · [v1.1.2](https://github.com/soom-kang/ensemble-flow/releases/tag/v1.1.2) · [MIT](../LICENSE)
+**[English](../README.md) · [한국어](README.ko.md)** · [v1.1.3](https://github.com/soom-kang/ensemble-flow/releases/tag/v1.1.3) · [MIT](../LICENSE)
 
 Ensemble Flow는 고정 카메라로 찍은 재즈 합주를 연주 순서대로 한 편에 담고, 원음에 맞춰 곡별 시작 시각을 정리합니다. 베이스 솔로에 드럼이 화답하면 두 사람을 한 화면에 담을 수 있습니다. 두 연출자가 각자 주목한 순간을 제안하고 편집자가 구도를 정합니다.
 
 **[Ensemble Me와 함께 쓰기](ensemble-me.ko.md)** · Ensemble Flow는 작업 순서와 검토 기준을 정합니다. Ensemble Me는 촬영본과 연출 지침, 렌더링 도구를 관리합니다.
+
+**이 문서에서** · [첫 편집](#첫-편집) · [시스템 아키텍처](#시스템-아키텍처) · [사용 안내](#사용-안내) · [Orca 작업 지침](#orca가-읽는-작업-지침)
 
 ## 첫 편집
 
@@ -20,14 +22,28 @@ Trumpet SOOM · Bass GUEST · Drums JIN
 
 완성본 `master.mp4`와 곡별 시작 시각 `chapters.txt`는 `output/ensemble-flow/<run-id>/`에 저장됩니다. 중대한 문제가 남으면 후보 파일과 이유를 알려 드립니다. 게시 전 직접 시청하세요.
 
-![한 번의 합주를 두 연출자가 각자 해석하고 두 검토자가 같은 편집본을 봅니다.](figures/overview.ko.svg)
+## 시스템 아키텍처
 
-[도식 열기](figures/overview.ko.html) · [SVG](figures/overview.ko.svg)
+C가 한 세션에서 제작을 총괄합니다. A가 촬영본을 분석하면 B와 C가 각자 연출안을 씁니다. C는 두 제안을 합쳐 렌더링하고, D와 E는 새 세션에서 편집본을 검토합니다. H는 대량 색인을 요청할 때만 참여합니다.
+
+![C가 전역 스킬과 프로젝트 배정표를 읽고 A, B, D, E에 작업을 맡깁니다. 로컬에서 렌더링하고 최대 v03까지 수정한 뒤 납품합니다. H는 요청할 때만 참여합니다.](figures/overview.ko.svg)
+
+[HTML](figures/overview.ko.html) · [SVG](figures/overview.ko.svg) · [PNG](figures/overview.ko.png) · [세션 배정표](workflow.ko.md#세션-배정)
+
+B와 D는 모두 `claude-opus-5-6`을 사용합니다. 맡은 일과 추론 강도는 다릅니다.
+
+| 세션 | 추론 강도 | 맡은 일 |
+|---|---|---|
+| B | `xhigh` | 이야기를 제안하고, 렌더링 전에 빠진 아이디어를 한 번 짚습니다. |
+| D | `high` | 새 세션에서 연출안을 보지 않고 확정한 편집본을 검토합니다. |
+
+이 배정은 새 Run부터 적용합니다. 기존 Run을 재개할 때는 처음 정한 Run 계약을 그대로 따릅니다.
 
 ## 사용 안내
 
 | English | 한국어 | SVG | HTML |
 |---|---|---|---|
+| [System architecture](../README.md#system-architecture) | [시스템 아키텍처](#시스템-아키텍처) | [EN](figures/overview.svg) · [KO](figures/overview.ko.svg) | [EN](figures/overview.html) · [KO](figures/overview.ko.html) |
 | [Start in the video project](setup.md) | [영상 프로젝트에서 시작하기](setup.ko.md) | [EN](figures/setup.svg) · [KO](figures/setup.ko.svg) | [EN](figures/setup.html) · [KO](figures/setup.ko.html) |
 | [Where the two repositories meet](ensemble-me.md) | [두 저장소가 만나는 지점](ensemble-me.ko.md) | [EN](figures/ensemble-me.svg) · [KO](figures/ensemble-me.ko.svg) | [EN](figures/ensemble-me.html) · [KO](figures/ensemble-me.ko.html) |
 | [Follow one musical cue](workflow.md) | [한 구간의 편집 과정](workflow.ko.md) | [EN](figures/workflow.svg) · [KO](figures/workflow.ko.svg) | [EN](figures/workflow.html) · [KO](figures/workflow.ko.html) |

@@ -15,9 +15,11 @@
 | C | codex | gpt-6.3-astra | xhigh | 총괄·편집 |
 | H | antigravity | gemini-helium | medium | 요청 시 대량 색인 |
 | A | antigravity | gemini-4-neon | high | 연주 분석 |
-| B | claude | claude-opus-5-5 | xhigh | 이야기 제안 |
-| D | claude | claude-opus-5-5 | high | 감상 흐름 검토 |
+| B | claude | claude-opus-5-6 | xhigh | 이야기 제안 |
+| D | claude | claude-opus-5-6 | high | 감상 흐름 검토 |
 | E | codex | gpt-6.3-astra | high | 타이밍·구도 검토 |
+
+B와 D는 모델이 같지만 맡은 일이 다릅니다. B는 `xhigh`로 이야기를 제안하고, 렌더링 전에 빠진 아이디어를 한 번 짚습니다. D는 `high`로 새 세션을 열어 연출안을 보지 않고 확정한 편집본을 검토합니다. 이 표는 영상을 만드는 Run에만 적용합니다. 세션이 어떻게 연결되는지는 [시스템 아키텍처](README.ko.md#시스템-아키텍처)에서 확인하세요.
 
 C는 처음 연 세션에서 끝까지 작업합니다. 시작 전에 프로젝트 루트, 모델, 추론 강도와 구독 계정 접근 권한을 확인하세요. 하나라도 불분명하면 멈춥니다. 허락 없이 모델을 바꾸거나 유료 API로 전환하지 않습니다.
 

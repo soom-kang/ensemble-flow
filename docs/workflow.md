@@ -15,9 +15,11 @@ A cue is a span of music or a visible reaction. Its ID lets the editor trace a r
 | C | codex | gpt-6.3-astra | xhigh | Coordinate and edit |
 | H | antigravity | gemini-helium | medium | Index on request |
 | A | antigravity | gemini-4-neon | high | Analyze takes |
-| B | claude | claude-opus-5-5 | xhigh | Propose a story |
-| D | claude | claude-opus-5-5 | high | Review pacing |
+| B | claude | claude-opus-5-6 | xhigh | Propose a story |
+| D | claude | claude-opus-5-6 | high | Review pacing |
 | E | codex | gpt-6.3-astra | high | Check timing and framing |
+
+B and D share a model but have different jobs. B proposes the story at `xhigh` and returns once before rendering to flag omissions. D opens a fresh session at `high` and reviews the locked cut without the proposals. This table covers video Runs only. The [system architecture](../README.md#system-architecture) shows how the sessions connect.
 
 C stays in the original session. Verify project root, model, effort and subscription access before starting. If any are unclear, pause. Do not substitute models or switch to a paid API without permission.
 

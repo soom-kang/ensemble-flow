@@ -2,11 +2,13 @@
 
 # <img src="assets/mark.svg" width="30" alt=""> Ensemble Flow
 
-**[English](README.md) · [한국어](docs/README.ko.md)** · [v1.1.2](https://github.com/soom-kang/ensemble-flow/releases/tag/v1.1.2) · [MIT](LICENSE)
+**[English](README.md) · [한국어](docs/README.ko.md)** · [v1.1.3](https://github.com/soom-kang/ensemble-flow/releases/tag/v1.1.3) · [MIT](LICENSE)
 
 Ensemble Flow edits a fixed-camera jazz rehearsal into one chronological film with the original sound and a chapter list. A bass solo can stay wide when the drummer answers. The two directors decide independently which moment matters, then the editor chooses the shot.
 
 **[Using Ensemble Me](docs/ensemble-me.md)** · Ensemble Flow coordinates the sessions and reviews. Ensemble Me provides the footage, style guides and rendering tools.
+
+**On this page** · [First edit](#first-edit) · [System architecture](#system-architecture) · [Guides](#guides) · [Orca instructions](#instructions-used-by-orca)
 
 ## First edit
 
@@ -20,14 +22,28 @@ Keep the drummer in frame when the bass solo gets a reply.
 
 Look in `output/ensemble-flow/<run-id>/` for `master.mp4` and `chapters.txt`. A serious unresolved issue leaves a candidate instead. Review the result yourself before publishing.
 
-![One recording feeds two independent proposals and two reviews.](docs/figures/overview.svg)
+## System architecture
 
-[Open diagram](docs/figures/overview.html) · [SVG](docs/figures/overview.svg)
+C leads the Run in one session. A analyzes the footage, then B and C write separate proposals. C combines them and renders the cut. D and E review it in fresh sessions. H joins only when you ask for bulk indexing.
+
+![C reads the global skill and project bindings, dispatches A, B, D and E, renders locally and delivers after up to three cuts. H joins only on request.](docs/figures/overview.svg)
+
+[HTML](docs/figures/overview.html) · [SVG](docs/figures/overview.svg) · [PNG](docs/figures/overview.png) · [Session map](docs/workflow.md#session-map)
+
+B and D both use `claude-opus-5-6`. Their jobs and effort differ.
+
+| Session | Effort | Job |
+|---|---|---|
+| B | `xhigh` | Proposes the story, then flags omissions once before rendering |
+| D | `high` | Reviews the locked cut in a fresh session without the proposals |
+
+These assignments apply to new Runs. Resume an existing Run under its original Run contract.
 
 ## Guides
 
 | English | 한국어 | SVG | HTML |
 |---|---|---|---|
+| [System architecture](#system-architecture) | [시스템 아키텍처](docs/README.ko.md#시스템-아키텍처) | [EN](docs/figures/overview.svg) · [KO](docs/figures/overview.ko.svg) | [EN](docs/figures/overview.html) · [KO](docs/figures/overview.ko.html) |
 | [Start in the video project](docs/setup.md) | [영상 프로젝트에서 시작하기](docs/setup.ko.md) | [EN](docs/figures/setup.svg) · [KO](docs/figures/setup.ko.svg) | [EN](docs/figures/setup.html) · [KO](docs/figures/setup.ko.html) |
 | [Where the two repositories meet](docs/ensemble-me.md) | [두 저장소가 만나는 지점](docs/ensemble-me.ko.md) | [EN](docs/figures/ensemble-me.svg) · [KO](docs/figures/ensemble-me.ko.svg) | [EN](docs/figures/ensemble-me.html) · [KO](docs/figures/ensemble-me.ko.html) |
 | [Follow one musical cue](docs/workflow.md) | [한 구간의 편집 과정](docs/workflow.ko.md) | [EN](docs/figures/workflow.svg) · [KO](docs/figures/workflow.ko.svg) | [EN](docs/figures/workflow.html) · [KO](docs/figures/workflow.ko.html) |

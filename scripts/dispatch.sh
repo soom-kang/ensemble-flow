@@ -134,8 +134,8 @@ launch() {
   case "$role" in
     ingest) agent=antigravity; model=gemini-helium; effort=medium ;;
     analysis) agent=antigravity; model=gemini-4-neon; effort=high ;;
-    opus) agent=claude; model=claude-opus-5-5; effort=xhigh ;;
-    creative) agent=claude; model=claude-opus-5-5; effort=high; version=v01 ;;
+    opus) agent=claude; model=claude-opus-5-6; effort=xhigh ;;
+    creative) agent=claude; model=claude-opus-5-6; effort=high; version=v01 ;;
     editorial) agent=codex; model=gpt-6.3-astra; effort=high; version=v01 ;;
     *) fail 'Unknown role' ;;
   esac

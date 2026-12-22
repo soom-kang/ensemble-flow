@@ -1,7 +1,7 @@
 ---
 name: ensemble-flow
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
 description: "Produce or resume a fixed-camera jazz rehearsal edit in local Orca with /ensemble-flow or $ensemble-flow. Coordinate independent direction and review, then deliver a long-form performance video and YouTube chapters. Questions and skill reviews do not start a Run."
 ---
 
@@ -16,8 +16,8 @@ If Orca supplied a Task and Dispatch, follow that packet only. Otherwise coordin
 | C | codex | gpt-6.3-astra | xhigh | Coordinate, write the Astra proposal, combine both proposals and edit |
 | H | antigravity | gemini-helium | medium | Index large shoots on request |
 | A | antigravity | gemini-4-neon | high | Analyze footage, music and references |
-| B | claude | claude-opus-5-5 | xhigh | Write the Opus proposal and flag omissions before rendering |
-| D | claude | claude-opus-5-5 | high | Review the viewing experience in a fresh session |
+| B | claude | claude-opus-5-6 | xhigh | Write the Opus proposal and flag omissions before rendering |
+| D | claude | claude-opus-5-6 | high | Review the viewing experience in a fresh session |
 | E | codex | gpt-6.3-astra | high | Review timing and framing in a fresh session |
 
 Use the installed orca-cli and orchestration guides. Substitute the session's resolved executable wherever commands show `orca`. If the project, subscription route or required settings are unavailable, identify the missing prerequisite before starting that step.
