@@ -1,32 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="setup-title setup-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title id="setup-title">Start in the video project</title>
-<desc id="setup-desc">Install once, then start a new Orca session in the project.</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="setup-title setup-desc" id="setup-root">
+<title id="setup-title">Where the installer puts the skill</title>
+<desc id="setup-desc">Run install.sh in the source checkout. Open the video project in Orca after installation.</desc>
 <defs>
-<marker id="setup-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
-<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
-</marker>
-</defs>
-<rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600" >ENSEMBLE FLOW   /   02</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600" >Start in the video project</text>
-<path d="M96 168v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="168" r="28" fill="#201e19"/>
-<text x="96" y="175" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600" >01</text>
-<text x="156" y="176" text-anchor="start" fill="#201e19" font-size="24" font-weight="600" >Install the skill</text>
-<text x="468" y="175" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600" >bash scripts/install.sh</text>
-<path d="M96 268v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="268" r="28" fill="#201e19"/>
-<text x="96" y="275" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600" >02</text>
-<text x="156" y="276" text-anchor="start" fill="#201e19" font-size="24" font-weight="600" >Prepare the project</text>
-<text x="468" y="275" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600" >input/01.MP4   +   references/</text>
-<path d="M96 368v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="368" r="28" fill="#201e19"/>
-<text x="96" y="375" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600" >03</text>
-<text x="156" y="376" text-anchor="start" fill="#201e19" font-size="24" font-weight="600" >Open Orca</text>
-<text x="468" y="375" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600" >Codex   /   gpt-6.3-astra   /   xhigh</text>
-<circle cx="96" cy="468" r="28" fill="#b73519"/>
-<text x="96" y="475" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600" >04</text>
-<text x="156" y="476" text-anchor="start" fill="#201e19" font-size="24" font-weight="600" >Send the lineup</text>
-<text x="468" y="475" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600" >$ensemble-flow</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600" >Install once, then start a new Orca session in the project.</text>
+      <style>#setup-root figure { margin:0;overflow-x:auto }
+      #setup-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #setup-root a { color:#fff8e9 }</style><marker id="setup-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="56" y="160" width="344" height="432" rx="8" fill="#e5eff5" stroke="none" stroke-width="2"/>
+<rect x="80" y="248" width="296" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="80" y="420" width="296" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="448" y="160" width="776" height="432" rx="8" fill="#f5e9d4" stroke="none" stroke-width="2"/>
+<rect x="480" y="248" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="864" y="420" width="328" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="864" y="248" width="328" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M376 298 L480 298" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-tip)"/>
+<path d="M780 298 L864 298" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-tip)"/>
+<path d="M1028 348 L1028 420" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-tip)"/>
+<path d="M228 420 L228 348" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#setup-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    06     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">Where the installer puts the skill</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="84" y="208" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW</text>
+<text x="228" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Installer</text>
+<text x="228" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">scripts/install.sh</text>
+<text x="228" y="465" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">SKILL.md</text>
+<text x="228" y="496" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">references/</text>
+<text x="228" y="556" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">scripts/dispatch.sh</text>
+<text x="480" y="208" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">~/.agents/</text>
+<text x="630" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">1   Stage files</text>
+<text x="630" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">.ensemble-install.*</text>
+<text x="1028" y="465" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">3   Install new copy</text>
+<text x="1028" y="496" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">skills/ensemble-flow/</text>
+<text x="1028" y="293" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">2   Back up if present</text>
+<text x="1028" y="324" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">backups/ensemble-flow.*</text>
+
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">Run install.sh in the source checkout. Open the video project in Orca after installation.</text>
 </svg>

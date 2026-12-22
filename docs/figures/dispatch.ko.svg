@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="dispatch.ko-title dispatch.ko-desc" id="dispatch-ko-root">
+<title id="dispatch.ko-title">ears 요청이 전달되는 과정</title>
+<desc id="dispatch.ko-desc">receipt.json은 요청 기록입니다. 같은 Task의 worker_done 성공을 확인한 뒤 결과를 사용합니다.</desc>
+<defs>
+      <style>#dispatch-ko-root figure { margin:0;overflow-x:auto }
+      #dispatch-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #dispatch-ko-root a { color:#fff8e9 }</style><marker id="dispatch-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="56" y="156" width="240" height="68" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="364" y="156" width="240" height="68" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="672" y="156" width="240" height="68" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="980" y="156" width="240" height="68" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M176 224 V600" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M484 224 V600" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M792 224 V600" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M1100 224 V600" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M176 280 L484 280" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#dispatch-ko-tip)"/>
+<path d="M484 340 L792 340" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#dispatch-ko-tip)"/>
+<path d="M792 400 L1100 400" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#dispatch-ko-tip)"/>
+<path d="M792 460 L484 460" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#dispatch-ko-tip)"/>
+<path d="M1100 520 L792 520" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#dispatch-ko-tip)"/>
+<path d="M792 580 L176 580" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#dispatch-ko-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    05     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">ears 요청이 전달되는 과정</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="176" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">진행</text>
+<text x="484" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">dispatch.sh</text>
+<text x="792" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Orca</text>
+<text x="1100" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">귀</text>
+<text x="330" y="268" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">ears</text>
+<text x="638" y="328" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">worker-start · packet.md</text>
+<text x="946" y="388" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">Neon · high</text>
+<text x="638" y="448" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">receipt.json</text>
+<text x="946" y="508" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">worker_done</text>
+<text x="636" y="568" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">작업 결과</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">receipt.json은 요청 기록입니다. 같은 Task의 worker_done 성공을 확인한 뒤 결과를 사용합니다.</text>
+</svg>

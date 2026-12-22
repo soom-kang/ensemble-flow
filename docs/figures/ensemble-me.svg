@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="ensemble-me-title ensemble-me-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title id="ensemble-me-title">Where the two repositories meet</title>
-<desc id="ensemble-me-desc">In one Run, the coordinator connects Ensemble Flow&#x27;s roles and order with Ensemble Me&#x27;s direction and tools, and gives the ears, the director and the audience their work.</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="ensemble-me-title ensemble-me-desc" id="ensemble-me-root">
+<title id="ensemble-me-title">How the music reaches the screen</title>
+<desc id="ensemble-me-desc">The map records musical events in song time. The director chooses how to show them.</desc>
 <defs>
-<marker id="ensemble-me-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
-<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
-</marker>
-</defs>
-<rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600">ENSEMBLE FLOW   /   03</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600">Where the two repositories meet</text>
-<path d="M232 228V252Q232 260 240 260H412Q420 260 420 268V296" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M728 228V252Q728 260 720 260H548Q540 260 540 268V296" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M390 376V404Q390 412 382 412H180Q172 412 172 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M480 376V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M570 376V404Q570 412 578 412H780Q788 412 788 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<rect x="64" y="148" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="232" y="183" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ensemble Flow</text>
-<text x="232" y="208" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Roles · Order · When you are asked</text>
-<rect x="560" y="148" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="728" y="183" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ensemble Me</text>
-<text x="728" y="208" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Direction · Tools · Recordings</text>
-<rect x="300" y="296" width="360" height="80" rx="6" fill="#b73519" stroke="#b73519" stroke-width="2"/>
-<text x="480" y="331" text-anchor="middle" fill="white" font-size="20" font-weight="600">Coordinator · Orca Run</text>
-<text x="480" y="356" text-anchor="middle" fill="#fbe3d6" font-size="16" font-weight="600">Prepares and delivers</text>
-<rect x="40" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="172" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ears</text>
-<text x="172" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Music map</text>
-<rect x="348" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="480" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Director</text>
-<text x="480" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Makes and revises the film</text>
-<rect x="656" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="788" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Audience</text>
-<text x="788" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Watches the first cut once</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600">The coordinator passes your words to the director without changing them.</text>
+      <style>#ensemble-me-root figure { margin:0;overflow-x:auto }
+      #ensemble-me-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #ensemble-me-root a { color:#fff8e9 }</style><marker id="ensemble-me-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="56" y="220" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="492" y="220" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="444" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="492" y="444" width="300" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="924" y="444" width="300" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="924" y="220" width="300" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M356 270 L492 270" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#ensemble-me-tip)"/>
+<path d="M642 320 L642 444" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#ensemble-me-tip)"/>
+<path d="M356 494 L492 494" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#ensemble-me-tip)"/>
+<path d="M792 494 L924 494" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#ensemble-me-tip)"/>
+<path d="M1074 444 L1074 320" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#ensemble-me-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    04     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">How the music reaches the screen</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="56" y="184" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">01   WORKSHOP</text>
+<text x="492" y="184" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">02   EARS</text>
+<text x="924" y="184" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">03   DIRECTOR</text>
+<text x="206" y="265" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Listening clips</text>
+<text x="206" y="296" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">map prepare</text>
+<text x="642" y="265" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Listen to every clip</text>
+<text x="642" y="296" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Form · solos · breaks</text>
+<text x="206" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Measurements</text>
+<text x="206" y="520" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">map measure</text>
+<text x="642" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Music map</text>
+<text x="642" y="520" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">music/S001.json</text>
+<text x="1074" y="489" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Edit plan</text>
+<text x="1074" y="520" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">film/S001/plan.json</text>
+<text x="1074" y="265" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">Workshop render</text>
+<text x="1074" y="296" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">renders/720.mp4</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">The map records musical events in song time. The director chooses how to show them.</text>
 </svg>

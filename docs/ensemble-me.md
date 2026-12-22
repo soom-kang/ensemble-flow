@@ -4,7 +4,7 @@
 
 Ensemble Flow decides the roles, their order and when you are asked. [Ensemble Me](https://github.com/soom-kang/ensemble-me) holds the direction, the production tools and the recordings. Open Ensemble Me in Orca to make a film.
 
-![The coordinator connects the global skill and the video project in one Run.](figures/ensemble-me.svg)
+![The map records musical events in song time. The director chooses how to show them.](figures/ensemble-me.svg)
 
 [Open diagram](figures/ensemble-me.html) · [SVG](figures/ensemble-me.svg)
 
@@ -35,6 +35,17 @@ The coordinator checks for these files at the start. If one is missing, it says 
 
 `workshop.py` must provide the commands `still`, `render`, `map`, `assemble` and `approve`. Their use is described in [Ensemble Me's workshop guide](https://github.com/soom-kang/ensemble-me/blob/main/workshop/README.md) (Korean).
 
+## Inside a Run
+
+The coordinator saves the local Orca Run response in `work/ensemble-flow/<run-id>/run.json`. All paths below start in that Run folder.
+
+| Stage | Files and commands |
+|---|---|
+| Prepare | The [brief instructions](../references/brief.md) explain how `brief.md` preserves your words and exact credits, including GUEST. Resolve ambiguous names first. In `songs.json`, use one entry per take and one part per source span. `players.json` holds horizontal ranges and cutout boxes in 1920×1080 coordinates. |
+| Listen | `map prepare` creates MP3 clips and `music/listen/index.json`. `map measure` supplies beats, hits and energy. The listener retains them and adds form and moments to `music/S001.json`. |
+| Direct | `film/concept.md` describes the film. Each song has its own `film/S001/plan.json`, optional `gfx/` and `look.h`. Check motion with `still --strip`, then render to `renders/720.mp4`. |
+| Assemble | `assemble` reuses unchanged songs and creates `previews/pNN/` with `film.mp4`, `chapters.txt` and `inputs.json`. See [approval](review.md) before any final assembly. |
+
 ## What each session receives
 
 `scripts/dispatch.sh` sends a new session the [references/](../references) document for its role and its working folder. It attaches no list of skills. The director chooses from the installed skills and reference videos when they help.
@@ -43,4 +54,4 @@ The coordinator checks for these files at the start. If one is missing, it says 
 - **The audience** receives the film, its chapters and the credits. It does not open the director's concept, plans or code.
 - **The coordinator** does not change creative work. It passes your words to the director unedited.
 
-[Next · Follow one musical moment](workflow.md)
+[Previous · Follow one musical moment](workflow.md) · [Home](../README.md) · [Next · Assign work in Orca](dispatch.md)

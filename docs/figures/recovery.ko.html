@@ -1,39 +1,56 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>다시 요청하기 전에</title><link rel="icon" href="../../assets/favicon.svg"><style>body{background:#201e19;color:#f9f1dd;margin:0 auto;max-width:1040px;padding:20px;font:18px Arial,sans-serif}a{color:inherit}figure{margin:24px 0;overflow-x:auto}svg{min-width:960px;width:100%;display:block}nav{display:flex;justify-content:space-between}img{vertical-align:middle}</style></head><body><nav><a href="../README.ko.md"><img alt="" width="28" src="../../assets/mark.svg"> Ensemble Flow</a><a href="recovery.html">English</a></nav><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="recovery.ko-title recovery.ko-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title id="recovery.ko-title">다시 요청하기 전에</title>
-<desc id="recovery.ko-desc">진행이 작업 기록을 대조한 뒤 다시 요청할 수 있는지 판단합니다.</desc>
-<defs>
-<marker id="recovery.ko-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
-<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
-</marker>
-</defs>
-<rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600" >ENSEMBLE FLOW   /   06</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600" >다시 요청하기 전에</text>
-<path d="M372 216V240Q372 248 364 248H152Q144 248 144 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<path d="M144 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<rect x="44" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="144" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >진행 중·불명확</text>
-<rect x="44" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="144" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >다시 보내지 않기</text>
-<path d="M444 216V272Q444 280 436 280H344Q336 280 336 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<path d="M368 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<rect x="268" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="368" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Task 실패*</text>
-<rect x="268" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="368" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >retry</text>
-<path d="M516 216V272Q516 280 524 280H616Q624 280 624 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<path d="M592 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<rect x="492" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="592" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >시작되지 않음*</text>
-<rect x="492" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="592" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >recover-start</text>
-<path d="M588 216V240Q588 248 596 248H808Q816 248 816 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<path d="M816 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery.ko-arrow)"/>
-<rect x="716" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="816" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >전달되지 않음*</text>
-<rect x="716" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="816" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >recover-follow</text>
-<rect x="300" y="136" width="360" height="80" rx="6" fill="#b73519" stroke="#b73519" stroke-width="2"/>
-<text x="480" y="183" text-anchor="middle" fill="white" font-size="20" font-weight="600" >진행 · 작업 기록 대조</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600" >* 실패는 Orca에서 확인합니다. 시작·전달되지 않은 요청은 근거를 남깁니다.</text>
-</svg></figure><p>진행이 작업 기록을 대조한 뒤 다시 요청할 수 있는지 판단합니다.</p></body></html>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>작업을 다시 요청해도 될까요?</title><style>body{background:#112e49;margin:0 auto;max-width:1280px;padding:16px}figure{margin:0;overflow-x:auto}svg{display:block;width:100%;min-width:1280px}nav{display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif}a{color:#fff8e9}</style></head><body><nav><a href="../recovery.ko.md">Ensemble Flow</a><a href="recovery.html">English</a></nav><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="recovery.ko-title recovery.ko-desc">
+<title id="recovery.ko-title">작업을 다시 요청해도 될까요?</title>
+<desc id="recovery.ko-desc">자동 재시도는 하지 않습니다. 결과가 불분명하면 멈추고 Orca 기록을 대조합니다.</desc>
+<defs><marker id="tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="400" y="152" width="480" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="56" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="352" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="352" y="512" width="280" height="88" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="648" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="648" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="944" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="944" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M196 456 L196 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M496 252 V276 q0 8 -8 8 H204 q-8 0 -8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M492 456 L492 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M592 252 V304 q0 8 -8 8 H500 q-8 0 -8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M788 456 L788 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M688 252 V304 q0 8 8 8 H780 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M1084 456 L1084 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M784 252 V276 q0 8 8 8 H1076 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    08     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">작업을 다시 요청해도 될까요?</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="640" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">같은 Run의 상태 확인</text>
+<text x="640" y="228" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
+<text x="196" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">성공</text>
+<text x="196" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
+<text x="196" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">결과 사용</text>
+<text x="196" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">해당 Task</text>
+<text x="492" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">진행 중 또는 불명</text>
+<text x="492" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">실패 근거 없음</text>
+<text x="492" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">재전송 보류</text>
+<text x="492" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">대기 또는 확인</text>
+<text x="788" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">실패 확인</text>
+<text x="788" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">원인 해결 후</text>
+<text x="788" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">한 번 재시도</text>
+<text x="788" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">retry</text>
+<text x="1084" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">미발행 확인</text>
+<text x="1084" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
+<text x="1084" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">한 번 복구</text>
+<text x="1084" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">시작 또는 후속 요청</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">자동 재시도는 하지 않습니다. 결과가 불분명하면 멈추고 Orca 기록을 대조합니다.</text>
+</svg></figure></body></html>

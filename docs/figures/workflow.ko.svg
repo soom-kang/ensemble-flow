@@ -1,32 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="workflow.ko-title workflow.ko-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title id="workflow.ko-title">한 순간이 영화에 남기까지</title>
-<desc id="workflow.ko-desc">원본 01.MP4의 10분 42초에 있는 드럼의 화답이 음악 지도와 연출 계획에서는 곡 시작 42초, 전편에서는 7분 1초가 됩니다.</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="workflow.ko-title workflow.ko-desc" id="workflow-ko-root">
+<title id="workflow.ko-title">첫 곡으로 감독 고르기</title>
+<desc id="workflow.ko-desc">두 감독은 차례로 작업합니다. 두 편 모두 마음에 들지 않으면 멈추고 이유를 이야기합니다.</desc>
 <defs>
-<marker id="workflow.ko-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
-<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
-</marker>
-</defs>
-<rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600">ENSEMBLE FLOW   /   04</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600">한 순간이 영화에 남기까지</text>
-<path d="M96 168v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="168" r="28" fill="#201e19"/>
-<text x="96" y="175" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600">01</text>
-<text x="156" y="176" text-anchor="start" fill="#201e19" font-size="24" font-weight="600">원본</text>
-<text x="468" y="175" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600">01.MP4   /   10:42</text>
-<path d="M96 268v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="268" r="28" fill="#201e19"/>
-<text x="96" y="275" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600">02</text>
-<text x="156" y="276" text-anchor="start" fill="#201e19" font-size="24" font-weight="600">음악 지도</text>
-<text x="468" y="275" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600">S002.json   /   42.0초</text>
-<path d="M96 368v100" stroke="#665d4d" stroke-width="2"/>
-<circle cx="96" cy="368" r="28" fill="#201e19"/>
-<text x="96" y="375" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600">03</text>
-<text x="156" y="376" text-anchor="start" fill="#201e19" font-size="24" font-weight="600">연출 계획</text>
-<text x="468" y="375" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600">plan.json   /   42.0초</text>
-<circle cx="96" cy="468" r="28" fill="#b73519"/>
-<text x="96" y="475" text-anchor="middle" fill="#f9f1dd" font-size="18" font-weight="600">04</text>
-<text x="156" y="476" text-anchor="start" fill="#201e19" font-size="24" font-weight="600">전편</text>
-<text x="468" y="475" text-anchor="start" fill="#665d4d" font-size="19" font-weight="600">film.mp4   /   07:01</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600">예: S002는 원본의 10:00, 전편의 06:19에서 시작합니다.</text>
+      <style>#workflow-ko-root figure { margin:0;overflow-x:auto }
+      #workflow-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #workflow-ko-root a { color:#fff8e9 }</style><marker id="workflow-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="56" y="164" width="316" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="464" y="164" width="312" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="864" y="164" width="360" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="360" width="316" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="864" y="360" width="360" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="464" y="360" width="312" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="464" y="512" width="312" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M372 214 L464 214" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M776 214 L864 214" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M214 264 L214 360" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M1044 264 L1044 360" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M372 410 L464 410" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M864 410 L776 410" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<path d="M620 460 L620 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#workflow-ko-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    03     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">첫 곡으로 감독 고르기</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="214" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">정해진 감독이 있나요?</text>
+<text x="214" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">첫 곡 제작 전</text>
+<text x="620" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">첫 번째 시안</text>
+<text x="620" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">무작위 순서</text>
+<text x="1044" y="209" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">두 번째 시안</text>
+<text x="1044" y="240" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">같은 곡 · 별도 폴더</text>
+<text x="418" y="198" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">아니요</text>
+<text x="214" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">시안 한 편</text>
+<text x="214" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">기존 감독</text>
+<text x="250" y="316" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">예</text>
+<text x="1044" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">블라인드 선택</text>
+<text x="1044" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">1.mp4 / 2.mp4</text>
+<text x="620" y="405" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">사용자 결정</text>
+<text x="620" y="436" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">승인 또는 선택</text>
+<text x="620" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">한 감독이 전편 제작</text>
+<text x="620" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">film/</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">두 감독은 차례로 작업합니다. 두 편 모두 마음에 들지 않으면 멈추고 이유를 이야기합니다.</text>
 </svg>

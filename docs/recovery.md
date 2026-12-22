@@ -2,9 +2,9 @@
 
 **English** · [한국어](recovery.ko.md) · [Ensemble Flow](../README.md)
 
-A receipt records an attempt, not a result. The coordinator uses a result only after the matching Task reports `worker_done`.
+A receipt records a launch attempt. The coordinator uses a result only after the matching Task reports a successful `worker_done`.
 
-![The coordinator checks the records before deciding whether anything can be sent again.](figures/recovery.svg)
+![Never retry automatically. If the evidence is unclear, stop and reconcile the Orca records.](figures/recovery.svg)
 
 [Open diagram](figures/recovery.html) · [SVG](figures/recovery.svg)
 
@@ -54,15 +54,29 @@ Evidence: local-before-call
 - `local-before-call`: it failed on this Mac before Orca was called.
 - `orca-confirmed-absent`: Orca confirmed that there is no such request. Add `Request` with the Orca request ID.
 
-For a follow-up, use `follow` as the `Role` and add `Key` and `Target`. If the original instructions in `packet.md` are missing, confirm what they were and add `Packet: confirmed-original`. A follow-up can be recovered only when its original packet exists. Then run the matching command once.
+For a follow-up, use `follow` as the `Role` and add `Key` and `Target`. For an initial role only, if the original instructions in `packet.md` are missing, confirm what they were and add `Packet: confirmed-original`. A follow-up can be recovered only when its original packet exists. Then run the matching command once.
 
 ```sh
 # A role never started
 bash "$S/scripts/dispatch.sh" "$R" recover-start ears
 ```
 
+For example, suppose `revise-S002` stopped before the call to Orca. Read the original Dispatch ID from `dispatch/follow/revise-S002/target.txt`. Copy only that value into `Target`. The script adds `dispatch:` when it sends. The original `packets/revise-S002.md` must match `dispatch/follow/revise-S002/packet.md` byte for byte. Stop if either file or the target record is missing.
+
+This example shows `recovery.md` in that request folder. Substitute the actual Run and target IDs. Use this evidence only if you know the call never started.
+
+```text
+Run: run_example
+Role: follow
+Key: revise-S002
+Target: dispatch_example
+Reason: local command stopped before calling Orca
+Evidence: local-before-call
+```
+
 ```sh
 # A follow-up was never sent
+key=revise-S002
 bash "$S/scripts/dispatch.sh" "$R" recover-follow "$key"
 ```
 
@@ -70,13 +84,17 @@ Role names match the folders in `dispatch/`: `ingest`, `ears`, `trial-first`, `t
 
 ## When to stop
 
-- Exit code 0 means only that the request was sent, not that the work is done. Code 2 can mean that a local check refused it and nothing was sent. Otherwise you see Orca's own exit code.
+- For a worker launch, exit code 0 indicates that the CLI returned successfully. Wait for the Task result. Code 2 can mean that a local check refused it and nothing was sent. Otherwise you see Orca's own exit code.
 - Each request can be recovered once. If recovery fails, stop and tell the user.
 - If a role cannot run, say which one and what is missing. Never switch models or use a paid API without permission.
 - If the ears cannot hear, the coordinator listens with the same instructions. If neither can hear, production stops.
 
-To read the instructions without sending anything, put `--print` before `$R`.
+For an unsent request, [dispatch.sh](../scripts/dispatch.sh) checks the evidence and compares any saved packet with the current instructions. A follow-up also needs its original `target.txt` and matching request file. Keep `recovery-01/` intact. It reserves the single recovery attempt. Never delete an attempt to bypass the check.
+
+See [packet previews and exceptions](dispatch.md) before using `--print`.
 
 ```sh
 bash "$S/scripts/dispatch.sh" --print "$R" ears
 ```
+
+[Previous · From preview to approval](review.md) · [Home](../README.md)

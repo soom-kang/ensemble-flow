@@ -1,102 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 688" role="img" aria-labelledby="overview-title overview-desc">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="overview-title overview-desc" id="overview-root">
 <title id="overview-title">From rehearsal to master</title>
-<desc id="overview-desc">The coordinator prepares the material and the ears listen to every song. The director makes the first song and you watch it. The director makes the remaining songs, the coordinator assembles the film, the audience watches once and the director makes repairs. Your comments send only those songs back. Your approval starts the 1080p render. You watch the master and decide whether it is finished.</desc>
-<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#31564e"/></marker><marker id="red" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#b5381a"/></marker><clipPath id="frame"><rect width="320" height="180"/></clipPath><clipPath id="left"><path d="M0 0H206L166 180H0Z"/></clipPath><clipPath id="right"><path d="M216 0H320V180H176Z"/></clipPath></defs>
-<rect width="1280" height="688" fill="#fff3d5"/>
-<text x="24" y="48" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#103f37" text-anchor="start">From rehearsal to master</text>
-<text x="1256" y="47" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#b5381a" text-anchor="end">You watch and answer three times</text>
-<rect x="24" y="132" width="1232" height="120" fill="#b5381a" opacity=".10"/>
-<circle cx="212" cy="104" r="12" fill="#103f37"/>
-<text x="212" y="109.04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fffbec" text-anchor="middle">1</text>
-<text x="232" y="110" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Listen</text>
-<circle cx="424" cy="104" r="12" fill="#103f37"/>
-<text x="424" y="109.04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fffbec" text-anchor="middle">2</text>
-<text x="444" y="110" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">First song</text>
-<circle cx="636" cy="104" r="12" fill="#103f37"/>
-<text x="636" y="109.04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fffbec" text-anchor="middle">3</text>
-<text x="656" y="110" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Film at 720p</text>
-<circle cx="848" cy="104" r="12" fill="#103f37"/>
-<text x="848" y="109.04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fffbec" text-anchor="middle">4</text>
-<text x="868" y="110" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Watch the film</text>
-<circle cx="1060" cy="104" r="12" fill="#103f37"/>
-<text x="1060" y="109.04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fffbec" text-anchor="middle">5</text>
-<text x="1080" y="110" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">1080p master</text>
-<path d="M24 132H1256" stroke="#103f37" stroke-width="1" opacity="0.55"/>
-<path d="M24 252H1256" stroke="#103f37" stroke-width="1" opacity="0.25"/>
-<path d="M24 372H1256" stroke="#103f37" stroke-width="1" opacity="0.25"/>
-<path d="M24 492H1256" stroke="#103f37" stroke-width="1" opacity="0.25"/>
-<path d="M24 612H1256" stroke="#103f37" stroke-width="1" opacity="0.55"/>
-<text x="36" y="188" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#b5381a" text-anchor="start">You</text>
-<text x="36" y="210" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#31564e" text-anchor="start">Watch and answer</text>
-<text x="36" y="308" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#103f37" text-anchor="start">Coordinator</text>
-<text x="36" y="330" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#31564e" text-anchor="start">Prepares and delivers</text>
-<text x="36" y="428" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#103f37" text-anchor="start">Director</text>
-<text x="36" y="450" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#31564e" text-anchor="start">Makes the film</text>
-<text x="36" y="548" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#103f37" text-anchor="start">Ears, audience</text>
-<text x="36" y="570" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#31564e" text-anchor="start">Take part once each</text>
-<path d="M288.0 228V273" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M288.0 348V513" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M376 552.0H492.0Q500.0 552.0 500.0 544.0V471" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M500.0 396V231" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M588 192.0H595Q603 192.0 603 200.0V424.0Q603 432.0 611 432.0H621" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M712.0 396V351" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M800 312.0H807Q815 312.0 815 320.0V544.0Q815 552.0 823 552.0H833" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M924.0 516V471" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M910.0 396V231" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M938.0 228V393" fill="none" stroke="#31564e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
-<path d="M1012 192.0H1019Q1027 192.0 1027 200.0V304.0Q1027 312.0 1035 312.0H1045" fill="none" stroke="#b5381a" stroke-width="2" marker-end="url(#red)"/>
-<path d="M1136.0 276V231" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="900.0" y="317.0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#31564e" text-anchor="end">Repaired</text>
-<text x="948.0" y="317.0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#31564e" text-anchor="start">Notes</text>
-<text x="1038" y="259" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#b5381a" text-anchor="start">Approve</text>
-<text x="512.0" y="556.0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">If no director is chosen yet, two make</text>
-<text x="512.0" y="575.0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">the same song and you pick one</text>
-<rect x="200" y="156" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="214" y="189" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Request</text>
-<text x="214" y="212" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Players, recordings</text>
-<rect x="200" y="276" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="214" y="309" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Prepare</text>
-<text x="214" y="332" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">songs.json</text>
-<rect x="200" y="516" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="214" y="549" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Ears · Listen</text>
-<text x="214" y="572" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">music/S001.json</text>
-<rect x="412" y="396" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="426" y="429" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Finish one song</text>
-<text x="426" y="452" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">renders/720.mp4</text>
-<rect x="412" y="156" width="176" height="72" rx="6" fill="#fffbec" stroke="#b5381a" stroke-width="2.4" />
-<circle cx="437" cy="183" r="11" fill="#b5381a"/>
-<text x="437" y="187.62" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fffbec" text-anchor="middle">1</text>
-<text x="456" y="189" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#b5381a" text-anchor="start">First song</text>
-<text x="426" y="212" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Say what you think</text>
-<rect x="624" y="396" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="638" y="429" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Remaining songs</text>
-<text x="638" y="452" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">film/concept.md</text>
-<rect x="624" y="276" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="638" y="309" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Assemble</text>
-<text x="638" y="332" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">previews/p01</text>
-<rect x="836" y="516" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="850" y="549" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Audience · Once</text>
-<text x="850" y="572" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">review.md</text>
-<rect x="836" y="396" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="850" y="429" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Repair</text>
-<text x="850" y="452" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Changed songs only</text>
-<rect x="836" y="156" width="176" height="72" rx="6" fill="#fffbec" stroke="#b5381a" stroke-width="2.4" />
-<circle cx="861" cy="183" r="11" fill="#b5381a"/>
-<text x="861" y="187.62" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fffbec" text-anchor="middle">2</text>
-<text x="880" y="189" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#b5381a" text-anchor="start">Whole film</text>
-<text x="850" y="212" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Comment or approve</text>
-<rect x="1048" y="276" width="176" height="72" rx="6" fill="#fffbec" stroke="#103f37" stroke-width="1.6" />
-<text x="1062" y="309" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#103f37" text-anchor="start">Render at 1080p</text>
-<text x="1062" y="332" font-family="Menlo,Consolas,'Apple SD Gothic Neo',monospace" font-size="13" font-weight="400" fill="#31564e" text-anchor="start">master.mp4</text>
-<rect x="1048" y="156" width="176" height="72" rx="6" fill="#fffbec" stroke="#b5381a" stroke-width="2.4" />
-<circle cx="1073" cy="183" r="11" fill="#b5381a"/>
-<text x="1073" y="187.62" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fffbec" text-anchor="middle">3</text>
-<text x="1092" y="189" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#b5381a" text-anchor="start">Master</text>
-<text x="1062" y="212" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Is it finished?</text>
-<path d="M200 645H234" fill="none" stroke="#31564e" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="246" y="650" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Order of work</text>
-<path d="M390 645H424" fill="none" stroke="#31564e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
-<text x="436" y="650" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Only songs you comment on, any number of rounds</text>
-<path d="M830 645H864" fill="none" stroke="#b5381a" stroke-width="2" marker-end="url(#red)"/>
-<text x="876" y="650" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#31564e" text-anchor="start">Exactly what you approved</text>
+<desc id="overview-desc">You choose the first cut, approve the film, then decide whether the master is finished.</desc>
+<defs>
+      <style>#overview-root figure { margin:0;overflow-x:auto }
+      #overview-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #overview-root a { color:#fff8e9 }</style><marker id="overview-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="56" y="172" width="1168" height="188" rx="8" fill="#dfebf1" stroke="none" stroke-width="2"/>
+<rect x="56" y="408" width="1168" height="188" rx="8" fill="#f4e8d6" stroke="none" stroke-width="2"/>
+<rect x="216" y="216" width="196" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="460" y="216" width="200" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="708" y="216" width="240" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="996" y="216" width="204" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="460" y="452" width="200" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="708" y="452" width="240" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="996" y="452" width="204" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M412 266 L460 266" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<path d="M560 316 L560 452" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<path d="M660 502 H676 Q684 502 684 494 V274 Q684 266 692 266 H708" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<path d="M788 316 L788 452" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<path d="M868 452 L868 316" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#overview-tip)"/>
+<path d="M948 502 H964 Q972 502 972 494 V274 Q972 266 980 266 H996" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<path d="M1098 316 L1098 452" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#overview-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    00     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">From rehearsal to master</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="136" y="274" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#155488">Team</text>
+<text x="136" y="510" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#155488">You</text>
+<text x="314" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Listen</text>
+<text x="314" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Music map</text>
+<text x="560" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">First song</text>
+<text x="560" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">720p</text>
+<text x="828" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Film + review</text>
+<text x="828" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">720p · one review</text>
+<text x="1098" y="261" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Master</text>
+<text x="1098" y="292" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">1080p</text>
+<text x="560" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">1   Choose</text>
+<text x="560" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">First song</text>
+<text x="828" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">2   Approve</text>
+<text x="828" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Full preview</text>
+<text x="1098" y="497" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">3   Decide</text>
+<text x="1098" y="528" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Master</text>
+<text x="926" y="392" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#155488">Revise</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">You choose the first cut, approve the film, then decide whether the master is finished.</text>
 </svg>

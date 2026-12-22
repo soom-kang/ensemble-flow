@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="models.ko-title models.ko-desc" id="models-ko-root">
+<title id="models.ko-title">감독 한 명과 독립 관객 한 명</title>
+<desc id="models.ko-desc">Opus가 감독이면 Astra가, Astra가 감독이면 Opus가 검수합니다. 완성 여부는 사용자가 결정합니다.</desc>
+<defs>
+      <style>#models-ko-root figure { margin:0;overflow-x:auto }
+      #models-ko-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #models-ko-root a { color:#fff8e9 }</style><marker id="models-ko-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="440" y="160" width="400" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="56" y="416" width="248" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="352" y="416" width="248" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="648" y="416" width="272" height="100" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="968" y="416" width="256" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M520 260 V296 q0 8 -8 8 H188 q-8 0 -8 8 V416" stroke="#155488" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#models-ko-tip)"/>
+<path d="M600 260 V328 q0 8 -8 8 H484 q-8 0 -8 8 V416" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#models-ko-tip)"/>
+<path d="M680 260 V328 q0 8 8 8 H776 q8 0 8 8 V416" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#models-ko-tip)"/>
+<path d="M760 260 V296 q0 8 8 8 H1088 q8 0 8 8 V416" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#models-ko-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    02     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">감독 한 명과 독립 관객 한 명</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="640" y="205" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">진행</text>
+<text x="640" y="236" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">Astra · xhigh</text>
+<text x="180" y="461" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">요청 시 색인</text>
+<text x="180" y="492" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Helium · medium</text>
+<text x="476" y="461" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">청취</text>
+<text x="476" y="492" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Neon · high</text>
+<text x="784" y="461" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">감독</text>
+<text x="784" y="492" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Opus / Astra · xhigh</text>
+<text x="1096" y="461" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">관객 검수 1회</text>
+<text x="1096" y="492" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Astra / Opus · high</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">Opus가 감독이면 Astra가, Astra가 감독이면 Opus가 검수합니다. 완성 여부는 사용자가 결정합니다.</text>
+</svg>

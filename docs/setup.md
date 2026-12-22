@@ -4,7 +4,7 @@
 
 Install the global skill once per account. Keep recordings, direction and rendering tools in the video project.
 
-![Install once, then start a new Orca session in the project.](figures/setup.svg)
+![Run install.sh in the source checkout. Open the video project in Orca after installation.](figures/setup.svg)
 
 [Open diagram](figures/setup.html) · [SVG](figures/setup.svg)
 
@@ -12,7 +12,7 @@ Install the global skill once per account. Keep recordings, direction and render
 
 - Git HTTPS access to this repository
 - Local Orca with its CLI and the `orca-cli` and `orchestration` guides
-- Subscription access to the [models of the four roles](../README.md#who-does-what)
+- Subscription access to the [models required for your production](models.md)
 - A video project with production tools. [Ensemble Me](ensemble-me.md) is one.
 
 ## Install the skill
@@ -25,6 +25,10 @@ bash scripts/install.sh
 
 The installer copies `SKILL.md`, `references/` and `scripts/dispatch.sh` to `~/.agents/skills/ensemble-flow/`. Then open a fresh Orca session in the **video project**. If another skill has the same name, specify the installed path.
 
+[install.sh](../scripts/install.sh) stages those files in a private temporary directory under `~/.agents/` with `umask 077`. It moves any existing installation, including a symlink, to `~/.agents/backups/ensemble-flow.XXXXXX/ensemble-flow` before moving the staged copy into place. The suffix varies. Keep the printed path. The installer leaves the project and its dependencies to you.
+
+Look for `Installed:` followed by the destination. `Previous installation:` only identifies a backup. The installer itself and the guides stay in the checkout. Run the installer again to apply local skill changes to the global copy.
+
 ## Ask for a film
 
 1. Put the recordings in shooting order as `input/01.MP4`, `input/02.MP4` and so on. Put reference videos in the project's `references/`. The folder of the same name in this repository holds the instructions for each role.
@@ -35,12 +39,12 @@ Unless you ask otherwise, the film holds every full take in shooting order, with
 
 ## Update or restore
 
-Finish every active Run. Then, in a clean Ensemble Flow checkout on main, run:
+Finish every active Run. Then, in a clean Ensemble Flow checkout on main, run the following command.
 
 ```sh
 git pull --ff-only && bash scripts/install.sh
 ```
 
-Use one installer at a time. The previous copy, including local edits, goes to `~/.agents/backups/` and its location is printed. If replacement fails and the destination is empty, the previous copy is put back. To restore by hand, save the current installation elsewhere and move the backup you identified to the empty destination.
+Use one installer at a time. The previous copy, including local edits, goes to `~/.agents/backups/` and its location is printed. If replacement fails and the destination is empty, the installer attempts to restore the previous copy. To restore by hand, save the current installation elsewhere and move the backup you identified to the empty destination.
 
-[Next · Where the two repositories meet](ensemble-me.md)
+[Previous · Assign work in Orca](dispatch.md) · [Home](../README.md) · [Next · From preview to approval](review.md)

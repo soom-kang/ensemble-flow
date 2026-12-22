@@ -1,39 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="recovery-title recovery-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title id="recovery-title">Before sending anything again</title>
-<desc id="recovery-desc">The coordinator checks the records before deciding whether anything can be sent again.</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="recovery-title recovery-desc" id="recovery-root">
+<title id="recovery-title">Should you send the request again?</title>
+<desc id="recovery-desc">Never retry automatically. If the evidence is unclear, stop and reconcile the Orca records.</desc>
 <defs>
-<marker id="recovery-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
-<path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
-</marker>
-</defs>
-<rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600" >ENSEMBLE FLOW   /   06</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600" >Before sending anything again</text>
-<path d="M372 216V240Q372 248 364 248H152Q144 248 144 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<path d="M144 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<rect x="44" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="144" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Pending / unsure</text>
-<rect x="44" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="144" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Do not resend</text>
-<path d="M444 216V272Q444 280 436 280H344Q336 280 336 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<path d="M368 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<rect x="268" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="368" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Task failed*</text>
-<rect x="268" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="368" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >retry</text>
-<path d="M516 216V272Q516 280 524 280H616Q624 280 624 288V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<path d="M592 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<rect x="492" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="592" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Never started*</text>
-<rect x="492" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="592" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >recover-start</text>
-<path d="M588 216V240Q588 248 596 248H808Q816 248 816 256V320" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<path d="M816 400V456" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#recovery-arrow)"/>
-<rect x="716" y="320" width="200" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="816" y="367" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Never sent*</text>
-<rect x="716" y="456" width="200" height="64" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="816" y="495" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >recover-follow</text>
-<rect x="300" y="136" width="360" height="80" rx="6" fill="#b73519" stroke="#b73519" stroke-width="2"/>
-<text x="480" y="183" text-anchor="middle" fill="white" font-size="20" font-weight="600" >Coordinator · Check records</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600" >* Confirm a failure in Orca. A request never started or sent needs proof.</text>
+      <style>#recovery-root figure { margin:0;overflow-x:auto }
+      #recovery-root nav { display:flex;justify-content:space-between;margin:16px 0;font:18px Arial,sans-serif }
+      #recovery-root a { color:#fff8e9 }</style><marker id="recovery-tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="#155488"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fff8e9" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="16" height="720" rx="0" fill="#112e49" stroke="none" stroke-width="2"/>
+<rect x="1036" y="52" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="60" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="68" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="76" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="1036" y="84" width="184" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<rect x="400" y="152" width="480" height="100" rx="8" fill="#112e49" stroke="#112e49" stroke-width="2"/>
+<rect x="56" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="56" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="352" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="352" y="512" width="280" height="88" rx="8" fill="#ffead6" stroke="#ad3b10" stroke-width="2"/>
+<rect x="648" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="648" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="944" y="356" width="280" height="100" rx="8" fill="#fff8e9" stroke="#155488" stroke-width="2"/>
+<rect x="944" y="512" width="280" height="88" rx="8" fill="#e6f0f6" stroke="#c7d5db" stroke-width="2"/>
+<rect x="56" y="632" width="1168" height="2" rx="0" fill="#c7d5db" stroke="none" stroke-width="2"/>
+<path d="M196 456 L196 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M496 252 V276 q0 8 -8 8 H204 q-8 0 -8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M492 456 L492 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M592 252 V304 q0 8 -8 8 H500 q-8 0 -8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M788 456 L788 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M688 252 V304 q0 8 8 8 H780 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M1084 456 L1084 512" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<path d="M784 252 V276 q0 8 8 8 H1076 q8 0 8 8 V356" stroke="#155488" stroke-width="2.5" fill="none" marker-end="url(#recovery-tip)"/>
+<text x="56" y="52" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#155488">ENSEMBLE FLOW    /    08     •     V2.0</text>
+<text x="56" y="112" font-family="Instrument Serif,Georgia,Apple SD Gothic Neo,serif" font-size="42" font-weight="700" text-anchor="start" fill="#112e49">Should you send the request again?</text>
+<circle cx="1056" cy="84" r="7" fill="#155488"/>
+<circle cx="1092" cy="68" r="7" fill="#155488"/>
+<circle cx="1128" cy="76" r="7" fill="#155488"/>
+<circle cx="1164" cy="60" r="7" fill="#ad3b10"/>
+<circle cx="1200" cy="68" r="7" fill="#155488"/>
+<text x="640" y="197" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#fff8e9">Check the same Run</text>
+<text x="640" y="228" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#d1e7f3">task-list · worker-list</text>
+<text x="196" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Success</text>
+<text x="196" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">worker_done</text>
+<text x="196" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Use the result</text>
+<text x="196" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Matching Task</text>
+<text x="492" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Active or unclear</text>
+<text x="492" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">No proof of failure</text>
+<text x="492" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ad3b10">Do not resend</text>
+<text x="492" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Wait or investigate</text>
+<text x="788" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Failed</text>
+<text x="788" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Cause fixed</text>
+<text x="788" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Retry once</text>
+<text x="788" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">retry</text>
+<text x="1084" y="401" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Never issued</text>
+<text x="1084" y="432" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">recovery.md</text>
+<text x="1084" y="551" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#112e49">Recover once</text>
+<text x="1084" y="582" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466379">Start or follow-up</text>
+<text x="56" y="678" font-family="Geist,Arial,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#112e49">Never retry automatically. If the evidence is unclear, stop and reconcile the Orca records.</text>
 </svg>

@@ -4,7 +4,7 @@
 
 전역 스킬은 계정마다 한 번 설치합니다. 원본과 연출 방향, 렌더링 도구는 영상 프로젝트에서 관리합니다.
 
-![전역 스킬을 설치한 뒤 영상 프로젝트에서 새 Orca 세션을 엽니다.](figures/setup.ko.svg)
+![소스 저장소에서 install.sh를 실행합니다. 설치 후 Orca에서 영상 프로젝트를 엽니다.](figures/setup.ko.svg)
 
 [도식 열기](figures/setup.ko.html) · [SVG](figures/setup.ko.svg)
 
@@ -12,7 +12,7 @@
 
 - 이 저장소의 Git HTTPS 접근 권한
 - 로컬 Orca와 Orca CLI, `orca-cli`와 `orchestration` 가이드
-- [네 역할의 모델](README.ko.md#누가-무엇을-하나요)을 구독 계정으로 쓸 수 있는 권한
+- [제작에 필요한 모델](models.ko.md)을 구독 계정으로 쓸 수 있는 권한
 - 제작 도구가 들어 있는 영상 프로젝트. [Ensemble Me](ensemble-me.ko.md)를 쓰면 됩니다.
 
 ## 스킬 설치
@@ -24,6 +24,10 @@ bash scripts/install.sh
 ```
 
 설치기는 `SKILL.md`, `references/`, `scripts/dispatch.sh`를 `~/.agents/skills/ensemble-flow/`에 복사합니다. 설치한 뒤 **영상 프로젝트**에서 Orca 세션을 새로 여세요. 같은 이름의 스킬이 또 있으면 전역 설치 경로를 지정하세요.
+
+[install.sh](../scripts/install.sh)는 `umask 077`을 설정하고 `~/.agents/` 아래 임시 폴더에 설치할 파일을 준비합니다. 이전 설치본이 있으면 `~/.agents/backups/ensemble-flow.XXXXXX/ensemble-flow`로 옮긴 뒤 새 사본을 설치합니다. 심볼릭 링크라면 링크 자체를 옮깁니다. 백업 폴더 이름의 뒷부분은 매번 달라지므로 출력된 경로를 보관하세요. 영상 프로젝트와 제작 도구는 별도로 준비합니다.
+
+성공하면 `Installed:` 뒤에 설치 경로가 나옵니다. `Previous installation:`은 이전 사본의 위치만 알려 줍니다. 저장소의 `install.sh`와 문서는 전역 폴더에 복사되지 않습니다. 로컬 소스 변경은 설치기를 다시 실행해야 전역 스킬에 반영됩니다.
 
 ## 제작 요청
 
@@ -41,6 +45,6 @@ bash scripts/install.sh
 git pull --ff-only && bash scripts/install.sh
 ```
 
-설치기는 한 번에 하나만 실행하세요. 로컬 수정까지 포함한 이전 설치본은 `~/.agents/backups/`에 보관하고 위치를 출력합니다. 교체에 실패하고 설치 경로가 비어 있으면 이전 설치본을 되돌려 놓습니다. 직접 복원할 때는 현재 설치본을 따로 보관한 뒤, 확인한 백업을 빈 설치 경로로 옮기세요.
+설치기는 한 번에 하나만 실행하세요. 로컬 수정까지 포함한 이전 설치본은 `~/.agents/backups/`에 보관하고 위치를 출력합니다. 교체에 실패하고 설치 경로가 비어 있으면 이전 설치본 복원을 시도합니다. 직접 복원할 때는 현재 설치본을 따로 보관한 뒤, 확인한 백업을 빈 설치 경로로 옮기세요.
 
-[다음 · 두 저장소가 만나는 지점](ensemble-me.ko.md)
+[이전 · Orca에서 작업 배정하기](dispatch.ko.md) · [처음으로](README.ko.md) · [다음 · 미리보기부터 승인까지](review.ko.md)

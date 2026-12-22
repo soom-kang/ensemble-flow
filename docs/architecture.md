@@ -1,0 +1,28 @@
+# How Ensemble Flow works
+
+**English** · [한국어](architecture.ko.md) · [Ensemble Flow](../README.md)
+
+Open the video project in local Orca. The original Codex session coordinates one film. A production request with `$ensemble-flow` or `/ensemble-flow` starts a Run. Asking how the skill works or reviewing its files leaves the project idle.
+
+![Who decides, what Orca tracks and what code checks](figures/architecture.svg)
+
+[Open diagram](figures/architecture.html) · [SVG](figures/architecture.svg)
+
+## Who makes a decision?
+
+Suppose you ask to see the drummer answer a bass solo. The coordinator copies your words into [the brief](../references/brief.md). The listener marks the reply in song time. The director might open a panel on the drummer or hold a wider shot. You judge the result in the preview.
+
+| Component | Responsibility | Where to look |
+|---|---|---|
+| Installed skill | Tells the coordinator which sessions to start and when to wait for you | [SKILL.md](../SKILL.md) and [role instructions](../references/) |
+| Coordinator | Prepares the files, requests work, checks completion and asks for your decisions | `run.json`, `brief.md`, `dispatch/` in the Run folder |
+| Local Orca | Tracks the production (Run), each assignment (Task) and its individual attempts (Dispatch) | Orca Task and worker records |
+| Video project | Supplies recordings, creative direction and the tools to render, assemble and record approval | [Ensemble Me](ensemble-me.md), `workshop/`, `style/` |
+
+## Which checks run in code?
+
+[dispatch.sh](../scripts/dispatch.sh) builds a packet of instructions and paths. It checks the Run path and reserves a folder for each attempt. Orca starts workers in the current worktree. A packet limits what a worker should read or write by instruction. Workers share the project filesystem.
+
+The coordinator must wait for successful completion, protect the blind comparison and ask for your answer at each review. The script cannot tell whether you have answered. The workshop checks the recorded approval against the film before rendering the master. Only you can decide whether the film is finished.
+
+[Home](../README.md) · [Next · AI roles and model settings](models.md)
