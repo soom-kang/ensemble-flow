@@ -1,37 +1,50 @@
-# Who checks the revision?
+# From preview to approval
 
-> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+**English** · [한국어](review.ko.md) · [Ensemble Flow](../README.md)
 
-[English](review.md) · [한국어](review.ko.md) · [Ensemble Flow](../README.md)
+You see the whole film first as a 720p preview. Nothing is rendered at 1080p before you approve it.
 
-Both reviewers see the same locked first cut. For later cuts, the effect of the change determines who returns.
-
-![C routes changes by impact. Both reviewers return when the impact is uncertain.](figures/review.svg)
+![Comments on the film change only those songs and lead to a new preview, an unclear answer is asked again, and approval starts the 1080p render and delivery.](figures/review.svg)
 
 [Open diagram](figures/review.html) · [SVG](figures/review.svg)
 
-## What reviewers can see
+## The audience watches once
 
-C locks v01 before sending the pair once. D and E use fresh sessions and choose their own samples from `review.md`, `candidate.mp4`, `chapters.txt` and `frames/`. They share a workspace. Instructions limit access to the selected materials. Keep the timeline, proposals, attempts and other reports private.
+When the first whole-film preview is ready, the model that did not direct watches it in a new session. It receives the film, its chapters and the credits, and does not open the director's concept or plans. Its report has two parts.
 
-C includes every cue, transition and long hold in the inline inventory. Identify split entries by cue ID and start, and leave final times blank for omitted cues. Each reviewer writes up to five observations with final time, evidence, impact and a recommendation. They identify unheard or unseen ranges.
+- **Defects:** anything broken, such as clipped words, a misspelled name, a covered face at a key moment or a picture out of sync
+- **The three flattest places:** a bolder alternative for each, tied to the music there, and the passage that works best
 
-## A hand disappears behind a caption
+There are no scores. The director fixes the defects and decides which suggestions to take. The audience does not return for a second round. From then on, you are the one who watches.
 
-C moves the caption and checks the picture. Even if the timeline stays fixed, E revisits the affected passage and adjacent cuts. If the move also delays a joke, D returns too. Use both when unsure. A typo can skip both only if meaning, length and layout are unchanged. Disclose any skipped review.
+## Send comments
 
-Keep earlier versions intact. Use restricted follow-ups for v02 and v03. Finish requested reviews at v03 and stop. A serious sync error or other unresolved serious defect blocks the master. Give the candidate path and explain the blocker.
+Say what you see. The coordinator passes your words to the director without summarizing them. The director changes only the songs concerned and you get a new preview with the next number. Earlier previews stay as they are, and there is no limit on rounds.
+
+If it is unclear whether you approved, you are asked again. Approval is never recorded on a guess.
+
+## What approval starts
+
+**Approving the film includes permission to render it at 1080p.** Rendering starts at once without another question. It refuses to start if the songs, their order or their contents differ from the approved preview.
+
+After rendering, three or more moments in every song are compared with the approved preview, including small type, cut-out edges and close views of faces.
+
+| Result | What happens |
+|---|---|
+| They look the same | The master is delivered |
+| A defect shows only at 1080p | That song is repaired and rendered again at 720p. The repaired moment and at least two others are compared with the approved preview. The reason and the times are recorded, and you are told at delivery |
+| They look different, or it is hard to tell | You see a new preview and answer again |
 
 ## Delivery
 
-Copy one selected candidate and its chapter list to a fresh `output/ensemble-flow/<run-id>/`. The master keeps original sound. Start the list at 00:00 and give a separate opening its own line.
+`master.mp4` and `chapters.txt` are saved in `output/ensemble-flow/<run-id>/`. The chapter list starts at 00:00 and is ready to paste.
 
 ```text
-00:00 Opening
-00:18 Performance 01
-06:42 Performance 02
+00:00 Performance 01
+06:19 Performance 02
+11:31 Performance 03
 ```
 
-Use temporary titles for unknown songs. If three sections of at least ten seconds would require invented divisions, supply timestamps and explain the limitation. Report the selected cut, changes and unreviewed passages. The user watches the result and decides whether to accept it. Nothing is published.
+You also hear how long each stage took and what was not verified. You decide whether the film is finished. Nothing is published.
 
 [Next · Before sending anything again](recovery.md)

@@ -1,29 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="ensemble-me-title ensemble-me-desc" font-family="Geist, Arial, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
 <title id="ensemble-me-title">Where the two repositories meet</title>
-<desc id="ensemble-me-desc">C combines global instructions and local production rules in one Run.</desc>
+<desc id="ensemble-me-desc">In one Run, the coordinator connects Ensemble Flow&#x27;s roles and order with Ensemble Me&#x27;s direction and tools, and gives the ears, the director and the audience their work.</desc>
 <defs>
 <marker id="ensemble-me-arrow" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
 <path d="M0 0L6 3L0 6Z" fill="#665d4d"/>
 </marker>
 </defs>
 <rect width="960" height="600" fill="#f9f1dd"/>
-<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600" >ENSEMBLE FLOW   /   03</text>
-<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600" >Where the two repositories meet</text>
+<text x="40" y="44" text-anchor="start" fill="#b73519" font-size="16" font-weight="600">ENSEMBLE FLOW   /   03</text>
+<text x="40" y="96" text-anchor="start" fill="#201e19" font-size="38" font-weight="600">Where the two repositories meet</text>
 <path d="M232 228V252Q232 260 240 260H412Q420 260 420 268V296" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
 <path d="M728 228V252Q728 260 720 260H548Q540 260 540 268V296" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M420 376V404Q420 412 412 412H240Q232 412 232 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
-<path d="M540 376V404Q540 412 548 412H720Q728 412 728 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
+<path d="M390 376V404Q390 412 382 412H180Q172 412 172 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
+<path d="M480 376V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
+<path d="M570 376V404Q570 412 578 412H780Q788 412 788 420V444" fill="none" stroke="#665d4d" stroke-width="2" marker-end="url(#ensemble-me-arrow)"/>
 <rect x="64" y="148" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="232" y="195" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Ensemble Flow</text>
+<text x="232" y="183" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ensemble Flow</text>
+<text x="232" y="208" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Roles · Order · When you are asked</text>
 <rect x="560" y="148" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="728" y="195" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Ensemble Me</text>
+<text x="728" y="183" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ensemble Me</text>
+<text x="728" y="208" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Direction · Tools · Recordings</text>
 <rect x="300" y="296" width="360" height="80" rx="6" fill="#b73519" stroke="#b73519" stroke-width="2"/>
-<text x="480" y="343" text-anchor="middle" fill="white" font-size="20" font-weight="600" >C · Orca Run</text>
-<rect x="64" y="444" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="232" y="491" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Role packets</text>
-<rect x="560" y="444" width="336" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
-<text x="728" y="491" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600" >Local render</text>
-<text x="232" y="204" text-anchor="middle" fill="#201e19" font-size="14" font-weight="600" >
-</text>
-<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600" >The skill assigns roles. The project renders the film.</text>
+<text x="480" y="331" text-anchor="middle" fill="white" font-size="20" font-weight="600">Coordinator · Orca Run</text>
+<text x="480" y="356" text-anchor="middle" fill="#fbe3d6" font-size="16" font-weight="600">Prepares and delivers</text>
+<rect x="40" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="172" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Ears</text>
+<text x="172" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Music map</text>
+<rect x="348" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="480" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Director</text>
+<text x="480" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Makes and revises the film</text>
+<rect x="656" y="444" width="264" height="80" rx="6" fill="#fffaf0" stroke="#201e19" stroke-width="2"/>
+<text x="788" y="479" text-anchor="middle" fill="#201e19" font-size="20" font-weight="600">Audience</text>
+<text x="788" y="504" text-anchor="middle" fill="#665d4d" font-size="16" font-weight="600">Watches the first cut once</text>
+<text x="40" y="568" text-anchor="start" fill="#665d4d" font-size="18" font-weight="600">The coordinator passes your words to the director without changing them.</text>
 </svg>

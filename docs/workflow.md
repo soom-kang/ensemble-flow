@@ -1,51 +1,43 @@
-# Follow one musical cue
+# Follow one musical moment
 
-> **This guide describes v1.1.3.** Version 2.0 has new roles and a new flow. See [SKILL.md](../SKILL.md). The guides and diagrams will be updated separately.
+**English** · [한국어](workflow.ko.md) · [Ensemble Flow](../README.md)
 
-[English](workflow.md) · [한국어](workflow.ko.md) · [Ensemble Flow](../README.md)
+Follow one moment, a drum reply to a bass solo, to see which file holds what. All times are made up for this example.
 
-A cue is a span of music or a visible reaction. Its ID lets the editor trace a reviewer’s timestamp back to the recording.
-
-![An example traces a bass solo from the recording to its final timestamp.](figures/workflow.svg)
+![A moment at 10:42 in the recording is at 42 seconds in the music map and the plan, and at 07:01 in the film.](figures/workflow.svg)
 
 [Open diagram](figures/workflow.html) · [SVG](figures/workflow.svg)
 
-## Session map
+## From the reply to the screen
 
-| Session | Agent | Model | Effort | Work |
-|---|---|---|---|---|
-| C | codex | gpt-6.3-astra | xhigh | Coordinate and edit |
-| H | antigravity | gemini-helium | medium | Index on request |
-| A | antigravity | gemini-4-neon | high | Analyze takes |
-| B | claude | claude-opus-5-6 | xhigh | Propose a story |
-| D | claude | claude-opus-5-6 | high | Review pacing |
-| E | codex | gpt-6.3-astra | high | Check timing and framing |
+1. **The coordinator divides the songs.** The second song, S002, starts ten minutes into `input/01.MP4`. `songs.json` records the source file with its first and last frame.
+2. **The ears note the moment.** The drums answer the bass 42 seconds into the song. `moments` in `music/S002.json` holds the time, the player and what is heard, and says whether it was heard or inferred.
+3. **The director decides the picture.** At 42 seconds in `film/S002/plan.json`, a panel opens on the drummer. The map and the plan both count **seconds from the start of the song**, so the time carries over unchanged.
+4. **The coordinator joins the film.** The first song lasts 6 minutes 19 seconds, so the moment lands at 07:01 in the film. `previews/p01/chapters.txt` lists when each song starts.
 
-B and D share a model but have different jobs. B proposes the story at `xhigh` and returns once before rendering to flag omissions. D opens a fresh session at `high` and reviews the locked cut without the proposals. This table covers video Runs only. The [system architecture](../README.md#system-architecture) shows how the sessions connect.
+When you comment, use the time in the film. Say “the drummer appears too late at 07:01” and the director finds 42 seconds in S002.
 
-C stays in the original session. Verify project root, model, effort and subscription access before starting. If any are unclear, pause. Do not substitute models or switch to a paid API without permission.
+## Commands and results
 
-## From a gesture to a cut
+One production is called a Run. Its files are in `work/ensemble-flow/<run-id>/` in the video project. The coordinator runs these through `scripts/dispatch.sh`, checking each result before the next step. You do not need to run them.
 
-1. C records sources, credits, exceptions and reference choices in `brief.md`. H indexes only on request. A identifies separate takes and writes `analysis/index.md`, a TSV per song and `analysis/references.md`.
-2. In this example a bass player glances at the drummer 42 seconds into F001. A marks the six-second exchange as S001-C003. New Runs count from the first displayed video frame. The start is inclusive and the end exclusive.
-3. B proposes holding both musicians in frame. C independently chooses a crop and saves `direction/astra.md` before opening `direction/opus.md`. C records the choice in `direction/edit.tsv` and asks B once about omissions.
-4. Removing 30 seconds of setup moves the exchange to 00:12–00:18. The cut’s `timeline.tsv` links both clocks. Reactions can overlap the performance without replaying its sound.
+| Command | What it starts | Files |
+|---|---|---|
+| `ingest` | Indexes the recordings first, only when you ask for it on a large shoot | `ingest.tsv` |
+| `ears` | The ears listen to every song | `music/S001.json` |
+| `trial first`, `trial second` | Two directors make the same song, one after the other | Two folders in `first-song/` |
+| `trial publish` | Numbers the results so that the makers stay hidden | `first-song/1.mp4`, `2.mp4` |
+| `trial choose 1` | Makes your choice the director and moves its work to the film folder | `director.txt`, `film/` |
+| `director opus S001` | Makes the first song when a director is already chosen | `film/S001/` |
+| `follow` | Sends your words or the audience report to the director | `packets/<key>.md` |
+| `audience p01` | The audience watches the first whole-film preview | `review.md` |
 
-## Find the working files
+Previews and the master are made with the video project's `workshop.py`. [From preview to approval](review.md) covers what follows.
 
-A Run covers one film. C works under `work/ensemble-flow/<run-id>/` in the video project. These are handoffs that C coordinates as results arrive. You do not need to run each phase yourself.
+## Choosing a director
 
-| Dispatch phase | Result |
-|---|---|
-| `ingest` (optional) | H classifies performance, speech and uncertain spans in `ingest.tsv`. |
-| `analysis` | A writes a file such as `analysis/S001.tsv` for each take. |
-| `direction` | Only B starts. C writes independently in the original session. |
-| `follow` | B sees only the brief, B’s proposal and the edit table, then records up to three omissions in `direction/objections.md`. |
-| `review v01` | D and E write `review/v01/creative.md` and `review/v01/editorial.md` respectively. |
+In a project without a director, two directors make the same song for one hour each, including rendering. Neither opens the other's folder, and order and numbering are random. The coordinator does not say who made which until you choose.
 
-## When a reference comes back
+If you like neither, no other song is made until you have looked for the reason together. After your choice, your words go into the project's `style/DIRECTION.md` with the date. They are notes about that film and do not become rules for the next one.
 
-C reuses an observation only when ID, relative path, byte size, UTC modification time and purpose all match and evidence is available. A checks missing or uncertain observations. C merges supported results into `work/ensemble-flow/_refs/references.md` without carrying credits forward. Reference weights guide ideas, never screen time.
-
-[Next · Who checks the revision?](review.md)
+[Next · From preview to approval](review.md)
