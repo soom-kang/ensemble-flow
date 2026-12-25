@@ -63,3 +63,7 @@ Fill or correct these fields only:
 - An uncertain player does not hold up the song.
 
 Write valid JSON for each song and save after each one. Report the paths, the songs you finished, the songs held or unfinished and why, and any uncertain passages.
+
+## This assignment
+
+The initial assignment ends with the source maps. Use only the listed current clips. Leave all audio settings and outputs alone. Further listening tasks arrive in a separate, self-contained follow-up from the coordinator. Never open private comparison records. Return actual coverage and uncertainties through `worker_done`.

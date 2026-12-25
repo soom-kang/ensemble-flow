@@ -10,3 +10,5 @@ Write `Report` with two parts:
 2. **The three flattest places,** and for each a bolder alternative tied to what the music does there. Then name the passage that works best, so it is not lost.
 
 Do not score. Do not ask for restraint, consistency or a quota of anything. The director decides which suggestions to take. Report the path through `worker_done`.
+
+Listen to this preview wherever possible. Report time-coded dropouts, clipping, clicks, smeared attacks, distracting changes of level, a buried lead or backing line and audible seams under defects. Distinguish an observed problem from a taste suggestion. Identify any passages you could not hear. Never consult mixes, private comparison records or earlier versions. This is the only audience round.

@@ -21,11 +21,13 @@ The [audience](../references/audience.md) samples contact sheets and consecutive
 
 ## Send comments
 
-Say what you see. The coordinator passes your words to the director without summarizing them. The director changes only the songs concerned and you get a new preview with the next number. Earlier previews stay as they are, and there is no limit on rounds.
+Say what you see or hear and when. The coordinator sends your exact words to the director for picture changes and to the ears for sound changes. Only the affected songs are revised before you get a new numbered preview. Earlier previews stay as they are, and there is no limit on rounds.
 
 If it is unclear whether you approved, you are asked again. Approval is never recorded on a guess.
 
 ## What approval starts
+
+Approve the **picture and sound together**. Ears listens to changes and joins first. The master copies the approved AAC and checks packet contents and timing. Any sound change requires a new preview and approval.
 
 **Approving the film includes permission to render it at 1080p.** Rendering starts at once without another question. It refuses to start if the songs, their order or their contents differ from the approved preview.
 
@@ -53,7 +55,7 @@ The Workshop records the preview inputs in `approval.json`. It checks for a none
 1. Have the director fix only the affected song and render it again at 720p.
 2. Compare the new 720p render with the approved preview at the repaired moment and at least two other points in the song.
 3. If the picture looks different or you are unsure, stop. Show a new whole-film preview and get fresh approval before rendering at 1080p again.
-4. Only if the pictures match, [record the repair](../references/deliver.md) and reassemble the master. Substitute the actual song ID, reason and comparison times in seconds from the song's start.
+4. Keep direction, credits, boundaries, frame counts, sync, `approval.json.audio` and all audio inputs unchanged. Only if the pictures match, [record the repair](../references/deliver.md) and reassemble the master. Substitute the actual song ID, reason and comparison times in seconds from the song's start.
 
    ```sh
    .venv/bin/python workshop/workshop.py approve "$R" --fix S002 --reason "$reason" --compared 12.4,42,80.1 &&
@@ -65,7 +67,7 @@ The Workshop records the preview inputs in `approval.json`. It checks for a none
 
 ## Delivery
 
-`master.mp4` and `chapters.txt` are saved in `output/ensemble-flow/<run-id>/`. The chapter list starts at 00:00 and is ready to paste.
+`master.mp4` and `chapters.txt` are saved in `output/ensemble-flow/<run-id>/`. A new master uses a new `rNN/` subdirectory. Use the actual printed paths. The chapter list starts at 00:00 and is ready to paste.
 
 ```text
 00:00 Performance 01

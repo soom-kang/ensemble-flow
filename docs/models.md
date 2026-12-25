@@ -12,7 +12,7 @@ In the original Codex session where you request the film, select `gpt-6.3-astra`
 |---|---|---|---|---|
 | Coordinator | `codex` | `gpt-6.3-astra` | `xhigh` | Original session throughout |
 | ingest | `antigravity` | `gemini-helium` | `medium` | Only on request for a large shoot |
-| ears | `antigravity` | `gemini-4-neon` | `high` | Every song before directing |
+| ears | `antigravity` | `gemini-4-neon` | `high` | Original maps, then mixes and listening |
 | Director (Opus) | `claude` | `claude-opus-5-6` | `xhigh` | Trial or chosen director |
 | Director (Astra) | `codex` | `gpt-6.3-astra` | `xhigh` | Trial or chosen director |
 | Audience | `codex` | `gpt-6.3-astra` | `high` | Opus directed |
@@ -21,7 +21,8 @@ In the original Codex session where you request the film, select `gpt-6.3-astra`
 ## How work changes hands
 
 - [Ingest](../references/ingest.md) marks continuous spans and confidence in `ingest.tsv`. The coordinator decides which takes to include.
-- [Ears](../references/ears.md) listens to all clips. If audio is inaccessible, the coordinator follows the same instructions. If neither can listen, stop and tell the user.
+- [Ears](../references/ears.md) listens to every original. For mapping, the coordinator can cover for the ears using the same instructions. If neither can listen, stop and tell the user.
+- For [mixing and mastering](ensemble-me.md#mixing-and-mastering), the same ears session prepares and listens to each mix. Hold any candidate without a completed listening pass.
 - Without a chosen director, both [directors](../references/director.md) work in random order on [one song](../references/trial.md), one at a time. Continue the winner's session. With an existing choice, start only that director on the first song.
 - The [audience](../references/audience.md) gets one fresh session for the first whole-film preview. The director decides which suggestions to use. You approve the film.
 

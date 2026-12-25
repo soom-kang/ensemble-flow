@@ -16,7 +16,7 @@ Give the Run ID in the session where you asked for the film.
 $ensemble-flow Resume Run <run-id>
 ```
 
-The coordinator reads `run.json`, `brief.md`, the receipts, `approval.json` and the newest preview, and settles unfinished tasks first. If several Runs could match, you are asked which one. Runs made with 1.x are not continued.
+The coordinator reads `run.json`, `brief.md`, the receipts, `approval.json` and the newest preview, and settles unfinished tasks first. If several Runs could match, you are asked which one. Runs made with 1.x are not continued. Earlier Runs keep their exact skill and project. For an audio Run verify [the pinned versions and stage markers](../SKILL.md#resume). Stop on missing evidence or partial handoff.
 
 ## Check the state
 
@@ -37,7 +37,7 @@ Silence, a missing receipt or a failed command does not prove that a worker stop
 **If Orca confirms a failed Task**, match the attempt to this Run before retrying.
 
 1. When available, read `result.taskId` into `task_id` and `result.dispatchId` into `failed_dispatch_id` from the failed attempt's `receipt.json`.
-2. Cross-check both IDs against `task-list` and `worker-list`. Confirm that the Dispatch is the latest failed attempt for that Task and no newer attempt is active or successful. If the receipt is missing, use only IDs verified in Orca. Stop if any record conflicts or the outcome remains unclear.
+2. Cross-check both IDs against `task-list` and `worker-list`. Confirm that the Dispatch is the latest failed attempt for that Task and no newer attempt is active or successful. The script requires a matching receipt and original packet. If either is missing, recover the authentic record before retrying. Stop if any record conflicts or the outcome remains unclear.
 3. Fix the cause and retry once.
 
 ```sh
@@ -91,7 +91,7 @@ Role names match the folders in `dispatch/`: `ingest`, `ears`, `trial-first`, `t
 - For a worker launch, exit code 0 indicates that the CLI returned successfully. Wait for the Task result. Exit code 2 can come from a local check or from the Orca CLI. Inspect the error output and `stderr.log` if present, then reconcile the Orca records. Never retry based on the exit code or a missing receipt.
 - Each request can be recovered once. If recovery fails, stop and tell the user.
 - If a role cannot run, say which one and what is missing. Never switch models or use a paid API without permission.
-- If the ears cannot hear, the coordinator listens with the same instructions. If neither can hear, production stops.
+- For mapping, the coordinator listens if the ears cannot. If neither can hear, production stops. A [mix offer](../references/audio.md#prepare-an-offer) requires successful completion by the same ears and a listening record for that exact mix.
 
 For an unsent request, [dispatch.sh](../scripts/dispatch.sh) checks the evidence and compares any saved packet with the current instructions. A follow-up also needs its original `target.txt` and matching request file. Keep `recovery-01/` intact. It reserves the single recovery attempt. Never delete an attempt to bypass the check.
 

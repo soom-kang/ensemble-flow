@@ -8,3 +8,5 @@ Two directors are each making the same song independently. The user will see bot
 - Do not edit the shared `workshop/`. Copy what you want to change into your folder.
 - Finish with a complete 720p render of the whole song: `workshop.py render <Work>/<song>`. It writes `renders/720.mp4`.
 - Leave no model or author name in the picture, file names or metadata.
+
+Use only the common audio, frame interval and fades in this packet. The workshop attaches the frozen AAC. Do not trim, replace, process, level-match or fade it again. Never open comparison tables or another director's materials. A revision keeps the earlier render intact. Report the exact 720p path the workshop printed, including any revision directory. Stop after this song and wait for the coordinator.

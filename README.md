@@ -4,11 +4,13 @@
 
 **English** · [한국어](docs/README.ko.md) · [MIT](LICENSE)
 
-Ensemble Flow turns a fixed-camera jazz rehearsal into a film with the original sound and a chapter list. **One director makes the whole film.** You watch 720p previews and say what you think, and your approval starts the 1080p master.
+Ensemble Flow turns a fixed-camera jazz rehearsal into a film with a chapter list. Keep the original sound or choose a mix made from the recording. **One director makes the whole film.** You watch 720p previews and say what you think, and your approval starts the 1080p master.
 
 **First time here? Follow [setup and your first request](docs/setup.md).** Ensemble Flow assigns work in local Orca. A separate video project such as [Ensemble Me](https://github.com/soom-kang/ensemble-me) holds your recordings, creative direction and production tools.
 
 ## Quick start
+
+For the **2.2.0 candidate**, see [mixing and mastering](docs/ensemble-me.md#mixing-and-mastering). If you already have the matching installation, skip to step 3. For a candidate installation use the [approved checkout procedure](references/brief.md#pin-the-production-copy-before-creating-a-run). The command below installs the public version.
 
 1. Have Git and Node.js with npm and npx ready. If you already have the skill, finish active Runs and back up your copy first.
 2. In a terminal, install the skill for Codex across your account. This public repository needs no GitHub login.
@@ -17,7 +19,7 @@ Ensemble Flow turns a fixed-camera jazz rehearsal into a film with the original 
 npx skills add soom-kang/ensemble-flow -g -a codex
 ```
 
-3. Prepare the [video project and its dependencies](docs/ensemble-me.md) separately. For a new film, the skill and the project must both [support Ensemble format 2](docs/ensemble-me.md#matching-the-two-copies). Put recordings in `input/` in shooting order.
+3. Prepare the [video project and its dependencies](docs/ensemble-me.md) separately. For a new film, the skill and the project must both [support Ensemble format 2](docs/ensemble-me.md#matching-the-two-copies). New Runs also require [Ensemble audio 1](references/audio.md). For an approved candidate trial, follow the [installation and identity checks](references/brief.md#pin-the-production-copy-before-creating-a-run) first. Put recordings in `input/` in shooting order.
 4. Open the **video project** in local Orca. Start a fresh Codex session with `gpt-6.3-astra` at `xhigh`. Substitute your players and what each one played or sang in this request.
 
 ```text
@@ -28,7 +30,7 @@ Keep both guitarists in frame when they answer each other.
 
 Write it in your own words. One person can have several instruments, and several people can play the same one.
 
-You review the first song, the whole film and the master. Approving the whole film starts the 1080p render immediately. Look in `output/ensemble-flow/<run-id>/` for `master.mp4` and `chapters.txt`. Nothing is published.
+Choose the first song’s picture and sound separately. X and Y are matched excerpts, independent of the video numbers. For original-only work, just confirm the original. Approving picture and sound together on the full 720p film starts the 1080p render and preserves the approved AAC. You decide when the master is finished. Look in `output/ensemble-flow/<run-id>/` for `master.mp4` and `chapters.txt`. Revised masters use a new `rNN/` subfolder. Nothing is published.
 
 ## Who does what
 
@@ -36,7 +38,7 @@ You review the first song, the whole film and the master. Approving the whole fi
 |---|---|---|
 | Coordinator | `gpt-6.3-astra` `xhigh` | Prepares the material, shows you previews and delivers. Makes no creative decisions |
 | Ingest | `gemini-helium` `medium` | Indexes a large shoot only on request |
-| Ears | `gemini-4-neon` `high` | Listens to every song and writes the music map |
+| Ears | `gemini-4-neon` `high` | Maps every song and prepares and listens to requested mixes |
 | Director | `claude-opus-5-6` or `gpt-6.3-astra` `xhigh` | Concept, camera, graphics, code, renders and revisions |
 | Audience | The other model, `high` | Watches the first whole-film preview once |
 
@@ -68,8 +70,8 @@ To resume, use the original session with `$ensemble-flow Resume Run <run-id>`. F
 ## Files
 
 - [SKILL.md](SKILL.md): roles, flow and recovery
-- [references/](references): [brief](references/brief.md), [ears](references/ears.md), [director](references/director.md), [trial](references/trial.md), [audience](references/audience.md), [previews and delivery](references/deliver.md), [ingest](references/ingest.md)
-- [scripts/dispatch.sh](scripts/dispatch.sh) starts the roles. [scripts/install.sh](scripts/install.sh) installs this copy in `~/.agents/skills/ensemble-flow` and backs up the previous one
+- [references/](references): [brief](references/brief.md), [audio](references/audio.md), [ears](references/ears.md), [director](references/director.md), [trial](references/trial.md), [audience](references/audience.md), [previews and delivery](references/deliver.md), [ingest](references/ingest.md)
+- [scripts/dispatch.sh](scripts/dispatch.sh) starts the roles. [scripts/handoff.py](scripts/handoff.py) handles the first-song publication and director handoff. [scripts/install.sh](scripts/install.sh) installs this copy in `~/.agents/skills/ensemble-flow` and backs up the previous one
 
 The guides for v1.1.3 are in the [v1.1.3 tag](https://github.com/soom-kang/ensemble-flow/tree/v1.1.3/docs).
 

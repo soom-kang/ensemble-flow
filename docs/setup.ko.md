@@ -10,6 +10,8 @@
 
 ## 스킬 설치
 
+**2.2.0 후보판을 쓸 때**는 아래 공개 설치 단계를 건너뛰세요. 승인된 설치본이 있으면 [제작 요청](#제작-요청)에서 두 사본을 대조합니다. 처음 설치하거나 교체할 때만 [승인한 로컬 저장소에서 설치](#소스-저장소에서-설치하기)하세요.
+
 **1. 도구와 기존 설치본을 확인하세요.** Git과 Node.js(npm, npx 포함)가 필요합니다. 공개 스킬이라 GitHub 로그인은 필요 없습니다. 터미널에서 아래 명령을 실행해 저장소의 스킬 목록에 `ensemble-flow`가 있는지 확인하세요.
 
 ```sh
@@ -34,12 +36,14 @@ npx skills add soom-kang/ensemble-flow -g -a codex
 
 ```sh
 npx skills list -g -a codex
-ls ~/.agents/skills/ensemble-flow/{SKILL.md,references/brief.md,scripts/dispatch.sh}
+ls ~/.agents/skills/ensemble-flow/{SKILL.md,references/brief.md,scripts/dispatch.sh,scripts/handoff.py}
 ```
 
 이 버전의 CLI는 문서와 스크립트도 복사합니다. CLI가 Codex를 감지하기 전에는 목록에 `not linked`가 표시될 수 있습니다. 파일이 없거나 새 Codex 세션에서 설치한 스킬을 읽지 못한다면 제작 전에 계정과 경로를 확인하세요.
 
 ## 제작 요청
+
+Ensemble Me에서 후보판으로 제작하기 전, 설치한 스킬과 지침 폴더, 실행 파일 두 개를 승인한 저장소와 대조한 뒤 `S="$HOME/.agents/skills/ensemble-flow"`로 고정합니다. 새 Run을 열기 전에 영상 프로젝트에서 [사본 대조 절차](../references/brief.md#pin-the-production-copy-before-creating-a-run)를 따르세요.
 
 **4. 영상 프로젝트를 준비하세요.** [Ensemble Me의 Mac 설정](ensemble-me.ko.md#mac에서-준비하기)을 따르거나 호환되는 제작실을 준비하세요. 스킬과 프로젝트가 [같은 형식을 지원하는지](ensemble-me.ko.md#두-사본의-지원-형식-맞추기)도 확인하세요. 프로젝트에 필요한 도구와 패키지는 제작 전에 설치합니다. 로컬 Orca와 Orca CLI, `orca-cli`와 `orchestration` 가이드, [제작에 필요한 모델](models.ko.md)을 구독 계정으로 사용할 권한도 필요합니다.
 
@@ -71,11 +75,11 @@ PLAYER_A가 보컬과 기타, PLAYER_B가 기타, GUEST가 알토 색소폰을 �
 
 따로 말하지 않으면 온전히 연주한 테이크를 촬영 순서대로 모두 담습니다. 조율과 잘못 시작한 부분, 관계없는 대화는 뺍니다. 촬영 분량이 많아 먼저 분류하고 싶을 때만 “대량 색인부터 해 주세요”를 덧붙이세요.
 
-[첫 곡을 확인](workflow.ko.md#감독을-고르는-비교-제작)한 뒤에 나머지 곡을 만듭니다. 한 편이면 승인하거나 의견을 주세요. 두 편이면 익명으로 비교해 한 편을 고르거나, 둘 다 마음에 들지 않는 이유를 알려 주세요. 비교 제작은 두 감독이 차례로 진행하며 렌더링을 포함해 한 명당 최대 1시간을 씁니다.
+[첫 곡을 확인](workflow.ko.md#감독을-고르는-비교-제작)한 뒤에 나머지 곡을 만듭니다. 영상과 별개로 X나 Y를 고르거나, 비교 파일이 없다면 원음 유지를 확인해 주세요. 한 편이면 승인하거나 의견을 주세요. 두 편이면 익명으로 비교해 한 편을 고르거나, 둘 다 마음에 들지 않는 이유를 알려 주세요. 비교 제작은 두 감독이 차례로 진행하며 렌더링을 포함해 한 명당 최대 1시간을 씁니다.
 
 ## 소스 저장소에서 설치하기
 
-기존 설치본을 자동으로 백업하거나 로컬 수정본을 설치하려면 이 방법을 선택하세요. 프로젝트를 보관할 폴더에서 시작해 복제한 저장소 안의 스크립트만 실행하세요.
+아래는 공개 소스를 처음 가져올 때의 예입니다. 로컬 후보판을 설치할 때는 이미 승인한 저장소에서 마지막 줄만 실행합니다. 교체 전에는 진행 중인 Run과 배정 작업을 마치고 설치 승인을 확인하세요.
 
 ```sh
 git clone https://github.com/soom-kang/ensemble-flow.git
@@ -83,7 +87,7 @@ cd ensemble-flow
 bash scripts/install.sh
 ```
 
-설치기는 `SKILL.md`, `references/`, `scripts/dispatch.sh`를 `~/.agents/skills/ensemble-flow/`에 복사합니다.
+설치기는 `SKILL.md`, `references/`, `scripts/dispatch.sh`, `scripts/handoff.py`를 `~/.agents/skills/ensemble-flow/`에 복사합니다.
 
 [install.sh](../scripts/install.sh)는 `umask 077`을 설정하고 `~/.agents/` 아래 임시 폴더에 설치할 파일을 준비합니다. 이전 설치본이 있으면 `~/.agents/backups/ensemble-flow.XXXXXX/ensemble-flow`로 옮긴 뒤 새 사본을 설치합니다. 심볼릭 링크라면 링크 자체를 옮깁니다. 백업 폴더 이름의 뒷부분은 매번 달라지므로 출력된 경로를 보관하세요. 영상 프로젝트와 제작 도구는 별도로 준비합니다.
 

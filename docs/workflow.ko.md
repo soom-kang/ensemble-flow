@@ -27,14 +27,15 @@
 |---|---|---|
 | `ingest` | 촬영 분량이 많아 요청했을 때만 원본을 먼저 분류합니다. | `ingest.tsv` |
 | `ears` | 귀가 참여자가 모두 확인된 곡만 듣습니다. 나머지는 확인된 뒤에 듣습니다. | `music/S001.json` |
+| `follow` · `Scope: mix S001` | 보정할 때 같은 귀 담당이 한 곡을 믹싱하고 직접 듣습니다. | `audio/S001/mix.json`, `audio/S001/report.json` |
 | `trial first`, `trial second` | 두 감독이 같은 곡을 차례로 만듭니다. | `first-song/`의 두 폴더 |
 | `trial publish` | 만든 사람을 알 수 없게 번호를 붙입니다. | `first-song/1.mp4`, `2.mp4` |
 | `trial choose 1` | 고른 쪽을 감독으로 정하고 작업을 영화 폴더로 복사합니다. | `director.txt`, `film/` |
 | `director opus S001` | 감독이 이미 정해졌을 때 첫 곡을 만듭니다. | `film/S001/` |
-| `follow` | 사용자의 말이나 관객의 보고를 감독에게 전합니다. | `packets/<key>.md` |
+| `follow` · `Scope: film` | 전편의 화면 의견은 감독에게, 소리 의견은 귀에게 전합니다. | `packets/<key>.md` |
 | `audience p01` | 관객이 첫 전편 미리보기를 봅니다. | `review.md` |
 
-미리보기와 최종본은 영상 프로젝트의 제작실(Workshop)에 있는 `workshop/workshop.py`로 만듭니다. 승인한 뒤의 과정은 [미리보기부터 승인까지](review.ko.md)에 있습니다.
+보정 전 `audio prepare`, 첫 곡 연출 전 `audio compare`와 미리보기·최종본 조립은 영상 프로젝트의 `workshop/workshop.py`로 실행합니다. [믹싱과 마스터링](ensemble-me.ko.md#믹싱과-마스터링)에서 원음 경로와 보정 경로를 확인하세요. 승인한 뒤의 과정은 [미리보기부터 승인까지](review.ko.md)에 있습니다.
 
 ## 감독을 고르는 비교 제작
 
@@ -42,13 +43,13 @@
 
 [도식 열기](figures/workflow.ko.html) · [SVG](figures/workflow.ko.svg)
 
-모든 곡을 들은 뒤 이번 편성과 음악의 변화를 가장 잘 보여 주는 곡을 고릅니다. 주제 선율이 나오고 여러 솔로를 거쳐 다시 주제로 돌아오는 곡도 한 예입니다. 정해진 감독이 있다면 실제 곡 ID를 넣어 `director opus S001` 또는 `director astra S001`을 실행합니다. 그 한 곡만 보여 줍니다. 사용자가 승인하지 않았다면 의견을 묻고 기다립니다. 승인한 뒤에만 [follow](dispatch.ko.md)로 나머지 곡을 맡깁니다.
+모든 곡을 들은 뒤 이번 편성과 음악의 변화를 가장 잘 보여 주는 곡을 고릅니다. 주제 선율이 나오고 여러 솔로를 거쳐 다시 주제로 돌아오는 곡도 한 예입니다. 감독에게 맡기기 전에 [음향 인계 절차](../references/audio.md)에 따라 공통 소리를 고정합니다. 정해진 감독이 있다면 실제 곡 ID를 넣어 `director opus S001` 또는 `director astra S001`을 실행합니다. 출력된 경로를 `audio trial`로 확인합니다. 영상과 X/Y를 따로 묻거나 원음 유지를 확인합니다. 사용자가 승인하지 않았다면 의견을 묻고 기다립니다. 승인한 뒤에만 [follow](dispatch.ko.md)로 나머지 곡을 맡깁니다.
 
 감독을 정하지 않았다면 Opus와 Astra가 같은 곡을 한 편씩 만듭니다. 사용자가 고를 때까지 어느 감독이 어떤 영상을 만들었는지 밝히지 않습니다.
 
 1. `first-song/song.txt`에 곡 ID를 적고 `trial first`를 실행합니다. 첫 작업이 성공해야 `trial second`를 시작합니다. 순서는 무작위로 한 번만 정합니다. 각 감독은 렌더링을 포함해 최대 한 시간씩 작업합니다. `trial first`는 명령이고 `dispatch/trial-first/`는 그 요청을 기록하는 폴더입니다. 두 감독은 각각 `first-song/a/`와 `first-song/b/`에 작업합니다.
-2. 두 작업이 모두 성공하면 `trial publish`를 실행합니다. FFmpeg의 메타데이터 자동 복사를 끄고 720p 영상 두 편에 작업 순서와 무관하게 무작위로 번호를 붙여 저장합니다. 온라인에 올리지 않습니다. 누구의 작품인지 짐작할 만한 말은 빼고 `1.mp4`와 `2.mp4`만 보여 줍니다.
-3. 둘 다 마음에 들지 않으면 멈추고 이유를 함께 찾습니다. 하나를 고르면 사용자 답에 따라 `trial choose 1`이나 `trial choose 2`를 실행합니다. 각 편을 누가 만들었는지 알리고 [선택한 감독의 세션을 확인한 뒤](dispatch.ko.md) `follow`로 나머지 곡을 맡깁니다.
+2. 두 작업이 모두 성공하면 `trial publish`를 실행합니다. FFmpeg의 메타데이터 자동 복사를 끄고 720p 영상 두 편에 작업 순서와 무관하게 무작위로 번호를 붙여 저장합니다. 온라인에 올리지 않습니다. 복사 전후에 두 영상의 소리를 대조합니다. 누구의 작품인지 밝히지 않고 출력된 `1.mp4`와 `2.mp4`를 보여 줍니다. 수정본은 번호를 유지하고 새 `rNN/`에 저장합니다. 소리는 X/Y 중 하나를 따로 고르거나 원음 유지를 확인합니다.
+3. 둘 다 마음에 들지 않으면 멈추고 이유를 함께 찾습니다. 영상과 소리 선택을 모두 기록한 뒤 사용자 답에 따라 `trial choose 1`이나 `trial choose 2`를 실행합니다. 각 편을 누가 만들었는지 알리고 [선택한 감독의 세션을 확인한 뒤](dispatch.ko.md) `follow`로 나머지 곡을 맡깁니다.
 
 사용자가 한 말은 날짜와 함께 `style/DIRECTION.md`에 그대로 적습니다. 이 영화에 대한 의견을 다음 영화의 규칙으로 삼지는 않습니다.
 

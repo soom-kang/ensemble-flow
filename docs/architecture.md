@@ -21,6 +21,8 @@ The lineup comes from you. The coordinator records each name and instrument as y
 | Local Orca | Tracks the production (Run), each assignment (Task) and its individual attempts (Dispatch) | Orca Task and worker records |
 | Video project | Supplies recordings, creative direction and the tools to render, assemble and record approval | [Ensemble Me](ensemble-me.md), `workshop/`, `style/` |
 
+For [mixing and mastering](ensemble-me.md#mixing-and-mastering), the ears prepare and listen to each mix. The coordinator keeps the identities behind the picture numbers and sound letters private. You choose picture and sound separately for the first song and approve them together on the full 720p film.
+
 ## Which checks run in code?
 
 [dispatch.sh](../scripts/dispatch.sh) builds a packet of instructions and paths. It checks the Run path and reserves a folder for each attempt. Orca starts workers in the current worktree. A packet limits what a worker should read or write by instruction. Workers share the project filesystem.

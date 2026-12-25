@@ -10,6 +10,8 @@ Follow these steps before starting a production (a Run). Install the skill once 
 
 ## Install the skill
 
+**For the 2.2.0 candidate**, skip the public installation steps below. If you have the approved copy, [check it against the project](#ask-for-a-film). Use the [approved local checkout](#install-from-a-checkout) for a first install or replacement.
+
 **1. Check the tools and any existing installation.** You need Git and Node.js with npm and npx. No GitHub login is needed to install this public skill. In a terminal, check that the repository lists `ensemble-flow` before installing it.
 
 ```sh
@@ -34,12 +36,14 @@ With `skills` 1.12.2, choose **Yes** to proceed and **No** if offered the option
 
 ```sh
 npx skills list -g -a codex
-ls ~/.agents/skills/ensemble-flow/{SKILL.md,references/brief.md,scripts/dispatch.sh}
+ls ~/.agents/skills/ensemble-flow/{SKILL.md,references/brief.md,scripts/dispatch.sh,scripts/handoff.py}
 ```
 
 This CLI version also copies the guides and scripts. The list may say `not linked` until the CLI detects Codex. If files are missing or a fresh Codex session cannot read the installed skill, check the account and path before starting.
 
 ## Ask for a film
+
+For a candidate production in Ensemble Me, compare the installed skill, references and both runtime scripts with the approved checkout, then pin `S="$HOME/.agents/skills/ensemble-flow"` for the Run. Follow [the identity procedure](../references/brief.md#pin-the-production-copy-before-creating-a-run) from the video project before creating a Run.
 
 **4. Prepare the video project.** Follow [Ensemble Me’s Mac setup](ensemble-me.md#set-up-a-mac) or prepare a compatible workshop. Check that the skill and the project [support the same format](ensemble-me.md#matching-the-two-copies). Install project dependencies before production. You also need local Orca, its CLI, the `orca-cli` and `orchestration` guides and subscription access to the [required models](models.md).
 
@@ -71,11 +75,11 @@ If several skills share the name, specify the full path in your request, for exa
 
 Unless you ask otherwise, the film holds every full take in shooting order, without tuning, false starts and unrelated talk. Add “Index the shoot first” only for a large shoot.
 
-[Review the first song](workflow.md#choosing-a-director) before work continues. Approve the single cut or give feedback. If shown two anonymous cuts, pick one or explain why neither works. Each trial director has up to one hour including rendering, and the two work in sequence.
+[Review the first song](workflow.md#choosing-a-director) before work continues. Choose X or Y independently, or confirm the original when no comparison is offered. Approve the single cut or give feedback. If shown two anonymous cuts, pick one or explain why neither works. Each trial director has up to one hour including rendering, and the two work in sequence.
 
 ## Install from a checkout
 
-For automatic backup or local edits, run this alternative from a directory where you keep source projects. Use the script in the checkout only.
+The example below starts from a fresh public checkout. To install a local candidate, run only the last line in the approved checkout. Before replacing an installation, finish active Runs and Dispatches and confirm installation approval.
 
 ```sh
 git clone https://github.com/soom-kang/ensemble-flow.git
@@ -83,7 +87,7 @@ cd ensemble-flow
 bash scripts/install.sh
 ```
 
-The installer copies `SKILL.md`, `references/` and `scripts/dispatch.sh` to `~/.agents/skills/ensemble-flow/`.
+The installer copies `SKILL.md`, `references/`, `scripts/dispatch.sh` and `scripts/handoff.py` to `~/.agents/skills/ensemble-flow/`.
 
 [install.sh](../scripts/install.sh) stages those files in a private temporary directory under `~/.agents/` with `umask 077`. It moves any existing installation, including a symlink, to `~/.agents/backups/ensemble-flow.XXXXXX/ensemble-flow` before moving the staged copy into place. The suffix varies. Keep the printed path. The installer leaves the project and its dependencies to you.
 

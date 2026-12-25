@@ -54,3 +54,17 @@ Do this for each song before the ears hear it.
 - Ask the user only when the source cannot settle it, and only about that song and those people. “On the second song, was the guitar A, B or both?”
 - Not knowing who played one particular reply does not make a song pending. Confirm the lineup and leave the reply to the ears and director. Never ask the user to identify single notes.
 - If a map, cue or credit names someone who is not on the song's list, hold that song and find out which one is wrong. Never add the person automatically. The one exception is a plan's `credits` with `"creditScope": "ensemble"`, which introduces the whole band and may list anyone in `players.json`. It applies to credits only, never to maps, cues or `follow`.
+
+## Pin the production copy before creating a Run
+
+For Ensemble Me use the approved account installation at `S="$HOME/.agents/skills/ensemble-flow"`. A checkout may be used only in projects that explicitly allow it. Set `S` once to that absolute path. Never switch copies during a Run.
+
+Both copies can print `--identity` for comparison. For a project named `ensemble-me` in `pyproject.toml`, only the account copy may handle a Run. Use its output for the brief. The project digest covers the project manifest, lockfile, rules and workshop sources, including cutout tools, graphics modules, templates and font settings. Generated caches and recordings are outside this digest. Verify the actual Run inputs separately.
+
+For a release candidate, first check active Runs and Dispatches. Wait for them to finish before replacing the account copy. With installation approval, run `bash scripts/install.sh` from the candidate checkout, save its backup path and compare `SKILL.md`, the complete `references/`, `scripts/dispatch.sh` and `scripts/handoff.py` to the installation with `cmp` and `diff -r`. Stop on any difference or missing approval. Preserve the installed candidate and restore the recorded backup if needed. Keep audio Runs on hold until their exact pair is available.
+
+From the video project, check `Ensemble format 2` and `Ensemble audio 1` in `workshop/README.md`, and the latter in `.venv/bin/python workshop/workshop.py audio --help`. Run `bash "$S/scripts/dispatch.sh" --identity`. Stop on any failure. The account copy and video project are separate installations. Finish approved dependency and model setup **before** production. A candidate trial requires the user's agreement to that trial.
+
+Before the first Dispatch, including optional ingest, copy the three output lines unchanged to `brief.md`. They give the standalone declaration `Ensemble audio 1` and the versions, paths and SHA-256 identities of Flow and Me. Keep these lines unique. Put the requested audio mode and any authorized reference in the brief. Preserve the Orca response in `run.json` unchanged. On resume compare the pinned lines with a fresh identity before any action. A mismatch stops work.
+
+After every current song has been heard, record one line such as `First song: S001` and create `audio/session.json` following [the audio handoff](audio.md). If interrupted between these writes, reconcile them before sending another packet. Record the common revision and exact user decisions in the brief. Keep private comparison tables out of the shared brief.

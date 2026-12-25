@@ -22,6 +22,12 @@ If your session's sandbox blocks a workshop command, ask for that exact command 
 
 Work alone in your own folder. Render with the workshop commands. Preview output is 720p. The final 1080p render happens only after the user approves the film.
 
+## Sound and first-song limits
+
+Work only on the assigned first song until the coordinator confirms both decisions. Follow the packet's common audio, frame bounds and fade values. Render through the workshop, leave the frozen soundtrack untouched and report the printed path of each new render. Never inspect private comparison records. If the soundtrack, bounds or fade differs, stop and report it.
+
+Once selected, continue inside `R/film/`. You own the film's musical balance among viable versions within the user's choice. For a change, send the coordinator the song, range and reason. Ears handles the mix and decides whether a defect makes it unusable. Only the coordinator can record decisions. Wait for renewed listening after any source change.
+
 ## People and sounds in the plan
 
 A person is an ID from `players.json`. A sound is that ID plus the exact string from the person's `instruments`, so P01 singing and P01 on guitar can move different things. The `who` of a layer, cutout or mend is **whom the picture protects**. `follow` is **which sound a shot or layer moves with**. Choose them separately.
@@ -65,7 +71,7 @@ If a song's source or `parts` change, wait until it has been measured again and 
 ## Fixed rules
 
 1. Do not modify or delete anything in `input/`, `references/` or earlier cuts.
-2. Do not change the sound, its level or its speed. Live picture always shows the same instant as the sound. Stills and echoes are allowed only as graphics that read as print.
+2. Keep performance speed and sync intact. Only the workshop may attach the approved Ensemble audio 1 derivative or original. Never edit audio files, gain or fades yourself. Live picture always shows the same instant as the sound. Stills and echoes are allowed only as graphics that read as print.
 3. Spell the players' names and instruments exactly as the brief does. Never show an ID.
 4. Do not invent quotes, lyrics, song titles or reactions. Graphics may joke and exclaim, but must not claim that someone said, did or played something they did not. When the lead is out of the picture, do not cut as if someone visible were playing it.
 5. No installs, downloads, uploads or publishing.

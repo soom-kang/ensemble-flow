@@ -24,7 +24,7 @@ trap 'exit 143' TERM
 mkdir -p "$stage/ensemble-flow/scripts"
 cp "$src/SKILL.md" "$stage/ensemble-flow/"
 cp -R "$src/references" "$stage/ensemble-flow/"
-cp "$src/scripts/dispatch.sh" "$stage/ensemble-flow/scripts/"
+cp "$src/scripts/dispatch.sh" "$src/scripts/handoff.py" "$stage/ensemble-flow/scripts/"
 if [[ -e "$dest" || -L "$dest" ]]; then
   backup=$(mktemp -d "$base/backups/ensemble-flow.XXXXXX")
   mv "$dest" "$backup/ensemble-flow"
